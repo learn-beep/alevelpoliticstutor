@@ -1,0 +1,57 @@
+{
+ "topic": "us-constitution-and-federalism",
+ "name": "The US Constitution",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Codified constitution",
+   "definition": "A constitution set out in one authoritative document.",
+   "examiner": "The US Constitution of 1787: seven articles and 27 amendments."
+  },
+  {
+   "term": "Entrenchment",
+   "definition": "Protection of the constitution from easy change by requiring a special procedure to amend it.",
+   "examiner": "Amendments need two-thirds of both houses of Congress and three-quarters of the states."
+  },
+  {
+   "term": "Separation of powers",
+   "definition": "The legislature, executive and judiciary are separate branches with separate personnel.",
+   "examiner": "Richard Neustadt described it more accurately as 'separated institutions sharing powers'."
+  },
+  {
+   "term": "Checks and balances",
+   "definition": "Each branch has powers to limit the others.",
+   "examiner": "Examples: the presidential veto and the congressional override, Senate confirmation of appointments, judicial review, impeachment."
+  },
+  {
+   "term": "Federalism",
+   "definition": "Sovereignty is divided between the national (federal) government and the states.",
+   "examiner": "The Tenth Amendment reserves powers to the states. Know how the balance has shifted over time."
+  },
+  {
+   "term": "Enumerated powers",
+   "definition": "Powers the Constitution gives explicitly to the federal government.",
+   "examiner": "For Congress they are listed in Article I, Section 8."
+  },
+  {
+   "term": "Implied powers",
+   "definition": "Powers not stated but reasonably inferred from the enumerated ones.",
+   "examiner": "They come from the 'necessary and proper' (elastic) clause."
+  },
+  {
+   "term": "Bill of Rights",
+   "definition": "The first ten amendments, ratified in 1791, which protect individual rights against the federal government.",
+   "examiner": "First Amendment (speech, religion), Second (arms), and the Tenth on states' powers."
+  },
+  {
+   "term": "Judicial review",
+   "definition": "The power of the Supreme Court to declare laws and executive actions unconstitutional.",
+   "examiner": "Established in Marbury v Madison (1803); it is not written in the Constitution."
+  },
+  {
+   "term": "Bipartisanship",
+   "definition": "Cooperation between the two main parties, which the system of divided powers often needs in order to work.",
+   "examiner": "Growing partisanship makes gridlock more likely under divided government."
+  }
+ ]
+}

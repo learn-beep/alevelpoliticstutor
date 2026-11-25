@@ -1,0 +1,93 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { allTopics, board } from '../../lib/data';
+const mocks = board.mock;
+const optionTopics = Object.fromEntries(mocks.filter((m) => m.option).map((m) => [m.id, allTopics.filter((t) => t.group === m.option.group).map((t) => ({ slug: t.slug, name: t.name }))]));
+const names = [...new Set(board.papers.map((p) => p.paper))];
+---
+<Base title={`${board.qual} mini-mock builder: timed papers from real questions`} description={`Build a timed mock from real ${board.short} Politics past-paper questions in the exact shape of ${names.join(', ')}: a section or the whole paper. Play it on screen or print it with the mark schemes.`} context="mock" leadLine="Want a mock marked properly and gone through? Message us.">
+  <h1>Mini-mock builder</h1>
+  <p>{board.mockIntro}</p>
+  <div class="panel" id="setup">
+    <h3>Paper</h3>
+    <div class="chips" data-group="paper">{mocks.map((m, i) => <button class="chip" type="button" data-v={m.id} aria-pressed={i === 0 ? 'true' : 'false'}>{m.label}</button>)}</div>
+    <div id="optwrap" hidden><h3 id="optlabel"></h3><div class="chips" id="optchips"></div></div>
+    <h3>Length</h3>
+    <div class="chips" id="partchips"></div>
+    <p class="muted" id="shape"></p>
+    <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>
+  </div>
+  <div id="paper" hidden>
+    <div class="playbar"><span id="title"></span><span class="timer" id="timer"></span><span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start timer</button> <button class="btn" type="button" id="print"><Icon name="printer" />Print</button> <button class="btn" type="button" id="share"><Icon name="link" />Copy link</button></span></div>
+    <div id="cards"></div>
+    <div class="btn-row"><button class="btn btn-accent" type="button" id="rebuild">Build another</button></div>
+  </div>
+  <script type="application/json" id="mockdata" set:html={JSON.stringify({ mocks, optionTopics, papers: board.papers })} />
+  <script>
+    import { loadBank, card, shuffle, fmtTime } from '../../scripts/player.js';
+    const $ = (s) => document.querySelector(s);
+    const { mocks, optionTopics, papers } = JSON.parse($('#mockdata').textContent);
+    const sel = { paper: mocks[0].id, part: 'full', opt: '' };
+    let bank = null, timer = null, secs = 0;
+    const mock = () => mocks.find((m) => m.id === sel.paper);
+    const info = (m) => papers.find((p) => p.level === m.level && p.paper === m.paper);
+    function press(holder, b) { holder.querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); }
+    function paint() {
+      const m = mock();
+      // option (the political idea or ideology studied)
+      const ow = $('#optwrap'); ow.hidden = !m.option;
+      if (m.option) {
+        $('#optlabel').textContent = m.option.label;
+        const list = optionTopics[m.id]; if (!list.some((t) => t.slug === sel.opt)) sel.opt = '';
+        $('#optchips').innerHTML = `<button class="chip" type="button" data-v="" aria-pressed="${sel.opt === ''}">Any</button>` + list.map((t) => `<button class="chip" type="button" data-v="${t.slug}" aria-pressed="${sel.opt === t.slug}">${t.name}</button>`).join('');
+        $('#optchips').querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { press($('#optchips'), b); sel.opt = b.dataset.v; }));
+      } else sel.opt = '';
+      // length
+      if (sel.part !== 'full' && !m.sections.some((s) => s.key === sel.part)) sel.part = 'full';
+      $('#partchips').innerHTML = m.sections.map((s) => `<button class="chip" type="button" data-v="${s.key}" aria-pressed="${sel.part === s.key}">${s.text.split(':')[0]}</button>`).join('') + `<button class="chip" type="button" data-v="full" aria-pressed="${sel.part === 'full'}">Full paper</button>`;
+      $('#partchips').querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { press($('#partchips'), b); sel.part = b.dataset.v; shape(); }));
+      shape();
+    }
+    function shape() { const m = mock(), p = info(m); $('#shape').textContent = sel.part === 'full' ? `The whole paper: ${p.marks} marks, ${Math.floor(p.minutes / 60)} hour${p.minutes >= 120 ? 's' : ''}${p.minutes % 60 ? ' ' + (p.minutes % 60) + ' minutes' : ''}.` : m.sections.find((s) => s.key === sel.part).text; }
+    document.querySelectorAll('[data-group="paper"] .chip').forEach((b) => b.addEventListener('click', () => { press(b.parentElement, b); sel.paper = b.dataset.v; paint(); }));
+    paint();
+    loadBank().then((b) => { bank = b; });
+    // one question for each slot, each from a different series where possible and never the same question twice
+    function fill(m, slots) {
+      const pool = bank.q.filter((q) => q.c && !q.x && q.l === m.level && q.p === m.paper); // q.x: an extract question whose extracts the board has not published
+      const usedSeries = new Set(), usedIds = new Set(), out = [];
+      for (const slot of slots) {
+        let c = pool.filter((q) => !usedIds.has(q.id) && (slot.num ? q.n === slot.num : q.sc === slot.sec));
+        if (slot.opt && sel.opt) c = c.filter((q) => q.t.includes(sel.opt));
+        c = shuffle(c);
+        const q = c.find((x) => !usedSeries.has(x.s)) || c[0];
+        if (q) { usedSeries.add(q.s); usedIds.add(q.id); out.push(q); }
+      }
+      return out;
+    }
+    $('#build').addEventListener('click', () => {
+      if (!bank) return;
+      const m = mock();
+      const picked = fill(m, m.sections.filter((s) => sel.part === 'full' || s.key === sel.part).flatMap((s) => s.slots));
+      if (!picked.length) { $('#shape').textContent = 'Nothing matched; try another combination.'; return; }
+      $('#setup').hidden = true; $('#paper').hidden = false;
+      open(picked, `${m.level === 'AS' ? 'AS' : 'A-level'} ${m.paper}`);
+      location.hash = 'set=' + picked.map((q) => q.id).join(',');
+      window.scrollTo({ top: 0 });
+    });
+    function open(picked, label) {
+      const total = picked.reduce((a, q) => a + q.m, 0);
+      $('#title').textContent = `${label}: ${picked.length} questions, ${total} marks`;
+      const p = papers.find((x) => x.level === picked[0].l && x.paper === picked[0].p) || papers[0];
+      secs = Math.round(total * p.minutes * 60 / p.marks); $('#timer').textContent = fmtTime(secs); if (timer) clearInterval(timer);
+      const holder = $('#cards'); holder.innerHTML = '';
+      picked.forEach((q, n) => { const c = card(q); c.querySelector('.meta strong').textContent = `Question ${n + 1} (from ${q.s} ${q.l === 'AS' ? 'AS' : 'A-level'} ${q.p} Q${q.q})`; holder.appendChild(c); });
+    }
+    $('#share').addEventListener('click', async () => { const url = location.href.split('#')[0] + location.hash; try { await navigator.clipboard.writeText(url); window.maltToast && window.maltToast('Link copied'); } catch { prompt('Copy this link', url); } });
+    loadBank().then(() => { const m = location.hash.match(/set=([^&]+)/); if (!m || !bank) return; const picked = m[1].split(',').map((id) => bank.q.find((q) => q.id === id)).filter(Boolean); if (!picked.length) return; $('#setup').hidden = true; $('#paper').hidden = false; open(picked, 'Shared mock'); });
+    $('#starttimer').addEventListener('click', () => { if (timer) clearInterval(timer); timer = setInterval(() => { secs--; $('#timer').textContent = fmtTime(Math.max(secs, 0)); if (secs <= 0) { clearInterval(timer); $('#timer').textContent = "Time's up"; } }, 1000); });
+    $('#print').addEventListener('click', () => { document.querySelectorAll('#cards img[data-src]').forEach((img) => { img.src = img.dataset.src; img.removeAttribute('data-src'); }); setTimeout(() => window.print(), 300); });
+    $('#rebuild').addEventListener('click', () => { if (timer) clearInterval(timer); $('#paper').hidden = true; $('#setup').hidden = false; window.scrollTo({ top: 0 }); });
+  </script>
+</Base>

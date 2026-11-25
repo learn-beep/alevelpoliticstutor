@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Writes the key-term decks for both boards: src/data/decks/<slug>.json (Edexcel) and boards/aqa/decks/<slug>.json (AQA).
+The cards are original, written for the site, and are all flagged "checked": false until a Politics tutor has read them."""
+import json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+# (edexcel slug, aqa slug, name, cards[(term, definition, exam tip)])
+DECKS = [
+ ("liberalism", "liberalism", "Liberalism", [
+  ("Individualism", "The belief that the individual, not the group or the state, is the basic unit of society and that each person has equal moral worth.", "Classical liberals stress egotistical individualism (self-reliance); modern liberals stress developmental individualism (the chance to flourish). Use the pair to structure agreement and disagreement."),
+  ("Negative freedom", "Freedom from interference: a person is free when no one, especially the state, stops them acting as they choose.", "Tie it to classical liberalism and to Mill's harm principle. Contrast with positive freedom in the same paragraph."),
+  ("Positive freedom", "Freedom to develop and achieve: a person is free only when they have the capacity (education, health, income) to make real choices.", "Modern liberals such as T H Green and Rawls use it to justify an enabling state. It is the main source of tension with classical liberalism."),
+  ("The harm principle", "Mill's rule that the only justification for restricting a person's liberty is to prevent harm to others.", "John Stuart Mill, On Liberty (1859). Distinguish self-regarding from other-regarding actions."),
+  ("Social contract", "The idea that government is created by, and answerable to, the people, who consent to be governed in return for protection of their natural rights.", "John Locke: natural rights to life, liberty and property; a government that breaks the contract can be removed."),
+  ("Limited government", "Government restricted by a constitution, the separation of powers and the rule of law so that it cannot threaten individual liberty.", "Agreed by all liberals; they disagree about how much the state should do, not about whether it should be limited."),
+  ("The enabling state", "A larger state that provides welfare, education and economic management so that individuals are able to be free.", "Modern liberalism: Rawls and Keynesian economics. Classical liberals and neo-liberals see it as a threat to freedom."),
+  ("Justice as fairness", "Rawls's theory that a just society is the one people would choose behind a 'veil of ignorance', not knowing their own position in it.", "John Rawls, A Theory of Justice (1971): equal basic liberties plus the difference principle (inequality only where it benefits the least well off)."),
+  ("Formal equality", "Equal legal and political rights for every individual, whatever their sex, race or class.", "Mary Wollstonecraft applied it to women; Betty Friedan argued that legal equality had not ended the cultural limits on women's lives."),
+  ("Meritocracy", "A society in which position and reward depend on ability and effort, not birth.", "Liberals accept inequality of outcome when there is equality of opportunity; modern liberals say the state must create that opportunity."),
+ ]),
+ ("conservatism", "conservatism", "Conservatism", [
+  ("Human imperfection", "The view that people are flawed morally, intellectually and psychologically, so they need order, authority and tradition.", "Hobbes: life without authority is 'solitary, poor, nasty, brutish and short'. Oakeshott: humans are 'fallible but not terrible'."),
+  ("Organic society", "Society seen as a living whole that has grown naturally over time, with each part depending on the others; it cannot be redesigned from a plan.", "Edmund Burke. Contrast with the New Right's atomistic view of society as a collection of individuals."),
+  ("Pragmatism", "Deciding by what works in practice, in the light of experience, and not by theory or ideology.", "Michael Oakeshott: politics as keeping the ship afloat, with no fixed destination. Traditional and one-nation conservatives; the New Right is more ideological."),
+  ("Tradition", "Institutions and customs that have lasted embody the accumulated wisdom of the past and give stability and belonging.", "Burke: society is a partnership between the living, the dead and those yet to be born."),
+  ("Paternalism", "Those with wealth and authority have a duty to look after those less well off, governing in their interests.", "One-nation conservatism: Disraeli, noblesse oblige. The New Right rejects it as creating dependency."),
+  ("Change to conserve", "Accepting cautious, gradual reform so that what is valuable in society survives and revolution is avoided.", "Burke's reaction to the French Revolution. A good link between traditional and one-nation conservatism."),
+  ("Libertarianism (neo-liberalism)", "The New Right strand that puts individual liberty and the free market first and wants the state rolled back.", "Ayn Rand (objectivism, rational self-interest) and Robert Nozick (the minimal state; taxation for redistribution as a form of forced labour)."),
+  ("Neo-conservatism", "The New Right strand that wants a strong state to uphold law and order, public morality and national security.", "It pulls against neo-liberalism: a strong state in social matters, a small state in the economy. That tension is a standard essay line."),
+  ("Atomism", "The view that society is no more than a collection of self-interested, self-sufficient individuals.", "Rand and Nozick. Use it against Burke's organic society when the question is about unity within conservatism."),
+  ("Hierarchy and authority", "The belief that society is naturally ordered in ranks and that authority from above gives security and direction.", "Traditional conservatives see hierarchy as natural; the New Right accepts inequality but bases it on merit in the market."),
+ ]),
+ ("socialism", "socialism", "Socialism", [
+  ("Collectivism", "The belief that people achieve more, morally and practically, by working together than by individual effort.", "Shown in common ownership, trade unions and the welfare state. Strongest in Marxism, weaker in the Third Way."),
+  ("Common humanity", "The view that humans are social creatures who are naturally cooperative and shaped by their society.", "Socialists blame selfish behaviour on capitalism, not on human nature. Compare with conservatism's human imperfection."),
+  ("Equality of outcome", "Rewards distributed more equally, not just equal chances to compete.", "Revolutionary socialists want near-absolute equality; social democrats want inequality narrowed; the Third Way stresses equality of opportunity."),
+  ("Social class", "A group sharing the same economic position; for socialists the main division in society and the driver of change.", "Marx and Engels: bourgeoisie and proletariat. Later socialists (Crosland, Giddens) argue class matters less in modern society."),
+  ("Historical materialism", "Marx's theory that the economic system shapes society, ideas and politics, and that history moves through class conflict.", "Marx and Engels. Link it to the dialectic and the prediction that capitalism will be overthrown."),
+  ("Revolutionary socialism", "Socialism can be reached only by overthrowing capitalism and the existing state.", "Marx and Engels; Rosa Luxemburg, who argued for spontaneous mass strike action and against reformism."),
+  ("Evolutionary socialism", "Socialism achieved gradually and peacefully through elections and parliament.", "Beatrice Webb: 'the inevitability of gradualness', with the state run by experts."),
+  ("Social democracy (revisionism)", "Reforming capitalism instead of abolishing it: a mixed economy, Keynesian management and a welfare state to reduce inequality.", "Anthony Crosland, The Future of Socialism (1956): socialism is about equality, not ownership."),
+  ("The Third Way", "A middle course between social democracy and neo-liberalism: accepting the market while investing in opportunity and community.", "Anthony Giddens; New Labour. Critics say it abandons socialism: use it for 'more disagreement than agreement' questions."),
+  ("Common ownership", "The means of production owned by the community or the state instead of private individuals.", "Central for Marxists and for Labour's old Clause IV (rewritten in 1995); revisionists treat it as one means among several."),
+ ]),
+ ("democracy-and-participation", "democracy-and-participation", "Democracy and participation", [
+  ("Direct democracy", "Citizens make decisions themselves, for example in a referendum, instead of through elected representatives.", "Examples: the 2016 EU referendum, the 2014 Scottish independence referendum, recall petitions and e-petitions."),
+  ("Representative democracy", "Citizens elect representatives who make decisions on their behalf and can be removed at the next election.", "Know the Burkean (trustee), delegate and mandate models of representation."),
+  ("Legitimacy", "The rightful use of power, accepted by those who are governed, usually because it comes from a free and fair election.", "Low turnout and a disproportional result are the usual challenges to a government's legitimacy."),
+  ("Participation crisis", "The claim that falling turnout and party membership show citizens are disengaging from politics.", "Balance it: turnout fell to 59% in 2001 and was about 60% in 2024, but pressure group activity, petitions and online campaigning have grown."),
+  ("Democratic deficit", "A gap between how a democracy should work and how it does, where decisions are made without enough accountability.", "Examples: the unelected House of Lords, safe seats under first past the post, low turnout."),
+  ("Franchise (suffrage)", "The right to vote in elections.", "Key Acts: 1832, 1918, 1928 and 1969. Current debates: votes at 16 and prisoners' voting rights."),
+  ("Pluralism", "Power is spread among many competing groups, so no single group dominates and government listens to a range of interests.", "Contrast with elitism: the view that well-funded insider groups and corporations dominate."),
+  ("Insider and outsider groups", "Insider groups are consulted by government; outsider groups are not and rely on public campaigns or direct action.", "Give one of each, with a recent success or failure, and say why its status helped or limited it."),
+  ("Think tank", "An organisation that researches and promotes policy ideas to influence government and parties.", "Examples from left and right; a common criticism is a lack of transparency over funding."),
+  ("Lobbying", "Trying to influence ministers, MPs or officials directly, often through paid professional lobbyists.", "Link to concerns about access and the 'revolving door', and to the statutory register of consultant lobbyists."),
+ ]),
+ ("uk-constitution", "british-constitution", "The UK constitution", [
+  ("Uncodified constitution", "A constitution not set out in a single document: its rules come from several sources.", "Do not write 'unwritten': much of it is written in statutes. Contrast with the codified US Constitution."),
+  ("Unentrenched", "Constitutional rules can be changed by an ordinary Act of Parliament; there is no special procedure.", "Example: the Fixed-term Parliaments Act 2011 was repealed in 2022 by a simple Act."),
+  ("Parliamentary sovereignty", "Parliament can make or unmake any law; no Parliament can bind its successors and no body can override an Act.", "A V Dicey's 'twin pillars' with the rule of law. Discuss how devolution, the Human Rights Act and referendums limit it in practice."),
+  ("Rule of law", "Everyone, including the government, is subject to the same law, applied by independent courts.", "Use the Miller cases (2017 and 2019), where the Supreme Court ruled against the government."),
+  ("Statute law", "Acts of Parliament; the highest source of the constitution.", "Examples of constitutional statutes: Human Rights Act 1998, Scotland Act 1998, Constitutional Reform Act 2005."),
+  ("Convention", "An unwritten rule of constitutional behaviour that is followed although it is not legally enforceable.", "Examples: collective ministerial responsibility, the Salisbury convention, the monarch giving Royal Assent."),
+  ("Common law", "Law developed by judges through their decisions in cases.", "Includes the royal prerogative powers, now exercised by ministers."),
+  ("Authoritative works", "Books accepted as guides to how the constitution operates.", "Erskine May on parliamentary procedure; Bagehot; Dicey; the Cabinet Manual."),
+  ("Devolution", "The transfer of powers from Westminster to elected bodies in Scotland, Wales and Northern Ireland, while Parliament stays sovereign in law.", "It is not federalism: the powers could legally be taken back. Devolution is asymmetric."),
+  ("Unitary state", "A state in which sovereignty lies in one central authority.", "Since devolution the UK is often called quasi-federal: unitary in law, increasingly federal in practice."),
+ ]),
+ ("parliament", "parliament", "Parliament", [
+  ("Scrutiny", "Parliament examining and challenging the work of the government.", "Methods: Prime Minister's Questions, select committees, debates, written questions. Say how effective each is."),
+  ("Select committee", "A cross-party committee of backbench MPs that examines the spending, policy and administration of a department.", "Chairs have been elected by the whole House since the 2010 Wright reforms. The Liaison Committee questions the Prime Minister."),
+  ("Public bill committee", "A committee that examines a bill line by line after second reading.", "Membership reflects the party balance, so the government has a majority and whips control it: a weak point of scrutiny."),
+  ("Backbencher", "An MP or peer who holds no government or shadow front-bench post.", "Look at rebellions, the Backbench Business Committee and urgent questions when judging backbench influence."),
+  ("The Opposition", "The largest party not in government, which scrutinises the government and offers itself as the alternative.", "It has Opposition Days and six questions at PMQs, but little power against a large majority."),
+  ("Salisbury convention", "The House of Lords does not block bills that carry out the governing party's manifesto commitments.", "With the Parliament Acts 1911 and 1949 (the Lords can delay most bills for about a year), it shows the Commons' primacy."),
+  ("Confidence and supply", "An agreement in which a smaller party backs a minority government on votes of confidence and the budget.", "Example: the Conservative and DUP agreement of 2017."),
+  ("Parliamentary privilege", "Legal protection for what is said in Parliament, so members can speak freely.", "It is one reason Parliament can hold powerful people to account."),
+  ("Legislative process", "First reading, second reading, committee stage, report stage, third reading, the other House, then Royal Assent.", "Know where most amendment happens (committee and report) and what 'ping-pong' between the Houses is."),
+  ("Elective dictatorship", "Lord Hailsham's phrase for a government with a Commons majority that can pass almost anything it wants.", "Use it for 'Parliament is ineffective' arguments, then balance with minority governments and rebellions, as in 2017 to 2019."),
+ ]),
+ ("electoral-systems", "elections-and-referendums", "Electoral systems and referendums", [
+  ("First past the post (FPTP)", "A plurality system in single-member constituencies: the candidate with the most votes wins, with no need for a majority.", "Used for UK general elections. In 2024 Labour won about 63% of the seats on about 34% of the vote."),
+  ("Additional Member System (AMS)", "A hybrid system: voters choose a constituency representative by FPTP and a party from a regional list that tops seats up towards proportionality.", "Used for the Scottish Parliament and the London Assembly, and for the Senedd until 2026, when Wales moved to a closed list system."),
+  ("Single Transferable Vote (STV)", "A proportional system in multi-member constituencies where voters rank candidates and a candidate needs a quota to be elected.", "Used for the Northern Ireland Assembly and Scottish local elections."),
+  ("Supplementary Vote (SV)", "A majoritarian system in which voters give a first and a second preference; if no one has a majority, the top two go to a run-off using second preferences.", "Used for mayors and Police and Crime Commissioners until the Elections Act 2022 replaced it with FPTP."),
+  ("Safe seat", "A constituency one party is almost certain to win.", "Leads to wasted votes and unequal vote value; parties focus on marginal seats."),
+  ("Wasted vote", "A vote that does not help to elect anyone: a vote for a losing candidate, or a surplus vote for the winner.", "A central criticism of FPTP; proportional systems reduce it."),
+  ("Proportional representation", "Any system that gives parties a share of seats close to their share of the vote.", "Usually produces multi-party systems and coalition; judge whether that is better or worse representation."),
+  ("Winner's bonus", "The tendency of FPTP to over-reward the leading party with seats.", "It turns a modest lead in votes into a working majority: the 'strong government' argument."),
+  ("Referendum", "A vote in which the electorate decides a single question.", "1975, 2011 (AV), 2014 (Scotland), 2016 (EU). Advisory in law, binding in practice."),
+  ("Mandate", "The authority to carry out policies, given by winning an election on a manifesto.", "Question the mandate when a government wins on a low share of the vote or governs in coalition."),
+ ]),
+ ("us-constitution-and-federalism", "us-constitution", "The US Constitution", [
+  ("Codified constitution", "A constitution set out in one authoritative document.", "The US Constitution of 1787: seven articles and 27 amendments."),
+  ("Entrenchment", "Protection of the constitution from easy change by requiring a special procedure to amend it.", "Amendments need two-thirds of both houses of Congress and three-quarters of the states."),
+  ("Separation of powers", "The legislature, executive and judiciary are separate branches with separate personnel.", "Richard Neustadt described it more accurately as 'separated institutions sharing powers'."),
+  ("Checks and balances", "Each branch has powers to limit the others.", "Examples: the presidential veto and the congressional override, Senate confirmation of appointments, judicial review, impeachment."),
+  ("Federalism", "Sovereignty is divided between the national (federal) government and the states.", "The Tenth Amendment reserves powers to the states. Know how the balance has shifted over time."),
+  ("Enumerated powers", "Powers the Constitution gives explicitly to the federal government.", "For Congress they are listed in Article I, Section 8."),
+  ("Implied powers", "Powers not stated but reasonably inferred from the enumerated ones.", "They come from the 'necessary and proper' (elastic) clause."),
+  ("Bill of Rights", "The first ten amendments, ratified in 1791, which protect individual rights against the federal government.", "First Amendment (speech, religion), Second (arms), and the Tenth on states' powers."),
+  ("Judicial review", "The power of the Supreme Court to declare laws and executive actions unconstitutional.", "Established in Marbury v Madison (1803); it is not written in the Constitution."),
+  ("Bipartisanship", "Cooperation between the two main parties, which the system of divided powers often needs in order to work.", "Growing partisanship makes gridlock more likely under divided government."),
+ ]),
+]
+for edx, aqa, name, cards in DECKS:
+    for folder, slug in ((root / "src/data/decks", edx), (root / "boards/aqa/decks", aqa)):
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f"{slug}.json").write_text(json.dumps({"topic": slug, "name": name, "checked": False,
+            "terms": [{"term": t, "definition": d, "examiner": e} for t, d, e in cards]}, ensure_ascii=False, indent=1), encoding="utf-8")
+print(len(DECKS), "decks per board,", sum(len(d[3]) for d in DECKS), "cards")

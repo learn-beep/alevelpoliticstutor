@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { decks } from '../../lib/decks';
+import { board } from '../../lib/data';
+---
+<Base title={`${board.qual} flashcards: key terms and thinkers by topic`} description={`Free flashcards for ${board.qual}: the key terms and thinkers for each topic, with an exam tip on each and spaced repetition saved in your browser.`} context="flashcards" leadLine="Terms learned but the essays still stuck in Level 3? That's what a tutor fixes.">
+  <h1>Flashcards</h1>
+  <p>Key terms and definitions for each topic as flip cards, with spaced repetition saved in your browser. Each card carries a tip on how to use the term in an answer. The AO1 marks in every question are for accurate, precise knowledge: a term defined exactly and tied to an example, or a thinker tied to the right idea, is what the analysis is built on. Decks for the remaining topics are being written.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Topic</th><th>Terms</th></tr></thead>
+    <tbody>{decks.map((d) => <tr><td><a href={`/questions/${d.topic}/`}>{d.name}</a></td><td><a href={`/questions/${d.topic}/terms/`}>{d.terms.length} terms</a></td></tr>)}</tbody>
+  </table></div>
+  <h2>How to use them</h2>
+  <ul>
+    <li>Say the answer out loud before you flip. Then be honest with "Knew it" or "Didn't know it": the cards you miss come back every round, the ones you know come back less often.</li>
+    <li>The target is the definition a mark scheme would accept: one precise sentence, then a recent example you could use in an essay.</li>
+    <li>"Print all" on any deck gives you paper cards.</li>
+  </ul>
+</Base>

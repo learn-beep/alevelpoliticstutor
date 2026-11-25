@@ -1,0 +1,107 @@
+{
+ "source": "Pearson's published grade boundaries for A Level Politics (9PL0), out of 252: three 84-mark papers added together. Read from Pearson's grade boundary documents for June 2024, June 2025 and June 2026; earlier years are not shown because we have not checked them against Pearson's documents.",
+ "routes": [
+  {
+   "key": "3A",
+   "label": "Route with Paper 3A (USA)",
+   "rows": [
+    {
+     "series": "June 2026",
+     "max": 252,
+     "A*": 177,
+     "A": 158,
+     "B": 134,
+     "C": 111,
+     "D": 88,
+     "E": 65
+    },
+    {
+     "series": "June 2025",
+     "max": 252,
+     "A*": 177,
+     "A": 157,
+     "B": 134,
+     "C": 111,
+     "D": 88,
+     "E": 66
+    },
+    {
+     "series": "June 2024",
+     "max": 252,
+     "A*": 177,
+     "A": 156,
+     "B": 132,
+     "C": 108,
+     "D": 84,
+     "E": 60
+    }
+   ]
+  },
+  {
+   "key": "3B",
+   "label": "Route with Paper 3B (Global)",
+   "rows": [
+    {
+     "series": "June 2026",
+     "max": 252,
+     "A*": 179,
+     "A": 160,
+     "B": 136,
+     "C": 112,
+     "D": 88,
+     "E": 64
+    },
+    {
+     "series": "June 2025",
+     "max": 252,
+     "A*": 177,
+     "A": 158,
+     "B": 135,
+     "C": 112,
+     "D": 90,
+     "E": 68
+    },
+    {
+     "series": "June 2024",
+     "max": 252,
+     "A*": 180,
+     "A": 159,
+     "B": 135,
+     "C": 111,
+     "D": 87,
+     "E": 64
+    }
+   ]
+  }
+ ],
+ "asSource": "AS Politics (8PL0), out of 120: two 60-mark papers. From the same Pearson documents.",
+ "as": [
+  {
+   "series": "June 2026",
+   "max": 120,
+   "A": 88,
+   "B": 80,
+   "C": 72,
+   "D": 64,
+   "E": 57
+  },
+  {
+   "series": "June 2025",
+   "max": 120,
+   "A": 84,
+   "B": 76,
+   "C": 68,
+   "D": 61,
+   "E": 54
+  },
+  {
+   "series": "June 2024",
+   "max": 120,
+   "A": 88,
+   "B": 79,
+   "C": 71,
+   "D": 63,
+   "E": 55
+  }
+ ]
+}

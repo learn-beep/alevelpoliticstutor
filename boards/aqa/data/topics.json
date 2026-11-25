@@ -1,0 +1,1881 @@
+[
+{
+"slug": "british-constitution",
+"name": "The British constitution",
+"group": "UK government",
+"code": "3.1.1.1",
+"sections": [
+{
+"code": "3.1.1.1",
+"title": "The nature and sources of the British Constitution",
+"statements": [
+"3.1.1.1(a)",
+"3.1.1.1(b)",
+"3.1.1.1(c)",
+"3.1.1.1(d)",
+"3.1.1.1(e)",
+"3.1.1.1(f)",
+"3.1.1.1(g)",
+"3.1.1.1(h)",
+"3.1.1.1(i)",
+"3.1.1.1(j)"
+]
+}
+],
+"statements": [
+"3.1.1.1(a)",
+"3.1.1.1(b)",
+"3.1.1.1(c)",
+"3.1.1.1(d)",
+"3.1.1.1(e)",
+"3.1.1.1(f)",
+"3.1.1.1(g)",
+"3.1.1.1(h)",
+"3.1.1.1(i)",
+"3.1.1.1(j)"
+],
+"statementText": {
+"3.1.1.1(a)": "The significance of the following historical documents to the …: Magna Carta (1215)",
+"3.1.1.1(b)": "The significance of the following historical documents to the …: Bill of Rights (1689)",
+"3.1.1.1(c)": "The significance of the following historical documents to the …: Act of Settlement (1701)",
+"3.1.1.1(d)": "The significance of the following historical documents to the …: Parliaments Acts (1911 and 1949).",
+"3.1.1.1(e)": "The nature and sources of the British constitution",
+"3.1.1.1(f)": "Contemporary legislation and current issues regarding rights",
+"3.1.1.1(g)": "Issues and debates around recent constitutional changes",
+"3.1.1.1(h)": "Debates about the extent of rights in the UK",
+"3.1.1.1(i)": "Two examples of constitutional changes since 1997, such as the establishment of devolved legislative bodies in constituent countries of the UK, the introduction of a Freedom of Information Act, adoption of the Human Rights Act, changing composition of the House of Lords",
+"3.1.1.1(j)": "Areas where individual and collective rights are in agreement and where they are in conflict."
+},
+"assessed": [
+"3.1.1.1(e)",
+"3.1.1.1(f)",
+"3.1.1.1(g)",
+"3.1.1.1(h)"
+],
+"asStatements": [],
+"keyTerms": [
+"codified",
+"uncodified",
+"statute",
+"common law",
+"conventions",
+"authoritative opinions",
+"The royal prerogative",
+"rule of law",
+"parliamentary sovereignty",
+"individual and collective rights"
+],
+"parts": 7,
+"marks": 143,
+"essays": 5,
+"types": {
+"Extract question": 1,
+"Essay": 4,
+"Short question": 2
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "parliament",
+"name": "Parliament",
+"group": "UK government",
+"code": "3.1.1.2",
+"sections": [
+{
+"code": "3.1.1.2",
+"title": "The structure and role of Parliament",
+"statements": [
+"3.1.1.2(a)",
+"3.1.1.2(b)",
+"3.1.1.2(c)",
+"3.1.1.2(d)",
+"3.1.1.2(e)",
+"3.1.1.2(f)"
+]
+}
+],
+"statements": [
+"3.1.1.2(a)",
+"3.1.1.2(b)",
+"3.1.1.2(c)",
+"3.1.1.2(d)",
+"3.1.1.2(e)",
+"3.1.1.2(f)"
+],
+"statementText": {
+"3.1.1.2(a)": "Scrutiny of the executive and how effective scrutiny of the executive is in practice",
+"3.1.1.2(b)": "Parliamentary debate and the legislative process: Commons; Lords",
+"3.1.1.2(c)": "Theories of representation - Burkean, delegate, mandate theories",
+"3.1.1.2(d)": "The roles and influence of MPs and peers",
+"3.1.1.2(e)": "The significance of Commons and Lords:: work of committees; role of the opposition; the extent of Parliament’s influence on government decisions:; Party discipline enables the government to routinely outvote opposition; government control of civil servants’ appearances before Select Committees; membership of those committees is largely controlled by the Whips' offices.",
+"3.1.1.2(f)": "Interactions of parliament and other branches of government."
+},
+"assessed": [
+"3.1.1.2(b)",
+"3.1.1.2(c)",
+"3.1.1.2(d)",
+"3.1.1.2(e)"
+],
+"asStatements": [],
+"keyTerms": [
+"scrutiny of executive",
+"Commons",
+"Lords",
+"MPs and peers",
+"delegates and trustees",
+"Burkean theories of representation",
+"delegate theories",
+"mandate theories",
+"trustees",
+"parliamentary privilege",
+"opposition",
+"legislation",
+"debate",
+"redress of grievances",
+"campaign",
+"referendum"
+],
+"parts": 10,
+"marks": 170,
+"essays": 5,
+"types": {
+"Short question": 5,
+"Extract question": 2,
+"Essay": 3
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "prime-minister-and-cabinet",
+"name": "The Prime Minister and cabinet",
+"group": "UK government",
+"code": "3.1.1.3",
+"sections": [
+{
+"code": "3.1.1.3",
+"title": "The Prime Minister and cabinet",
+"statements": [
+"3.1.1.3(a)",
+"3.1.1.3(b)",
+"3.1.1.3(c)",
+"3.1.1.3(d)",
+"3.1.1.3(e)"
+]
+}
+],
+"statements": [
+"3.1.1.3(a)",
+"3.1.1.3(b)",
+"3.1.1.3(c)",
+"3.1.1.3(d)",
+"3.1.1.3(e)"
+],
+"statementText": {
+"3.1.1.3(a)": "How policy is made",
+"3.1.1.3(b)": "The relationship between Prime Minister and cabinet",
+"3.1.1.3(c)": "The difference between individual and collective responsibility. Examples might include:: resignation of Sir Thomas Dugdale – Crichel Down (1954); resignation of Iain Duncan Smith over Welfare Reforms (2016)",
+"3.1.1.3(d)": "Two examples that demonstrate the power of the Prime Minister and cabinet to dictate events and determine policy making. One example must be from 1945‒1997. The second example must be from 1997 to the present. Examples might include:: introduction of poll tax (1990); invasion of Iraq (2003)",
+"3.1.1.3(e)": "Government/parliament relations – accountability/interest."
+},
+"assessed": [
+"3.1.1.3(a)",
+"3.1.1.3(b)",
+"3.1.1.3(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"core executive",
+"prime minister",
+"primus inter pares",
+"cabinet",
+"inner cabinet",
+"cabinet committee",
+"individual and collective responsibility",
+"accountability"
+],
+"parts": 8,
+"marks": 152,
+"essays": 5,
+"types": {
+"Essay": 5,
+"Short question": 3
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "judiciary",
+"name": "The judiciary",
+"group": "UK government",
+"code": "3.1.1.4",
+"sections": [
+{
+"code": "3.1.1.4",
+"title": "The judiciary",
+"statements": [
+"3.1.1.4(a)",
+"3.1.1.4(b)",
+"3.1.1.4(c)",
+"3.1.1.4(d)"
+]
+}
+],
+"statements": [
+"3.1.1.4(a)",
+"3.1.1.4(b)",
+"3.1.1.4(c)",
+"3.1.1.4(d)"
+],
+"statementText": {
+"3.1.1.4(a)": "The composition of the judiciary and the appointments process",
+"3.1.1.4(b)": "The role of the Supreme Court and its impact on government, legislature and policy process",
+"3.1.1.4(c)": "Judicial influence on government",
+"3.1.1.4(d)": "Importance of ultra vires, judicial review and the Supreme Court's interactions with and influence over the legislative and policy making processes."
+},
+"assessed": [
+"3.1.1.4(a)",
+"3.1.1.4(c)",
+"3.1.1.4(d)"
+],
+"asStatements": [],
+"keyTerms": [
+"Supreme Court",
+"judicial independence and impartiality",
+"separation of powers",
+"ultra vires",
+"judicial review"
+],
+"parts": 4,
+"marks": 68,
+"essays": 2,
+"types": {
+"Essay": 2,
+"Short question": 2
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "devolution",
+"name": "Devolution",
+"group": "UK government",
+"code": "3.1.1.5",
+"sections": [
+{
+"code": "3.1.1.5",
+"title": "Devolution",
+"statements": [
+"3.1.1.5(a)",
+"3.1.1.5(b)",
+"3.1.1.5(c)",
+"3.1.1.5(d)"
+]
+}
+],
+"statements": [
+"3.1.1.5(a)",
+"3.1.1.5(b)",
+"3.1.1.5(c)",
+"3.1.1.5(d)"
+],
+"statementText": {
+"3.1.1.5(a)": "The roles, powers and responsibilities of the different devolved bodies in the UK",
+"3.1.1.5(b)": "Debate around devolution in England",
+"3.1.1.5(c)": "Existing devolution in England",
+"3.1.1.5(d)": "Impact of devolution on government of the UK."
+},
+"assessed": [
+"3.1.1.5(d)"
+],
+"asStatements": [],
+"keyTerms": [
+"devolution",
+"The Scottish Parliament and Government",
+"The Welsh Assembly and Government",
+"The Northern Ireland Assembly and Executive"
+],
+"parts": 2,
+"marks": 50,
+"essays": 2,
+"types": {
+"Essay": 2
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "democracy-and-participation",
+"name": "Democracy and participation",
+"group": "UK politics",
+"code": "3.1.2.1",
+"sections": [
+{
+"code": "3.1.2.1",
+"title": "Democracy and participation",
+"statements": [
+"3.1.2.1(a)",
+"3.1.2.1(b)",
+"3.1.2.1(c)",
+"3.1.2.1(d)",
+"3.1.2.1(e)",
+"3.1.2.1(f)",
+"3.1.2.1(g)"
+]
+}
+],
+"statements": [
+"3.1.2.1(a)",
+"3.1.2.1(b)",
+"3.1.2.1(c)",
+"3.1.2.1(d)",
+"3.1.2.1(e)",
+"3.1.2.1(f)",
+"3.1.2.1(g)"
+],
+"statementText": {
+"3.1.2.1(a)": "Development of the suffrage in the UK – debates and issues: How suffrage has changed since the Great Reform Act (1832) to the present",
+"3.1.2.1(b)": "Development of the suffrage in the UK – debates and issues: Debates regarding gender, class, ethnicity and age",
+"3.1.2.1(c)": "Development of the suffrage in the UK – debates and issues: The significance of the Chartists, Suffragists and Suffragettes",
+"3.1.2.1(d)": "Development of the suffrage in the UK – debates and issues: Suffrage as a human right.",
+"3.1.2.1(e)": "The nature of democracy",
+"3.1.2.1(f)": "Different types of democracy – direct democracy, representative government",
+"3.1.2.1(g)": "Patterns of participation and different forms of participation."
+},
+"assessed": [
+"3.1.2.1(e)",
+"3.1.2.1(f)",
+"3.1.2.1(g)"
+],
+"asStatements": [],
+"keyTerms": [
+"direct democracy",
+"representative democracy",
+"suffrage",
+"participation",
+"partisan dealignment"
+],
+"parts": 2,
+"marks": 50,
+"essays": 2,
+"types": {
+"Essay": 2
+},
+"papers": [
+"Paper 1"
+],
+"asOrA": "A level"
+},
+{
+"slug": "elections-and-referendums",
+"name": "Elections and referendums",
+"group": "UK politics",
+"code": "3.1.2.2",
+"sections": [
+{
+"code": "3.1.2.2",
+"title": "Elections and referendums",
+"statements": [
+"3.1.2.2(a)",
+"3.1.2.2(b)",
+"3.1.2.2(c)",
+"3.1.2.2(d)",
+"3.1.2.2(e)",
+"3.1.2.2(f)",
+"3.1.2.2(g)",
+"3.1.2.2(h)",
+"3.1.2.2(i)",
+"3.1.2.2(j)",
+"3.1.2.2(k)",
+"3.1.2.2(l)"
+]
+}
+],
+"statements": [
+"3.1.2.2(a)",
+"3.1.2.2(b)",
+"3.1.2.2(c)",
+"3.1.2.2(d)",
+"3.1.2.2(e)",
+"3.1.2.2(f)",
+"3.1.2.2(g)",
+"3.1.2.2(h)",
+"3.1.2.2(i)",
+"3.1.2.2(j)",
+"3.1.2.2(k)",
+"3.1.2.2(l)"
+],
+"statementText": {
+"3.1.2.2(a)": "The characteristics of different systems used in parliamentary …: Debates and issues around the performance of those systems",
+"3.1.2.2(b)": "The characteristics of different systems used in parliamentary …: The advantages and disadvantages of those systems",
+"3.1.2.2(c)": "The characteristics of different systems used in parliamentary …: Three key elections since 1945 should be selected for detailed study. These should include:: the 1997 general election; one election from before 1997; one election since 1997.",
+"3.1.2.2(d)": "The study of these elections, the wider political context in which …: Patterns of voting behaviour/changes over time – as revealed by relevant national data sources, and explanations of how and why they varied in different elections",
+"3.1.2.2(e)": "The study of these elections, the wider political context in which …: The influence of the media on the outcomes",
+"3.1.2.2(f)": "The study of these elections, the wider political context in which …: The reasons for and the impact of party policies on the outcomes",
+"3.1.2.2(g)": "The study of these elections, the wider political context in which …: The reasons for and the influence of manifestos on the outcomes",
+"3.1.2.2(h)": "The study of these elections, the wider political context in which …: The impact of campaigns and leadership on the outcomes",
+"3.1.2.2(i)": "The study of these elections, the wider political context in which …: The role of elections and their influence on policy and policy making",
+"3.1.2.2(j)": "The study of these elections, the wider political context in which …: Likely effects of the electoral system on the party system.",
+"3.1.2.2(k)": "Elections chosen to exemplify: an election resulting in a landslide victory for one party; an election where results reveal a clear discrepancy between the number of votes and the number of seats gained; an election which shows how large numbers of voters are effectively disenfranchised by the preponderance of voters for one party in large areas of the country; an election the outcome of which is greatly influenced by a particular leadership style or personality",
+"3.1.2.2(l)": "The nature and use of referendums in the UK and their impact."
+},
+"assessed": [
+"3.1.2.2(c)",
+"3.1.2.2(d)",
+"3.1.2.2(e)",
+"3.1.2.2(h)",
+"3.1.2.2(i)",
+"3.1.2.2(j)",
+"3.1.2.2(l)"
+],
+"asStatements": [],
+"keyTerms": [
+"majoritarian and proportional electoral systems",
+"representative democracy",
+"suffrage",
+"participation",
+"voting behaviour",
+"manifesto",
+"campaign",
+"referendums"
+],
+"parts": 10,
+"marks": 154,
+"essays": 4,
+"types": {
+"Short question": 6,
+"Extract question": 2,
+"Essay": 2
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "political-parties",
+"name": "Political parties",
+"group": "UK politics",
+"code": "3.1.2.3",
+"sections": [
+{
+"code": "3.1.2.3",
+"title": "Political parties",
+"statements": [
+"3.1.2.3(a)",
+"3.1.2.3(b)",
+"3.1.2.3(c)",
+"3.1.2.3(d)",
+"3.1.2.3(e)",
+"3.1.2.3(f)",
+"3.1.2.3(g)"
+]
+}
+],
+"statements": [
+"3.1.2.3(a)",
+"3.1.2.3(b)",
+"3.1.2.3(c)",
+"3.1.2.3(d)",
+"3.1.2.3(e)",
+"3.1.2.3(f)",
+"3.1.2.3(g)"
+],
+"statementText": {
+"3.1.2.3(a)": "The origins, ideas and development of the Conservative, Labour, and Liberal Democrat parties and how these have helped shape their current policies",
+"3.1.2.3(b)": "Party structures and functions of Conservative, Labour and Liberal Democrat parties",
+"3.1.2.3(c)": "Issues and debates around party funding",
+"3.1.2.3(d)": "Relations with, and influence of, the media",
+"3.1.2.3(e)": "Factors affecting electoral outcomes",
+"3.1.2.3(f)": "Policies of minor parties and their impact on political debates and political agenda",
+"3.1.2.3(g)": "Development towards a multi-party system in the UK and its impact on government and policy."
+},
+"assessed": [
+"3.1.2.3(a)",
+"3.1.2.3(b)",
+"3.1.2.3(c)",
+"3.1.2.3(g)"
+],
+"asStatements": [],
+"keyTerms": [
+"ideology",
+"party structure",
+"party systems",
+"party funding",
+"party functions",
+"minor parties",
+"political agenda"
+],
+"parts": 9,
+"marks": 193,
+"essays": 7,
+"types": {
+"Short question": 2,
+"Essay": 6,
+"Extract question": 1
+},
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "pressure-groups",
+"name": "Pressure groups",
+"group": "UK politics",
+"code": "3.1.2.4",
+"sections": [
+{
+"code": "3.1.2.4",
+"title": "Pressure groups",
+"statements": [
+"3.1.2.4(a)",
+"3.1.2.4(b)",
+"3.1.2.4(c)",
+"3.1.2.4(d)",
+"3.1.2.4(e)",
+"3.1.2.4(f)"
+]
+}
+],
+"statements": [
+"3.1.2.4(a)",
+"3.1.2.4(b)",
+"3.1.2.4(c)",
+"3.1.2.4(d)",
+"3.1.2.4(e)",
+"3.1.2.4(f)"
+],
+"statementText": {
+"3.1.2.4(a)": "Pressure groups and democracy – pluralism",
+"3.1.2.4(b)": "Other influences on government and parliament:: think tanks; lobbyists; corporations; media",
+"3.1.2.4(c)": "Typologies of pressure groups, including a detailed study of one insider and one outsider group",
+"3.1.2.4(d)": "Methods used by pressure groups",
+"3.1.2.4(e)": "Factors likely to affect the political influence of different groups, such as membership and resources",
+"3.1.2.4(f)": "Links with political parties, government and the media."
+},
+"assessed": [
+"3.1.2.4(a)",
+"3.1.2.4(d)"
+],
+"asStatements": [],
+"keyTerms": [
+"pluralism",
+"political agenda",
+"insider and outsider pressure groups",
+"promotional and interest groups"
+],
+"parts": 4,
+"marks": 52,
+"essays": 1,
+"types": {
+"Short question": 3,
+"Extract question": 1
+},
+"papers": [
+"Paper 1"
+],
+"asOrA": "A level"
+},
+{
+"slug": "european-union",
+"name": "The European Union",
+"group": "UK politics",
+"code": "3.1.2.5",
+"sections": [
+{
+"code": "3.1.2.5",
+"title": "The European Union",
+"statements": [
+"3.1.2.5(a)",
+"3.1.2.5(b)"
+]
+}
+],
+"statements": [
+"3.1.2.5(a)",
+"3.1.2.5(b)"
+],
+"statementText": {
+"3.1.2.5(a)": "Aims of the EU and the extent to which they have been achieved",
+"3.1.2.5(b)": "The impact of the EU on UK politics and policy making."
+},
+"assessed": [
+"3.1.2.5(b)"
+],
+"asStatements": [],
+"keyTerms": [
+"EU institutions"
+],
+"parts": 2,
+"marks": 18,
+"essays": 0,
+"types": {
+"Short question": 2
+},
+"papers": [
+"Paper 1"
+],
+"asOrA": "A level"
+},
+{
+"slug": "us-constitution",
+"name": "The US Constitution",
+"group": "US government and politics",
+"code": "3.2.1.1",
+"sections": [
+{
+"code": "3.2.1.1",
+"title": "The constitutional framework of US government",
+"statements": [
+"3.2.1.1(a)",
+"3.2.1.1(b)",
+"3.2.1.1(c)",
+"3.2.1.1(d)",
+"3.2.1.1(e)",
+"3.2.1.1(f)",
+"3.2.1.1(g)",
+"3.2.1.1(h)"
+]
+}
+],
+"statements": [
+"3.2.1.1(a)",
+"3.2.1.1(b)",
+"3.2.1.1(c)",
+"3.2.1.1(d)",
+"3.2.1.1(e)",
+"3.2.1.1(f)",
+"3.2.1.1(g)",
+"3.2.1.1(h)"
+],
+"statementText": {
+"3.2.1.1(a)": "The nature and significance of the US Constitution",
+"3.2.1.1(b)": "The significance of constitutional principles",
+"3.2.1.1(c)": "Framework of government laid down in the US Constitution",
+"3.2.1.1(d)": "Federal system of government",
+"3.2.1.1(e)": "Federal state relations",
+"3.2.1.1(f)": "Amendment process",
+"3.2.1.1(g)": "Debates concerning the importance of the US Constitution to the working of contemporary US government",
+"3.2.1.1(h)": "Protection of civil liberties and rights under the US Constitution, Bill of Rights, and Supreme Court rulings."
+},
+"assessed": [
+"3.2.1.1(b)",
+"3.2.1.1(d)",
+"3.2.1.1(g)"
+],
+"asStatements": [],
+"keyTerms": [
+"US Constitution",
+"Bill of Rights",
+"separation of powers",
+"checks and balances",
+"federalism"
+],
+"parts": 6,
+"marks": 118,
+"essays": 4,
+"types": {
+"Essay": 3,
+"Extract question": 1,
+"Short question": 2
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "congress",
+"name": "Congress",
+"group": "US government and politics",
+"code": "3.2.1.2",
+"sections": [
+{
+"code": "3.2.1.2",
+"title": "The legislative branch of government: Congress",
+"statements": [
+"3.2.1.2(a)",
+"3.2.1.2(b)",
+"3.2.1.2(c)",
+"3.2.1.2(d)",
+"3.2.1.2(e)",
+"3.2.1.2(f)",
+"3.2.1.2(g)"
+]
+}
+],
+"statements": [
+"3.2.1.2(a)",
+"3.2.1.2(b)",
+"3.2.1.2(c)",
+"3.2.1.2(d)",
+"3.2.1.2(e)",
+"3.2.1.2(f)",
+"3.2.1.2(g)"
+],
+"statementText": {
+"3.2.1.2(a)": "The structure, role and powers of the US Congress",
+"3.2.1.2(b)": "Composition of Congress, the different terms of office and party allegiance",
+"3.2.1.2(c)": "Debates concerning the functions, powers and effectiveness of Congress in legislation, oversight and the power of the purse",
+"3.2.1.2(d)": "Party system and committee system and their significance within Congress",
+"3.2.1.2(e)": "Representative role of senators and representatives",
+"3.2.1.2(f)": "Relative strengths of the House of Representatives and the Senate",
+"3.2.1.2(g)": "Relationship of Congress to the executive branch of government and the Supreme Court."
+},
+"assessed": [
+"3.2.1.2(a)",
+"3.2.1.2(c)",
+"3.2.1.2(d)"
+],
+"asStatements": [],
+"keyTerms": [
+"Congress",
+"House of Representatives",
+"Senate",
+"oversight",
+"committee System"
+],
+"parts": 7,
+"marks": 95,
+"essays": 2,
+"types": {
+"Short question": 5,
+"Extract question": 1,
+"Essay": 1
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "president",
+"name": "The President",
+"group": "US government and politics",
+"code": "3.2.1.3",
+"sections": [
+{
+"code": "3.2.1.3",
+"title": "The executive branch of government: President",
+"statements": [
+"3.2.1.3(a)",
+"3.2.1.3(b)",
+"3.2.1.3(c)",
+"3.2.1.3(d)",
+"3.2.1.3(e)",
+"3.2.1.3(f)"
+]
+}
+],
+"statements": [
+"3.2.1.3(a)",
+"3.2.1.3(b)",
+"3.2.1.3(c)",
+"3.2.1.3(d)",
+"3.2.1.3(e)",
+"3.2.1.3(f)"
+],
+"statementText": {
+"3.2.1.3(a)": "Sources of presidential power: selecting two relevant examples to demonstrate how these have been used by different presidents",
+"3.2.1.3(b)": "Difference between formal powers (enumerated and inherent powers outlined in Article 2 of the constitution) and informal powers (President as de facto party leader, agenda setter, world leader, modern developments eg stretching of implied powers and the creation of institutions such as Executive Office of the President (EXOP))",
+"3.2.1.3(c)": "Constraints on President’s ability to exercise those powers:: the effectiveness of formal checks and balances; key variables such as party support in Congress; the prevailing orientation of the Supreme Court; the attitudes of the media and public opinion",
+"3.2.1.3(d)": "The relationship between the presidency and other institutions eg the cabinet, the Executive Office of the President (EXOP), the federal bureaucracy and federal agencies, and why this relationship varies from one president to another",
+"3.2.1.3(e)": "One example that shows the waxing and waning of presidential power: eg Franklin D. Roosevelt (FDR) and Executive Office of the President (EXOP), John F. Kennedy (JFK) and the Cuban missile crisis, Reagan and Clinton’s relationships with Congress, significance of which party controls Congress",
+"3.2.1.3(f)": "The debate about the ‘Imperial versus Imperilled Presidency’."
+},
+"assessed": [
+"3.2.1.3(b)",
+"3.2.1.3(c)",
+"3.2.1.3(f)"
+],
+"asStatements": [],
+"keyTerms": [
+"The Executive",
+"The President",
+"formal powers",
+"informal powers",
+"checks and balances",
+"imperial presidency",
+"imperilled presidency"
+],
+"parts": 6,
+"marks": 118,
+"essays": 4,
+"types": {
+"Short question": 2,
+"Essay": 3,
+"Extract question": 1
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "us-supreme-court",
+"name": "The US Supreme Court",
+"group": "US government and politics",
+"code": "3.2.1.4",
+"sections": [
+{
+"code": "3.2.1.4",
+"title": "The judicial branch of government",
+"statements": [
+"3.2.1.4(a)",
+"3.2.1.4(b)",
+"3.2.1.4(c)",
+"3.2.1.4(d)",
+"3.2.1.4(e)",
+"3.2.1.4(f)",
+"3.2.1.4(g)",
+"3.2.1.4(h)"
+]
+}
+],
+"statements": [
+"3.2.1.4(a)",
+"3.2.1.4(b)",
+"3.2.1.4(c)",
+"3.2.1.4(d)",
+"3.2.1.4(e)",
+"3.2.1.4(f)",
+"3.2.1.4(g)",
+"3.2.1.4(h)"
+],
+"statementText": {
+"3.2.1.4(a)": "Process of selection and appointment of Supreme Court judges",
+"3.2.1.4(b)": "Current composition",
+"3.2.1.4(c)": "The nature of judicial power",
+"3.2.1.4(d)": "The constitutional role of the Supreme Court:: Supreme Court as the guardian of the constitution/constitutional interpretation; Supreme Court as protector of citizens’ rights",
+"3.2.1.4(e)": "The significance of judicial review",
+"3.2.1.4(f)": "Debates about the political significance of the Supreme Court",
+"3.2.1.4(g)": "Two examples of landmark rulings and related debates and controversies: these are Court decisions which establish a significant new legal principle or concept, or otherwise substantially change the interpretation of existing law. The following are a guide to some of the wide range of landmark cases that could be taught:; The Warren Court 1954–1969; Brown vs Topeka Board of Education (1954); Miranda vs Arizona (1966); The Burger Court 1969–1986; Roe vs Wade (1973); United States vs Nixon (1974); The Rehnquist Court 1986–2005; Texas vs Johnston (1989); Bush vs Gore (2000); The Roberts Court 2005 – present; District of Columbia vs Heller (2008); Obergefell vs Hodges (2015)",
+"3.2.1.4(h)": "Significance of the judiciary in shaping one area of public policy in terms of, for example, federalism, civil rights, race, gender, punishment."
+},
+"assessed": [
+"3.2.1.4(f)"
+],
+"asStatements": [],
+"keyTerms": [
+"Supreme Court",
+"judicial activism",
+"judicial restraint",
+"judicial review",
+"strict and loose constructionism"
+],
+"parts": 3,
+"marks": 75,
+"essays": 3,
+"types": {
+"Essay": 2,
+"Extract question": 1
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "us-elections-and-direct-democracy",
+"name": "US elections and direct democracy",
+"group": "US government and politics",
+"code": "3.2.1.5",
+"sections": [
+{
+"code": "3.2.1.5",
+"title": "The electoral process and direct democracy",
+"statements": [
+"3.2.1.5(a)",
+"3.2.1.5(b)",
+"3.2.1.5(c)",
+"3.2.1.5(d)",
+"3.2.1.5(e)",
+"3.2.1.5(f)",
+"3.2.1.5(g)",
+"3.2.1.5(h)",
+"3.2.1.5(i)",
+"3.2.1.5(j)",
+"3.2.1.5(k)"
+]
+}
+],
+"statements": [
+"3.2.1.5(a)",
+"3.2.1.5(b)",
+"3.2.1.5(c)",
+"3.2.1.5(d)",
+"3.2.1.5(e)",
+"3.2.1.5(f)",
+"3.2.1.5(g)",
+"3.2.1.5(h)",
+"3.2.1.5(i)",
+"3.2.1.5(j)",
+"3.2.1.5(k)"
+],
+"statementText": {
+"3.2.1.5(a)": "The electoral systems used in the USA",
+"3.2.1.5(b)": "Main characteristics of presidential and congressional elections and campaigns",
+"3.2.1.5(c)": "Candidate selection and nomination:: primaries; caucuses; national nominating conventions",
+"3.2.1.5(d)": "Debates concerning the workings, outcomes and impact of the electoral college system on campaigns",
+"3.2.1.5(e)": "Factors determining electoral outcomes:: money; media; issues; leadership; the significance of incumbency",
+"3.2.1.5(f)": "Debates about campaign finance",
+"3.2.1.5(g)": "Direct democracy at state level:: referendums, initiatives, propositions, recall elections and debates concerning their use",
+"3.2.1.5(h)": "Voting behaviour and the main variables affecting the way people vote in the USA",
+"3.2.1.5(i)": "Links between parties and their core voting coalitions",
+"3.2.1.5(j)": "Factors in voting behaviour:: issues, candidates; the significance of recent (post 1980) and historic (eg 1932 and 1968) re-aligning elections can be used to illustrate arguments relating to factors influencing voting",
+"3.2.1.5(k)": "Split ticket voting and high levels of abstention in US elections."
+},
+"assessed": [
+"3.2.1.5(c)",
+"3.2.1.5(e)",
+"3.2.1.5(g)",
+"3.2.1.5(h)"
+],
+"asStatements": [],
+"keyTerms": [
+"electoral college system",
+"primaries",
+"caucuses",
+"national nominating conventions",
+"direct democracy",
+"voting behaviour",
+"popular vote",
+"split ticket voting",
+"abstention",
+"incumbency"
+],
+"parts": 6,
+"marks": 86,
+"essays": 2,
+"types": {
+"Short question": 4,
+"Extract question": 2
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "us-political-parties",
+"name": "US political parties",
+"group": "US government and politics",
+"code": "3.2.1.6",
+"sections": [
+{
+"code": "3.2.1.6",
+"title": "Political parties",
+"statements": [
+"3.2.1.6(a)",
+"3.2.1.6(b)",
+"3.2.1.6(c)",
+"3.2.1.6(d)",
+"3.2.1.6(e)",
+"3.2.1.6(f)",
+"3.2.1.6(g)"
+]
+}
+],
+"statements": [
+"3.2.1.6(a)",
+"3.2.1.6(b)",
+"3.2.1.6(c)",
+"3.2.1.6(d)",
+"3.2.1.6(e)",
+"3.2.1.6(f)",
+"3.2.1.6(g)"
+],
+"statementText": {
+"3.2.1.6(a)": "The two main political parties and their:: ideologies; values; policies; traditions; party organisation",
+"3.2.1.6(b)": "The ideological changes in both the Democratic and Republican parties making them more distinct and polarized",
+"3.2.1.6(c)": "Factionalised nature of parties and internal divisions",
+"3.2.1.6(d)": "Debates concerning party decline or renewal",
+"3.2.1.6(e)": "Weakness of US parties",
+"3.2.1.6(f)": "The two party dominance in US politics",
+"3.2.1.6(g)": "Significance of third parties and independent candidates."
+},
+"assessed": [
+"3.2.1.6(a)",
+"3.2.1.6(b)",
+"3.2.1.6(c)",
+"3.2.1.6(g)"
+],
+"asStatements": [],
+"keyTerms": [
+"ideology",
+"factionalism",
+"party decline",
+"party renewal",
+"party organisation",
+"third parties",
+"independent candidates"
+],
+"parts": 7,
+"marks": 111,
+"essays": 3,
+"types": {
+"Short question": 4,
+"Essay": 3
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "us-pressure-groups",
+"name": "US pressure groups",
+"group": "US government and politics",
+"code": "3.2.1.7",
+"sections": [
+{
+"code": "3.2.1.7",
+"title": "Pressure groups",
+"statements": [
+"3.2.1.7(a)",
+"3.2.1.7(b)",
+"3.2.1.7(c)",
+"3.2.1.7(d)",
+"3.2.1.7(e)",
+"3.2.1.7(f)"
+]
+}
+],
+"statements": [
+"3.2.1.7(a)",
+"3.2.1.7(b)",
+"3.2.1.7(c)",
+"3.2.1.7(d)",
+"3.2.1.7(e)",
+"3.2.1.7(f)"
+],
+"statementText": {
+"3.2.1.7(a)": "The extent of political pluralism in the USA",
+"3.2.1.7(b)": "Typologies of pressure groups",
+"3.2.1.7(c)": "Methods and tactics used by pressure groups to influence decision making",
+"3.2.1.7(d)": "Pressure group funding of elections:: funding of Washington insiders; iron triangles; reinforcing incumbency; relative power of pressure groups vis-a-vis political parties",
+"3.2.1.7(e)": "Debates concerning the power of pressure groups in the USA",
+"3.2.1.7(f)": "Role and significance of Political Action Committees and Super PAC’s regarding electoral finance."
+},
+"assessed": [
+"3.2.1.7(a)",
+"3.2.1.7(c)",
+"3.2.1.7(e)"
+],
+"asStatements": [],
+"keyTerms": [
+"political pluralism",
+"electoral finance",
+"iron triangles",
+"promotional groups",
+"interest groups",
+"Political Action Commitees and Super PACs"
+],
+"parts": 2,
+"marks": 34,
+"essays": 1,
+"types": {
+"Extract question": 1,
+"Short question": 1
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "us-civil-rights",
+"name": "US civil rights",
+"group": "US government and politics",
+"code": "3.2.1.8",
+"sections": [
+{
+"code": "3.2.1.8",
+"title": "Civil rights",
+"statements": [
+"3.2.1.8(a)",
+"3.2.1.8(b)",
+"3.2.1.8(c)"
+]
+}
+],
+"statements": [
+"3.2.1.8(a)",
+"3.2.1.8(b)",
+"3.2.1.8(c)"
+],
+"statementText": {
+"3.2.1.8(a)": "Protection of civil liberties and rights under:: the constitution; Bill of Rights; subsequent amendments; landmark rulings of the Supreme Court",
+"3.2.1.8(b)": "The role of pressure groups in promoting and supporting rights",
+"3.2.1.8(c)": "The impact of salient political issues concerning civil rights and liberties on US politics eg in relation to one of:: abortion; race; immigration; religion; freedom of speech; gender; sexual orientation; privacy; disability; the right to bear arms"
+},
+"assessed": [],
+"asStatements": [],
+"keyTerms": [
+"Civil Liberties",
+"Bill of Rights",
+"landmark rulings",
+"Supreme Court",
+"Civil Rights movement"
+],
+"parts": 3,
+"marks": 59,
+"essays": 2,
+"types": {
+"Essay": 2,
+"Short question": 1
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "comparative-theories",
+"name": "Comparative theories: structural, rational and cultural",
+"group": "Comparative politics",
+"code": "3.2.2.0",
+"sections": [
+{
+"code": "3.2.2.0",
+"title": "Comparative theoretical approaches",
+"statements": [
+"3.2.2.0(a)",
+"3.2.2.0(b)",
+"3.2.2.0(c)"
+]
+}
+],
+"statements": [
+"3.2.2.0(a)",
+"3.2.2.0(b)",
+"3.2.2.0(c)"
+],
+"statementText": {
+"3.2.2.0(a)": "Structural approach",
+"3.2.2.0(b)": "Rational approach",
+"3.2.2.0(c)": "Cultural approach"
+},
+"assessed": [
+"3.2.2.0(a)",
+"3.2.2.0(b)",
+"3.2.2.0(c)"
+],
+"asStatements": [],
+"keyTerms": [],
+"parts": 7,
+"marks": 63,
+"essays": 0,
+"types": {
+"Short question": 7
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "comparing-the-uk-and-usa",
+"name": "Comparing the UK and USA",
+"group": "Comparative politics",
+"code": "3.2.2.1 to 3.2.2.6",
+"sections": [
+{
+"code": "3.2.2.1",
+"title": "Constitutional arrangements",
+"statements": [
+"3.2.2.1(a)",
+"3.2.2.1(b)",
+"3.2.2.1(c)",
+"3.2.2.1(d)",
+"3.2.2.1(e)"
+]
+},
+{
+"code": "3.2.2.2",
+"title": "The executives",
+"statements": [
+"3.2.2.2(a)",
+"3.2.2.2(b)"
+]
+},
+{
+"code": "3.2.2.3",
+"title": "The judiciaries",
+"statements": [
+"3.2.2.3(a)",
+"3.2.2.3(b)",
+"3.2.2.3(c)",
+"3.2.2.3(d)"
+]
+},
+{
+"code": "3.2.2.4",
+"title": "Electoral and party systems",
+"statements": [
+"3.2.2.4(a)",
+"3.2.2.4(b)",
+"3.2.2.4(c)",
+"3.2.2.4(d)",
+"3.2.2.4(e)",
+"3.2.2.4(f)",
+"3.2.2.4(g)"
+]
+},
+{
+"code": "3.2.2.5",
+"title": "Pressure groups",
+"statements": [
+"3.2.2.5(a)",
+"3.2.2.5(b)"
+]
+},
+{
+"code": "3.2.2.6",
+"title": "Civil Rights",
+"statements": [
+"3.2.2.6(a)",
+"3.2.2.6(b)",
+"3.2.2.6(c)"
+]
+}
+],
+"statements": [
+"3.2.2.1(a)",
+"3.2.2.1(b)",
+"3.2.2.1(c)",
+"3.2.2.1(d)",
+"3.2.2.1(e)",
+"3.2.2.2(a)",
+"3.2.2.2(b)",
+"3.2.2.3(a)",
+"3.2.2.3(b)",
+"3.2.2.3(c)",
+"3.2.2.3(d)",
+"3.2.2.4(a)",
+"3.2.2.4(b)",
+"3.2.2.4(c)",
+"3.2.2.4(d)",
+"3.2.2.4(e)",
+"3.2.2.4(f)",
+"3.2.2.4(g)",
+"3.2.2.5(a)",
+"3.2.2.5(b)",
+"3.2.2.6(a)",
+"3.2.2.6(b)",
+"3.2.2.6(c)"
+],
+"statementText": {
+"3.2.2.1(a)": "Key similarities and differences between the UK and US constitutions and their impact on government and politics in their respective countries",
+"3.2.2.1(b)": "Their nature(codified/uncodified), sources and provisions, separation of powers, checks and balances",
+"3.2.2.1(c)": "Similarities and differences between the devolution model in the UK and the federal model in the USA",
+"3.2.2.1(d)": "The legislatures: their relative strengths and weaknesses and the extent to which their roles are similar and their powers equal",
+"3.2.2.1(e)": "Powers, composition, structure, strengths and weaknesses.",
+"3.2.2.2(a)": "The role and powers of the UK prime minister and of the US president, how they differ from each other and the extent of their accountability to the legislatures",
+"3.2.2.2(b)": "A comparison of the relationship of the UK prime minister and of the US president to other institutions of government.",
+"3.2.2.3(a)": "Similarities and differences of supreme courts",
+"3.2.2.3(b)": "Impact on government and politics",
+"3.2.2.3(c)": "The relative extent of the powers of the UK Supreme Court and the US Supreme Court and the bases of those powers within their systems of government",
+"3.2.2.3(d)": "Comparison of the relative independence of the judiciary in the UK and the USA.",
+"3.2.2.4(a)": "Comparisons of elections and electoral systems used in the UK and USA",
+"3.2.2.4(b)": "Comparisons of the two party systems and how they operate in the UK and the USA",
+"3.2.2.4(c)": "Debates in the UK and USA surrounding campaign and party finance",
+"3.2.2.4(d)": "Degrees of internal unity within the parties in the UK and the USA",
+"3.2.2.4(e)": "Explanations of why the USA has a two party system whilst the UK is moving towards a multi- party system",
+"3.2.2.4(f)": "Third party and independent candidates in the UK and the USA",
+"3.2.2.4(g)": "Comparisons of party policies in the UK and the USA.",
+"3.2.2.5(a)": "Comparison of key similarities and differences of the influences on government in the UK and the USA",
+"3.2.2.5(b)": "The relative power, influence and methods of pressure groups in the UK and the USA.",
+"3.2.2.6(a)": "Protection of civil rights key similarities and differences regarding the protection of civil rights in the UK and the USA",
+"3.2.2.6(b)": "Debates about civil rights issues",
+"3.2.2.6(c)": "Comparisons of methods, influence and effectiveness of civil rights campaigns in the UK and the USA."
+},
+"assessed": [
+"3.2.2.1(a)",
+"3.2.2.1(b)",
+"3.2.2.1(c)",
+"3.2.2.1(d)",
+"3.2.2.2(a)",
+"3.2.2.2(b)",
+"3.2.2.3(b)",
+"3.2.2.3(c)",
+"3.2.2.4(b)",
+"3.2.2.4(d)",
+"3.2.2.4(f)",
+"3.2.2.5(b)",
+"3.2.2.6(a)",
+"3.2.2.6(c)"
+],
+"asStatements": [],
+"keyTerms": [],
+"parts": 20,
+"marks": 404,
+"essays": 14,
+"types": {
+"Short question": 6,
+"Essay": 14
+},
+"papers": [
+"Paper 2"
+],
+"asOrA": "A level"
+},
+{
+"slug": "liberalism",
+"name": "Liberalism",
+"group": "Core ideologies",
+"code": "3.3.1.1",
+"sections": [
+{
+"code": "3.3.1.1",
+"title": "Liberalism",
+"statements": [
+"3.3.1.1(a)",
+"3.3.1.1(b)",
+"3.3.1.1(c)",
+"3.3.1.1(d)",
+"3.3.1.1(e)",
+"3.3.1.1(f)",
+"3.3.1.1(g)",
+"3.3.1.1(h)",
+"3.3.1.1(i)"
+]
+}
+],
+"statements": [
+"3.3.1.1(a)",
+"3.3.1.1(b)",
+"3.3.1.1(c)",
+"3.3.1.1(d)",
+"3.3.1.1(e)",
+"3.3.1.1(f)",
+"3.3.1.1(g)",
+"3.3.1.1(h)",
+"3.3.1.1(i)"
+],
+"statementText": {
+"3.3.1.1(a)": "Debates about the nature of liberalism",
+"3.3.1.1(b)": "Core liberal ideas and values concerning the individual and freedom",
+"3.3.1.1(c)": "Classical liberalism, modern (new/progressive) liberalism",
+"3.3.1.1(d)": "Thinker: John Locke – natural rights, liberty and individualism, fiduciary power of government",
+"3.3.1.1(e)": "Thinker: John Stuart Mill – criticism of hedonism, freedom, integrity and self respect of the individual, self regarding and other regarding actions",
+"3.3.1.1(f)": "Thinker: John Rawls – concept of justice, principles of justice",
+"3.3.1.1(g)": "Thinker: Thomas Hill Green – self development/role of the State, negative and positive freedom",
+"3.3.1.1(h)": "Thinker: Mary Wollstonecraft – equality and rights, 'revolution controversy', criticisms of aristocracy and republicanism",
+"3.3.1.1(i)": "Thinker: Betty Friedan – equal rights, Civil Rights and feminist movements in the USA."
+},
+"assessed": [
+"3.3.1.1(a)",
+"3.3.1.1(b)"
+],
+"asStatements": [],
+"keyTerms": [
+"the individual and freedom",
+"human nature",
+"the state",
+"society and the economy",
+"classical liberalism",
+"modern liberalism"
+],
+"parts": 9,
+"marks": 113,
+"essays": 2,
+"types": {
+"Short question": 7,
+"Extract question": 2
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "conservatism",
+"name": "Conservatism",
+"group": "Core ideologies",
+"code": "3.3.1.2",
+"sections": [
+{
+"code": "3.3.1.2",
+"title": "Conservatism",
+"statements": [
+"3.3.1.2(a)",
+"3.3.1.2(b)",
+"3.3.1.2(c)",
+"3.3.1.2(d)",
+"3.3.1.2(e)",
+"3.3.1.2(f)",
+"3.3.1.2(g)",
+"3.3.1.2(h)"
+]
+}
+],
+"statements": [
+"3.3.1.2(a)",
+"3.3.1.2(b)",
+"3.3.1.2(c)",
+"3.3.1.2(d)",
+"3.3.1.2(e)",
+"3.3.1.2(f)",
+"3.3.1.2(g)",
+"3.3.1.2(h)"
+],
+"statementText": {
+"3.3.1.2(a)": "Debates about the nature of conservatism",
+"3.3.1.2(b)": "Core conservative ideas and values concerning government, the free market and the individual",
+"3.3.1.2(c)": "Different strands of conservative thinking from traditional Conservatism to the New Right",
+"3.3.1.2(d)": "Thinker: Thomas Hobbes – concept of human nature/laws of nature, power of the sovereign/the individual and self protection",
+"3.3.1.2(e)": "Thinker: Edmund Burke – Anti-Jacobinism/Whig principles, Burke’s reaction to the American and French Revolutions",
+"3.3.1.2(f)": "Thinker: Michael Oakeshott – importance of tradition/criticisms of rationalism, ‘Politics of Faith’ vs ‘Politics of Scepticism’",
+"3.3.1.2(g)": "Thinker: Ayn Rand – opposition to collectivism and statism, rational and ethical egoism/individual rights",
+"3.3.1.2(h)": "Thinker: Robert Nozick – limited functions of the State, justification of inequalities of wealth resulting from freely exchanged contracts."
+},
+"assessed": [
+"3.3.1.2(a)",
+"3.3.1.2(b)",
+"3.3.1.2(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"government",
+"the free market",
+"the individual",
+"authority",
+"tradition",
+"private property human nature",
+"the state",
+"society and the economy",
+"traditional conservatism",
+"the new right"
+],
+"parts": 10,
+"marks": 138,
+"essays": 3,
+"types": {
+"Short question": 7,
+"Extract question": 3
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "socialism",
+"name": "Socialism",
+"group": "Core ideologies",
+"code": "3.3.1.3",
+"sections": [
+{
+"code": "3.3.1.3",
+"title": "Socialism",
+"statements": [
+"3.3.1.3(a)",
+"3.3.1.3(b)",
+"3.3.1.3(c)",
+"3.3.1.3(d)",
+"3.3.1.3(e)",
+"3.3.1.3(f)",
+"3.3.1.3(g)",
+"3.3.1.3(h)"
+]
+}
+],
+"statements": [
+"3.3.1.3(a)",
+"3.3.1.3(b)",
+"3.3.1.3(c)",
+"3.3.1.3(d)",
+"3.3.1.3(e)",
+"3.3.1.3(f)",
+"3.3.1.3(g)",
+"3.3.1.3(h)"
+],
+"statementText": {
+"3.3.1.3(a)": "Debates about the nature of socialism",
+"3.3.1.3(b)": "Core socialist views and values concerning Marxism, class analysis and the fundamental goals of socialism",
+"3.3.1.3(c)": "Differing views and tensions within and between revolutionary socialism and social democracy",
+"3.3.1.3(d)": "Thinker: Karl Marx and Friedrich Engels – class and class struggle, dialectical materialism",
+"3.3.1.3(e)": "Thinker: Rosa Luxemburg – inevitability of the triumph of revolution/capacity of the masses, spontaneity/party oriented class struggle",
+"3.3.1.3(f)": "Thinker: Beatrice Webb – co-operative movement, co-operative federalism and co-operative individualism",
+"3.3.1.3(g)": "Thinker: Anthony Crosland – criticism of Marxism/Revisionism, rejection of nationalisation as central goal of party, political values of personal liberty, social welfare and equality",
+"3.3.1.3(h)": "Thinker: Anthony Giddens – rejection of traditional conception of socialism, the ‘Third Way’ in politics, combination of right wing economic and left wing social policies."
+},
+"assessed": [
+"3.3.1.3(b)",
+"3.3.1.3(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"Marxism",
+"class analysis and fundamental goals of socialism",
+"human nature",
+"the state",
+"society and the economy",
+"revolutionary socialism",
+"social democracy"
+],
+"parts": 9,
+"marks": 113,
+"essays": 2,
+"types": {
+"Short question": 7,
+"Extract question": 2
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "nationalism",
+"name": "Nationalism",
+"group": "Other ideologies",
+"code": "3.3.2.1",
+"sections": [
+{
+"code": "3.3.2.1",
+"title": "Nationalism",
+"statements": [
+"3.3.2.1(a)",
+"3.3.2.1(b)",
+"3.3.2.1(c)",
+"3.3.2.1(d)",
+"3.3.2.1(e)",
+"3.3.2.1(f)",
+"3.3.2.1(g)",
+"3.3.2.1(h)",
+"3.3.2.1(i)"
+]
+}
+],
+"statements": [
+"3.3.2.1(a)",
+"3.3.2.1(b)",
+"3.3.2.1(c)",
+"3.3.2.1(d)",
+"3.3.2.1(e)",
+"3.3.2.1(f)",
+"3.3.2.1(g)",
+"3.3.2.1(h)",
+"3.3.2.1(i)"
+],
+"statementText": {
+"3.3.2.1(a)": "Debates about the nature of nationalism",
+"3.3.2.1(b)": "Types of nationalism including minority nationalism and state nationalism and the extent to which they vary",
+"3.3.2.1(c)": "Recent developments",
+"3.3.2.1(d)": "Types and recent developments of minority nationalism, state nationalism, and the extent these different types of nationalism vary",
+"3.3.2.1(e)": "Thinker: Jean Jacques Rousseau – the 'general will' of the people, sovereignty of the people, opposition to representative assembly",
+"3.3.2.1(f)": "Thinker: Johann Gottfried von Herder – importance of language and cultural traditions to create a nation, concept of nationality and patriotism",
+"3.3.2.1(g)": "Thinker: Giuseppe Mazzini – promotion of ideas of republicanism and nationalism, concept of 'thought and action'",
+"3.3.2.1(h)": "Thinker: Marcus Garvey – Garveyism, philosophy to inspire a global mass movement and economic empowerment focussed on Africa, pan-Africanism movement",
+"3.3.2.1(i)": "Thinker: Charles Maurras – integral nationalism, anti-France (anti-Protestants, Jews, Freemasons and foreigners), rejection of democratic principles."
+},
+"assessed": [
+"3.3.2.1(a)"
+],
+"asStatements": [],
+"keyTerms": [
+"nation",
+"sovereignty of the people",
+"human nature",
+"the state",
+"society and the economy",
+"minority nationalism",
+"state nationalism"
+],
+"parts": 7,
+"marks": 175,
+"essays": 7,
+"types": {
+"Essay": 7
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "feminism",
+"name": "Feminism",
+"group": "Other ideologies",
+"code": "3.3.2.2",
+"sections": [
+{
+"code": "3.3.2.2",
+"title": "Feminism",
+"statements": [
+"3.3.2.2(a)",
+"3.3.2.2(b)",
+"3.3.2.2(c)",
+"3.3.2.2(d)",
+"3.3.2.2(e)",
+"3.3.2.2(f)",
+"3.3.2.2(g)",
+"3.3.2.2(h)"
+]
+}
+],
+"statements": [
+"3.3.2.2(a)",
+"3.3.2.2(b)",
+"3.3.2.2(c)",
+"3.3.2.2(d)",
+"3.3.2.2(e)",
+"3.3.2.2(f)",
+"3.3.2.2(g)",
+"3.3.2.2(h)"
+],
+"statementText": {
+"3.3.2.2(a)": "Debates about the nature of feminism",
+"3.3.2.2(b)": "Core feminist views and values concerning equality of treatment, recognition of gender differences, affirmative action",
+"3.3.2.2(c)": "Liberal feminism and radical feminism, and more recent developments such as difference feminism and post-feminism",
+"3.3.2.2(d)": "Thinker: Charlotte Perkins Gilman – reform Darwinism, role of females in society, androcentric culture",
+"3.3.2.2(e)": "Thinker: Simone de Beauvoir – feminist existentialism, patriarchal society, feminism and socialsim",
+"3.3.2.2(f)": "Thinker: Kate Millett – theory of sexual politics, radical feminism",
+"3.3.2.2(g)": "Thinker: Sheila Rowbotham – oppresssion of women and the working class, socialist feminism",
+"3.3.2.2(h)": "Thinker: bell hooks (Gloria Jean Watkins) – intersectionality, education gap between those lower in the economic scale and the leader of the feminist movement."
+},
+"assessed": [
+"3.3.2.2(b)",
+"3.3.2.2(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"equality of treatment",
+"recognition of gender differences",
+"human nature",
+"the state",
+"society and the economy",
+"liberal feminism",
+"radical feminism"
+],
+"parts": 7,
+"marks": 175,
+"essays": 7,
+"types": {
+"Essay": 7
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "multiculturalism",
+"name": "Multiculturalism",
+"group": "Other ideologies",
+"code": "3.3.2.3",
+"sections": [
+{
+"code": "3.3.2.3",
+"title": "Multiculturalism",
+"statements": [
+"3.3.2.3(a)",
+"3.3.2.3(b)",
+"3.3.2.3(c)",
+"3.3.2.3(d)",
+"3.3.2.3(e)",
+"3.3.2.3(f)",
+"3.3.2.3(g)",
+"3.3.2.3(h)"
+]
+}
+],
+"statements": [
+"3.3.2.3(a)",
+"3.3.2.3(b)",
+"3.3.2.3(c)",
+"3.3.2.3(d)",
+"3.3.2.3(e)",
+"3.3.2.3(f)",
+"3.3.2.3(g)",
+"3.3.2.3(h)"
+],
+"statementText": {
+"3.3.2.3(a)": "Debates about the nature of multiculturalism",
+"3.3.2.3(b)": "Core ideas and values of multiculturalism concerning equality of opportunity, anti- discrimination, assimilation",
+"3.3.2.3(c)": "Integration and segregation",
+"3.3.2.3(d)": "Thinker: Isaiah Berlin – negative/positive freedom",
+"3.3.2.3(e)": "Thinker: Will Kymlicka – rights and status of minority cultures, toleration",
+"3.3.2.3(f)": "Thinker: Charles Taylor – human rights and the dignity of human life, benevolent formula for mutual existence",
+"3.3.2.3(g)": "Thinker: Tariq Modood – multiculturalism, cosmopolitanism, assimilation, liberalism and multiculturalism",
+"3.3.2.3(h)": "Thinker: Bikhu Parekh – cultural pluralism, the limits of diversity."
+},
+"assessed": [
+"3.3.2.3(a)",
+"3.3.2.3(b)",
+"3.3.2.3(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"equality of opportunity",
+"anti discrimination",
+"human nature",
+"the state",
+"society and the economy",
+"integration and segregation"
+],
+"parts": 7,
+"marks": 175,
+"essays": 7,
+"types": {
+"Essay": 7
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "anarchism",
+"name": "Anarchism",
+"group": "Other ideologies",
+"code": "3.3.2.4",
+"sections": [
+{
+"code": "3.3.2.4",
+"title": "Anarchism",
+"statements": [
+"3.3.2.4(a)",
+"3.3.2.4(b)",
+"3.3.2.4(c)",
+"3.3.2.4(d)",
+"3.3.2.4(e)",
+"3.3.2.4(f)",
+"3.3.2.4(g)",
+"3.3.2.4(h)"
+]
+}
+],
+"statements": [
+"3.3.2.4(a)",
+"3.3.2.4(b)",
+"3.3.2.4(c)",
+"3.3.2.4(d)",
+"3.3.2.4(e)",
+"3.3.2.4(f)",
+"3.3.2.4(g)",
+"3.3.2.4(h)"
+],
+"statementText": {
+"3.3.2.4(a)": "Debates about the nature of anarchism",
+"3.3.2.4(b)": "Core anarchist views and values concerning autonomy of the individual, opposition to and abolition of coercive relationships, opposition to government, society without government",
+"3.3.2.4(c)": "Individualist and collectivist anarchist traditions",
+"3.3.2.4(d)": "Thinker: Max Stirner – freedom/the state, individualist anarchism, property",
+"3.3.2.4(e)": "Thinker: Mikhail Bakunin – collectivist anarchism, syndicalism",
+"3.3.2.4(f)": "Thinker: Emma Goldman – freedom/self expression, tactical use of violence in the revolutionary struggle",
+"3.3.2.4(g)": "Thinker: Peter Kropotkin – mutual aid (mutually beneficial co-operation), anarchist communism",
+"3.3.2.4(h)": "Thinker: Pierre-Joseph Proudhon – anarchy, order without power, workers' associations, co- operatives, property."
+},
+"assessed": [
+"3.3.2.4(a)",
+"3.3.2.4(b)",
+"3.3.2.4(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"autonomy of the individual",
+"opposition to and abolition of coercive relationships",
+"opposition to government and society without government",
+"human nature",
+"the state",
+"society and the economy",
+"individual anarchist traditions and collectivist anarchist traditions"
+],
+"parts": 7,
+"marks": 175,
+"essays": 7,
+"types": {
+"Essay": 7
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+},
+{
+"slug": "ecologism",
+"name": "Ecologism",
+"group": "Other ideologies",
+"code": "3.3.2.5",
+"sections": [
+{
+"code": "3.3.2.5",
+"title": "Ecologism",
+"statements": [
+"3.3.2.5(a)",
+"3.3.2.5(b)",
+"3.3.2.5(c)",
+"3.3.2.5(d)",
+"3.3.2.5(e)",
+"3.3.2.5(f)",
+"3.3.2.5(g)",
+"3.3.2.5(h)"
+]
+}
+],
+"statements": [
+"3.3.2.5(a)",
+"3.3.2.5(b)",
+"3.3.2.5(c)",
+"3.3.2.5(d)",
+"3.3.2.5(e)",
+"3.3.2.5(f)",
+"3.3.2.5(g)",
+"3.3.2.5(h)"
+],
+"statementText": {
+"3.3.2.5(a)": "Debates about the nature of ecologism",
+"3.3.2.5(b)": "Core ecologist views and values concerning the intrinsic relationship between humankind and nature, sustainability",
+"3.3.2.5(c)": "Light greens and dark greens",
+"3.3.2.5(d)": "Thinker: Aldo Leopold – wilderness protection/wildlife management, conservation as harmony between men and land",
+"3.3.2.5(e)": "Thinker: Rachel Carson – grassroots environmentalism, environmental protection agency, environmental movement, sustainable management of resources",
+"3.3.2.5(f)": "Thinker: EF Schumacher – appropriate technologies, more empowerment of people, sustainable development/technology transfer",
+"3.3.2.5(g)": "Thinker: Carolyn Merchant – interactions of people and nature, moral concern with participatory democracy.",
+"3.3.2.5(h)": "Thinker: Murray Bookchin – communalism, anti capitalist, decentralisation, libertarian municipalism/ face to face assembly democracy."
+},
+"assessed": [
+"3.3.2.5(b)",
+"3.3.2.5(c)"
+],
+"asStatements": [],
+"keyTerms": [
+"the intrinsic relationship between humankind and nature",
+"sustainability",
+"human nature",
+"the state",
+"society and the economy",
+"light greens and dark greens"
+],
+"parts": 7,
+"marks": 175,
+"essays": 7,
+"types": {
+"Essay": 7
+},
+"papers": [
+"Paper 3"
+],
+"asOrA": "A level"
+}
+]

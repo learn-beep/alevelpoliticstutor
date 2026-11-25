@@ -1,0 +1,35 @@
+---
+import Base from '../../../layouts/Base.astro';
+import QuestionCard from '../../../components/QuestionCard.astro';
+import { allQuestions, FIRST_SERIES, TYPES, board, byRecency, yearOf } from '../../../lib/data';
+export function getStaticPaths() {
+  return TYPES.map((t) => ({ params: { type: t.slug }, props: { t, others: TYPES.filter((x) => x.slug !== t.slug) } }));
+}
+const { t, others } = Astro.props;
+const qs = allQuestions.filter((q) => q.format === t.format).sort(byRecency);
+const papers = [...new Set(qs.map((q) => q.paper))].sort();
+const levels = new Set(qs.map((q) => q.level));
+const name = t.title.split(' (')[0];
+---
+<Base title={`${name}: ${board.qual} past-paper questions`} description={`${qs.length} ${name.toLowerCase().replace('paper 3', 'Paper 3')} from ${board.short} Politics papers since ${yearOf(FIRST_SERIES)}, with mark schemes and examiner comments.`} context={`type:${t.slug}`}>
+  <h1>{t.title}</h1>
+  <p>{t.intro} {qs.length} questions.</p>
+  <p class="muted small-text">Summary written by the site from the mark schemes and examiners' reports; being checked by our tutor.</p>
+  <p class="muted">Other types: {others.map((o, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${o.slug}/`}>{o.title}</a></>)}</p>
+  <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
+    <button class="chip" type="button" aria-pressed="true" data-filter="">All</button>
+    {papers.length > 1 && papers.map((p) => <button class="chip" type="button" aria-pressed="false" data-filter={`paper:${p}`}>{p}</button>)}
+    {levels.size > 1 && <><button class="chip" type="button" aria-pressed="false" data-filter="level:AS">AS</button><button class="chip" type="button" aria-pressed="false" data-filter="level:A level">A level</button></>}
+  </div><div class="count" id="count"></div></div>
+  {qs.map((q) => <div data-wrap data-paper={q.paper}><QuestionCard q={q} showTopics={true} /></div>)}
+  <script>
+    const chips = document.querySelectorAll('.chip[data-filter]');
+    const wraps = document.querySelectorAll('[data-wrap]');
+    chips.forEach((c) => c.addEventListener('click', () => {
+      chips.forEach((x) => x.setAttribute('aria-pressed', 'false')); c.setAttribute('aria-pressed', 'true');
+      const [key, val] = (c.getAttribute('data-filter') || '').split(':');
+      wraps.forEach((w) => { const card = w.querySelector('.qcard'); const v = key === 'paper' ? w.dataset.paper : card.getAttribute('data-' + key); w.hidden = !!key && v !== val; });
+      document.getElementById('count').textContent = `Showing ${[...wraps].filter((w) => !w.hidden).length} of ${wraps.length}`;
+    }));
+  </script>
+</Base>

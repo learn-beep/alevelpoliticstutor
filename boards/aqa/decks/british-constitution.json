@@ -1,0 +1,57 @@
+{
+ "topic": "british-constitution",
+ "name": "The UK constitution",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Uncodified constitution",
+   "definition": "A constitution not set out in a single document: its rules come from several sources.",
+   "examiner": "Do not write 'unwritten': much of it is written in statutes. Contrast with the codified US Constitution."
+  },
+  {
+   "term": "Unentrenched",
+   "definition": "Constitutional rules can be changed by an ordinary Act of Parliament; there is no special procedure.",
+   "examiner": "Example: the Fixed-term Parliaments Act 2011 was repealed in 2022 by a simple Act."
+  },
+  {
+   "term": "Parliamentary sovereignty",
+   "definition": "Parliament can make or unmake any law; no Parliament can bind its successors and no body can override an Act.",
+   "examiner": "A V Dicey's 'twin pillars' with the rule of law. Discuss how devolution, the Human Rights Act and referendums limit it in practice."
+  },
+  {
+   "term": "Rule of law",
+   "definition": "Everyone, including the government, is subject to the same law, applied by independent courts.",
+   "examiner": "Use the Miller cases (2017 and 2019), where the Supreme Court ruled against the government."
+  },
+  {
+   "term": "Statute law",
+   "definition": "Acts of Parliament; the highest source of the constitution.",
+   "examiner": "Examples of constitutional statutes: Human Rights Act 1998, Scotland Act 1998, Constitutional Reform Act 2005."
+  },
+  {
+   "term": "Convention",
+   "definition": "An unwritten rule of constitutional behaviour that is followed although it is not legally enforceable.",
+   "examiner": "Examples: collective ministerial responsibility, the Salisbury convention, the monarch giving Royal Assent."
+  },
+  {
+   "term": "Common law",
+   "definition": "Law developed by judges through their decisions in cases.",
+   "examiner": "Includes the royal prerogative powers, now exercised by ministers."
+  },
+  {
+   "term": "Authoritative works",
+   "definition": "Books accepted as guides to how the constitution operates.",
+   "examiner": "Erskine May on parliamentary procedure; Bagehot; Dicey; the Cabinet Manual."
+  },
+  {
+   "term": "Devolution",
+   "definition": "The transfer of powers from Westminster to elected bodies in Scotland, Wales and Northern Ireland, while Parliament stays sovereign in law.",
+   "examiner": "It is not federalism: the powers could legally be taken back. Devolution is asymmetric."
+  },
+  {
+   "term": "Unitary state",
+   "definition": "A state in which sovereignty lies in one central authority.",
+   "examiner": "Since devolution the UK is often called quasi-federal: unitary in law, increasingly federal in practice."
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "key": "edexcel",
+ "home": "/",
+ "short": "Edexcel",
+ "boardName": "Pearson Edexcel",
+ "owner": "Pearson",
+ "a": "an",
+ "qual": "Edexcel A-level Politics",
+ "codes": "A Level 9PL0 and AS 8PL0",
+ "aCode": "9PL0",
+ "asCode": "8PL0",
+ "hasAS": true,
+ "copyright": "© Pearson Education Ltd",
+ "materialsUrl": "https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/politics-2017.coursematerials.html",
+ "firstSeries": "June 2018",
+ "sampleName": "sample papers",
+ "reportName": "examiners' report",
+ "specName": "specification",
+ "specVersion": "A level Issue 4 (May 2026) and AS Issue 3",
+ "specNote": "Pearson made small amendments to the specification for first teaching in September 2026 (A level Issue 4, AS Issue 3): students sitting the A level in summer 2027 are on the earlier issue, and the summer 2028 exams are the first on Issue 4. The changes are minor (for example, the closed list system replaces the Supplementary Vote, and the EU content is now about the impact of leaving). This checklist uses Issue 4; ask your teacher if a line looks unfamiliar.",
+ "whatsapp": "Hi, I'm looking for an Edexcel Politics Tutor. The student is in Year ..... Their name is ..................... we would like ........ lessons per week, the best two times for tutoring are ................. and ......................",
+ "other": {
+  "label": "AQA",
+  "href": "/aqa/",
+  "line": "Studying AQA Politics (7152)? Its papers, mark schemes and tools are in the"
+ },
+ "intro": "UK politics, UK government, core and non-core political ideas, and the USA or global politics",
+ "searchHint": "e.g. Parliament, liberalism, US Congress",
+ "leadDefault": "Essays stuck in Level 3, or running out of time on the 30-markers? Book a trial lesson with an A-level Politics tutor.",
+ "groups": [
+  [
+   "UK politics",
+   "UK politics",
+   1,
+   "people",
+   "A-level Paper 1 Section A (a 30-mark source question and a 30-mark essay); AS Paper 1"
+  ],
+  [
+   "Core political ideas",
+   "Core ideas",
+   4,
+   "book",
+   "A-level Paper 1 Section B (one 24-mark essay from a choice of two)"
+  ],
+  [
+   "UK government",
+   "UK government",
+   3,
+   "scales",
+   "A-level Paper 2 Section A (a 30-mark source question and a 30-mark essay); AS Paper 2"
+  ],
+  [
+   "Non-core political ideas",
+   "Non-core ideas",
+   2,
+   "book",
+   "A-level Paper 2 Section B (one 24-mark essay on the idea you studied, from a choice of two)"
+  ],
+  [
+   "USA",
+   "USA",
+   1,
+   "globe",
+   "A-level Paper 3A (two 12-mark questions and two 30-mark essays)"
+  ],
+  [
+   "Global politics",
+   "Global",
+   2,
+   "globe",
+   "A-level Paper 3B (two 12-mark questions and two 30-mark essays)"
+  ]
+ ],
+ "types": [
+  {
+   "slug": "source-questions",
+   "format": "Source question",
+   "chip": "Source questions",
+   "title": "Source questions (30 marks at A level, 10 at AS)",
+   "intro": "Question 1 on A-level Papers 1 and 2: \"Using the source, evaluate the view that…\" for 30 marks (AO1 10, AO2 10, AO3 10). You must compare the opinions in the source, debate them in a balanced way and analyse and evaluate only what the source raises: points that are not in the source earn nothing, however accurate. At AS the two 10-mark source questions (Questions 2 and 3) have no evaluation in Question 2 and no knowledge marks in Question 3."
+  },
+  {
+   "slug": "essays",
+   "format": "Essay",
+   "chip": "30-mark essays",
+   "title": "Essays (30 marks)",
+   "intro": "\"Evaluate the view that…\": Question 2 on A-level Papers 1 and 2, Section C of Papers 3A and 3B and the last question on each AS paper. Marks are split evenly between knowledge (AO1), analysis (AO2) and evaluation (AO3), and the question tells you to consider the view and the alternative in a balanced way: a one-sided answer cannot reach the top levels. On Paper 3 the essays also expect you to draw on UK politics and core political ideas where they are relevant."
+  },
+  {
+   "slug": "political-ideas-essays",
+   "format": "Political ideas essay",
+   "chip": "Ideas essays (24)",
+   "title": "Political ideas essays (24 marks)",
+   "intro": "\"To what extent…\": Section B of A-level Papers 1 and 2, 24 marks (AO1 8, AO2 8, AO3 8). Every question tells you to use appropriate thinkers you have studied: an answer with no thinkers from the specification is capped. The strongest answers are organised around agreement and disagreement within the idea (strands, tensions, thinkers against each other), not a tour of each strand in turn."
+  },
+  {
+   "slug": "comparative-questions",
+   "format": "Comparative question",
+   "chip": "12-mark questions",
+   "title": "12-mark questions on Paper 3",
+   "intro": "\"Examine…\" (Question 1, a choice of two) and \"Analyse…\" (Question 2, compulsory), 12 marks each (AO1 6, AO2 6), no evaluation. On Paper 3A Question 1 compares the USA and UK and Question 2 must use a comparative theory (rational, cultural or structural). On Paper 3B Question 2 must discuss relevant core political ideas. Aim for three developed points, each one a direct comparison."
+  },
+  {
+   "slug": "describe-questions",
+   "format": "Describe",
+   "chip": "Describe (AS)",
+   "title": "Describe questions (AS, 10 marks)",
+   "intro": "Question 1 on the AS papers, a choice of two: \"Describe…\" for 10 marks, all AO1. The marks are for accurate, detailed knowledge with examples; analysis and evaluation earn nothing here."
+  }
+ ],
+ "levels": {
+  "A level|30": [
+   4,
+   10,
+   16,
+   22,
+   28
+  ],
+  "AS|30": [
+   4,
+   10,
+   16,
+   22,
+   28
+  ],
+  "A level|24": [
+   3,
+   7,
+   12,
+   17,
+   22
+  ],
+  "A level|12": [
+   2,
+   5,
+   8,
+   11
+  ],
+  "AS|10": [
+   2,
+   6,
+   9
+  ]
+ },
+ "levelBands": {
+  "30": "Level 1 is 1–6, Level 2 7–12, Level 3 13–18, Level 4 19–24 and Level 5 25–30",
+  "24": "Level 1 is 1–4, Level 2 5–9, Level 3 10–14, Level 4 15–19 and Level 5 20–24",
+  "12": "Level 1 is 1–3, Level 2 4–6, Level 3 7–9 and Level 4 10–12",
+  "10": "Level 1 is 1–3, Level 2 4–7 and Level 3 8–10"
+ },
+ "essayMin": 24,
+ "essayPace": "about 45 minutes for a 30-marker and 30 for a 24-marker",
+ "essayLevelNote": "Pearson marks these in five levels. Level 5 needs thorough and in-depth knowledge that is carefully selected (AO1), perceptive comparative analysis with sustained logical chains of reasoning (AO2) and fully substantiated evaluation leading to fully focused and justified conclusions (AO3). The level you tap is your overall best fit across the three objectives. <em>Levels summarised by the site, to be checked by our tutor.</em>",
+ "papers": [
+  {
+   "level": "A level",
+   "paper": "Paper 1",
+   "code": "9PL0/01",
+   "name": "UK Politics and Core Political Ideas",
+   "marks": 84,
+   "minutes": 120,
+   "rubric": "Section A: answer Question 1(a) or 1(b), a 30-mark source question, and Question 2(a) or 2(b), a 30-mark essay. Section B: answer Question 3(a) or 3(b), a 24-mark essay on a core political idea. 84 marks, 2 hours."
+  },
+  {
+   "level": "A level",
+   "paper": "Paper 2",
+   "code": "9PL0/02",
+   "name": "UK Government and Non-core Political Ideas",
+   "marks": 84,
+   "minutes": 120,
+   "rubric": "Section A: answer Question 1(a) or 1(b), a 30-mark source question, and Question 2(a) or 2(b), a 30-mark essay. Section B: answer (a) or (b) from the question on the non-core idea you studied (Question 3 anarchism, 4 ecologism, 5 feminism, 6 multiculturalism, 7 nationalism), 24 marks. 84 marks, 2 hours."
+  },
+  {
+   "level": "A level",
+   "paper": "Paper 3A",
+   "code": "9PL0/3A",
+   "name": "Comparative Politics: USA",
+   "marks": 84,
+   "minutes": 120,
+   "rubric": "Section A: answer Question 1(a) or 1(b), 12 marks. Section B: answer Question 2, 12 marks, using a comparative theory. Section C: answer two of 3(a), 3(b) and 3(c), 30 marks each. 84 marks, 2 hours."
+  },
+  {
+   "level": "A level",
+   "paper": "Paper 3B",
+   "code": "9PL0/3B",
+   "name": "Comparative Politics: Global",
+   "marks": 84,
+   "minutes": 120,
+   "rubric": "Section A: answer Question 1(a) or 1(b), 12 marks. Section B: answer Question 2, 12 marks, discussing relevant core political ideas. Section C: answer two of 3(a), 3(b) and 3(c), 30 marks each. 84 marks, 2 hours."
+  },
+  {
+   "level": "AS",
+   "paper": "Paper 1",
+   "code": "8PL0/01",
+   "name": "UK Politics",
+   "marks": 60,
+   "minutes": 105,
+   "rubric": "Section A: answer Question 1(a) or 1(b), 10 marks. Section B: answer Questions 2 and 3 on the sources, 10 marks each. Section C: answer Question 4(a) or 4(b), 30 marks. 60 marks, 1 hour 45 minutes."
+  },
+  {
+   "level": "AS",
+   "paper": "Paper 2",
+   "code": "8PL0/02",
+   "name": "UK Government",
+   "marks": 60,
+   "minutes": 105,
+   "rubric": "Section A: answer Question 1(a) or 1(b), 10 marks. Section B: answer Questions 2 and 3 on the sources, 10 marks each. Section C: answer Question 4(a) or 4(b), 30 marks. 60 marks, 1 hour 45 minutes."
+  }
+ ],
+ "paperNote": "A-level students sit Papers 1 and 2 and either Paper 3A (USA) or Paper 3B (Global). Every paper offers a choice, so each one prints more marks than the 84 you answer.",
+ "mock": [
+  {
+   "id": "a1",
+   "level": "A level",
+   "paper": "Paper 1",
+   "label": "Paper 1: UK politics and core ideas",
+   "option": {
+    "label": "Your core idea in Section B",
+    "group": "Core political ideas"
+   },
+   "sections": [
+    {
+     "key": "A",
+     "text": "Section A: one 30-mark source question and one 30-mark essay (60 marks, about 1 hour 25).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "text": "Section B: one 24-mark core political ideas essay (about 35 minutes).",
+     "slots": [
+      {
+       "num": 3,
+       "opt": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "level": "A level",
+   "paper": "Paper 2",
+   "label": "Paper 2: UK government and non-core ideas",
+   "option": {
+    "label": "Your non-core idea",
+    "group": "Non-core political ideas"
+   },
+   "sections": [
+    {
+     "key": "A",
+     "text": "Section A: one 30-mark source question and one 30-mark essay (60 marks, about 1 hour 25).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "text": "Section B: one 24-mark essay on your non-core idea (about 35 minutes).",
+     "slots": [
+      {
+       "sec": "B",
+       "opt": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a3a",
+   "level": "A level",
+   "paper": "Paper 3A",
+   "label": "Paper 3A: USA",
+   "option": null,
+   "sections": [
+    {
+     "key": "A",
+     "text": "Sections A and B: two 12-mark questions (24 marks, about 35 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: two 30-mark essays (60 marks, about 1 hour 25).",
+     "slots": [
+      {
+       "num": 3
+      },
+      {
+       "num": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a3b",
+   "level": "A level",
+   "paper": "Paper 3B",
+   "label": "Paper 3B: Global",
+   "option": null,
+   "sections": [
+    {
+     "key": "A",
+     "text": "Sections A and B: two 12-mark questions (24 marks, about 35 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: two 30-mark essays (60 marks, about 1 hour 25).",
+     "slots": [
+      {
+       "num": 3
+      },
+      {
+       "num": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "as1",
+   "level": "AS",
+   "paper": "Paper 1",
+   "label": "AS Paper 1: UK politics",
+   "option": null,
+   "sections": [
+    {
+     "key": "A",
+     "text": "Sections A and B: a 10-mark describe question and two 10-mark source questions (30 marks, about 50 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      },
+      {
+       "num": 3
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: one 30-mark essay (about 55 minutes).",
+     "slots": [
+      {
+       "num": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "as2",
+   "level": "AS",
+   "paper": "Paper 2",
+   "label": "AS Paper 2: UK government",
+   "option": null,
+   "sections": [
+    {
+     "key": "A",
+     "text": "Sections A and B: a 10-mark describe question and two 10-mark source questions (30 marks, about 50 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      },
+      {
+       "num": 3
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: one 30-mark essay (about 55 minutes).",
+     "slots": [
+      {
+       "num": 4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mockIntro": "Builds a paper in the shape of the Edexcel exam from real questions, with the choices already made for you: one of each (a) or (b) pair, your political idea in Section B, and two of the three essays on Paper 3. Each question comes from a different year where possible, with its source.",
+ "boundaryIntro": "You sit three papers, each marked out of 84, and they count equally, so the overall boundaries are out of 252. Pearson sets a separate boundary for each route (Paper 3A USA or Paper 3B Global); they usually differ by a mark or two.",
+ "calc": {
+  "papers": [
+   "Paper 1",
+   "Paper 2",
+   "Paper 3A or 3B"
+  ],
+  "max": 84,
+  "total": 252
+ },
+ "datesNote": "A-level students sit Papers 1 and 2 and either Paper 3A or Paper 3B, which are timetabled together. AS marks do not count towards the A level.",
+ "nextSeriesNote": "The June 2026 papers will be added when Pearson releases them to the public.",
+ "gapNote": "There were no summer exams in 2020 or 2021: the autumn 2020 and autumn 2021 series are here instead. Pearson publishes no examiners' report for its sample papers or for the October 2020 AS papers."
+}

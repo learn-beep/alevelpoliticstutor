@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { allQuestions, allTopics, essayTitle, paperLabel, FIRST_SERIES, TYPES, board, byRecency, yearOf } from '../../lib/data';
+const essays = allQuestions.filter((q) => q.marks >= board.essayMin).sort(byRecency);
+const byTopic = allTopics.map((t) => [t, essays.filter((q) => q.topics.includes(t.slug))]).filter(([, qs]) => qs.length);
+const tariffs = [...new Set(essays.map((q) => q.marks))].sort((a, b) => b - a);
+const kinds = TYPES.filter((t) => essays.some((q) => q.format === t.format));
+const since = yearOf(FIRST_SERIES);
+---
+<Base title={`Every ${board.qual} essay question since ${since}, by topic, with a timed essay tool`} description={`All the ${tariffs.join('- and ')}-mark questions set on ${board.qual} since ${since}, grouped by topic, with the series each was set and a timed-essay tool that reveals the mark scheme and levels of response.`} context="essays" leadLine={`Want your essays marked against the ${board.short} levels? Message us.`}>
+  <h1>Every essay title, and a timed practice tool</h1>
+  <p>{essays.length} long-answer questions ({kinds.map((k, i) => <>{`${i ? ', ' : ''}${essays.filter((q) => q.format === k.format).length} ${k.chip.toLowerCase()}`}</>)}), grouped by topic with the series each appeared in. Pick one to write under timed conditions ({board.essayPace}), then open the mark scheme with its indicative content and levels of response and award yourself a level.</p>
+  <h2>Timed essay</h2>
+  <div class="panel">
+    <div class="chips" id="topic-chips">{byTopic.map(([t]) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0]}</button>)}</div>
+    <div class="chips" data-group="fmt"><button class="chip" type="button" data-v="" aria-pressed="true">Any</button>{kinds.map((k) => <button class="chip" type="button" data-v={k.format}>{k.chip}</button>)}</div>
+    <div><button class="btn btn-accent" type="button" id="draw">Give me a title</button> <span class="muted">(random from the selected topics, or from all)</span></div>
+  </div>
+  <div id="play" hidden>
+    <div class="playbar"><span id="which"></span><span class="timer" id="timer">45:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
+    <div id="card"></div>
+    <div class="panel"><h3>Award yourself a level</h3><div class="markrow" id="levels"><span>Level:</span>{[1, 2, 3, 4, 5].map((l) => <button class="chip" type="button" data-level={l}>{l}</button>)}</div><p class="muted" id="levelnote" set:html={board.essayLevelNote}></p></div>
+  </div>
+  <h2>All titles by topic</h2>
+  {byTopic.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
+    <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Marks</th><th>Title</th></tr></thead>
+    <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{paperLabel(q)} Q{q.question}</td><td>{q.marks}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{essayTitle(q).slice(0, 320)}</a></td></tr>)}</tbody></table></div></>)}
+  <script type="application/json" id="essaydata" set:html={JSON.stringify({ min: board.essayMin, papers: board.papers })} />
+  <script>
+    import { loadBank, card, saveScore, shuffle, fmtTime, levelMarks } from '../../scripts/player.js';
+    const $ = (s) => document.querySelector(s);
+    const cfg = JSON.parse($('#essaydata').textContent);
+    const sel = new Set(); let fmt = '', bank = null, timer = null, secs = 2700, current = null;
+    document.querySelectorAll('[data-topic]').forEach((b) => b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); on ? sel.add(b.dataset.topic) : sel.delete(b.dataset.topic); }));
+    document.querySelectorAll('[data-group="fmt"] .chip').forEach((b) => b.addEventListener('click', () => { document.querySelectorAll('[data-group="fmt"] .chip').forEach((x) => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); fmt = b.dataset.v; }));
+    loadBank().then((b) => { bank = b; });
+    $('#draw').addEventListener('click', () => {
+      if (!bank) return;
+      const pool = bank.q.filter((q) => q.m >= cfg.min && q.c && (!fmt || q.f === fmt) && (!sel.size || q.t.some((t) => sel.has(t))));
+      if (!pool.length) return;
+      current = shuffle(pool)[0];
+      const p = cfg.papers.find((x) => x.level === current.l && x.paper === current.p) || cfg.papers[0];
+      secs = Math.round(current.m * p.minutes * 60 / p.marks / 60) * 60;
+      $('#play').hidden = false; $('#which').textContent = `${current.s} ${current.l === 'AS' ? 'AS' : 'A-level'} ${current.p} Q${current.q} (${current.m} marks)`; $('#timer').textContent = fmtTime(secs); if (timer) clearInterval(timer);
+      const holder = $('#card'); holder.innerHTML = ''; holder.appendChild(card(current));
+      document.querySelectorAll('[data-level]').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+      window.scrollTo({ top: $('#play').offsetTop - 80, behavior: 'smooth' });
+    });
+    $('#starttimer').addEventListener('click', () => { if (timer) clearInterval(timer); timer = setInterval(() => { secs--; $('#timer').textContent = fmtTime(Math.max(secs, 0)); if (secs <= 0) { clearInterval(timer); $('#timer').textContent = "Time's up"; } }, 1000); });
+    document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
+      document.querySelectorAll('[data-level]').forEach((x) => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true');
+      if (current) { const table = levelMarks(current); saveScore(current.t, table[Math.min(Number(b.dataset.level), table.length) - 1], current.m, current.id); }
+    }));
+  </script>
+</Base>

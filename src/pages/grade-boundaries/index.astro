@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import b from '../../data/boundaries.json';
+import { board } from '../../lib/data';
+const grades = ['A*', 'A', 'B', 'C', 'D', 'E'];
+const all = b.routes.flatMap((r) => r.rows.map((x) => x.series));
+const years = `${all[all.length - 1].split(' ').pop()}–${all[0].split(' ').pop()}`;
+const calc = board.calc;
+---
+<Base title={`${board.qual} grade boundaries ${years} and grade calculator`} description={`${board.boardName} A-level Politics (${board.aCode}) overall grade boundaries, ${years}, with a calculator that turns your three paper marks into a total, a grade and the marks you need for the next one.`} context="grade-boundaries" leadLine="Short of the grade you need? A tutor can work out exactly where the marks are.">
+  <h1>Grade boundaries and grade calculator</h1>
+  <p>{board.boundaryIntro} Boundaries move every year with the difficulty of the papers, so use the last few series as a range, not a target.</p>
+  <h2>Grade calculator</h2>
+  <div class="calc" id="calc">
+    {calc.papers.map((p, i) => <label>{p} mark <input type="number" min="0" max={calc.max} id={`p${i + 1}`} inputmode="numeric" /></label>)}
+    {b.routes.length > 1 && <label>Route <select id="route">{b.routes.map((r) => <option value={r.key}>{r.label}</option>)}</select></label>}
+    <label>Compare with <select id="series">{b.routes[0].rows.map((r) => <option value={r.series}>{r.series} boundaries</option>)}</select></label>
+    <div class="result" id="result">Enter your marks</div>
+    <div class="muted" id="next"></div>
+  </div>
+  {b.routes.map((r) => <>
+    <h2>{r.label}, out of {calc.total}</h2>
+    <div class="table-wrap"><table><thead><tr><th>Series</th>{grades.map((g) => <th>{g}</th>)}</tr></thead>
+      <tbody>{r.rows.map((x) => <tr><td>{x.series}</td>{grades.map((g) => <td>{x[g]}</td>)}</tr>)}</tbody></table></div>
+  </>)}
+  <p class="muted">{b.source}</p>
+  {b.as.length > 0 && <>
+    <h2>AS ({board.asCode}), out of {b.as[0].max}</h2>
+    <div class="table-wrap"><table><thead><tr><th>Series</th>{grades.slice(1).map((g) => <th>{g}</th>)}</tr></thead>
+      <tbody>{b.as.map((x) => <tr><td>{x.series}</td>{grades.slice(1).map((g) => <td>{x[g]}</td>)}</tr>)}</tbody></table></div>
+    <p class="muted">{b.asSource}</p>
+  </>}
+  <script define:vars={{ routes: b.routes, total: calc.total }}>
+    const ids = ['p1', 'p2', 'p3'];
+    const out = document.getElementById('result'), next = document.getElementById('next'), sel = document.getElementById('series'), route = document.getElementById('route');
+    const grades = ['A*', 'A', 'B', 'C', 'D', 'E'];
+    function update() {
+      const marks = ids.map((i) => Number(document.getElementById(i).value));
+      if (marks.some((m) => Number.isNaN(m)) || marks.every((m) => m === 0)) { out.textContent = 'Enter your marks'; next.textContent = ''; return; }
+      const sum = marks.reduce((a, c) => a + c, 0);
+      const rows = (routes.find((r) => route && r.key === route.value) || routes[0]).rows;
+      const row = rows.find((r) => r.series === sel.value) || rows[0];
+      let grade = 'U';
+      for (const g of grades) { if (sum >= row[g]) { grade = g; break; } }
+      if (grade === 'A*') { out.textContent = `${sum}/${total} — grade A* on ${row.series} boundaries`; next.textContent = `${sum - row['A*']} marks above the A* boundary.`; return; }
+      const idx = grades.indexOf(grade); const nextGrade = idx === -1 ? 'E' : grades[idx - 1]; const need = row[nextGrade] - sum;
+      out.textContent = `${sum}/${total} — grade ${grade} on ${row.series} boundaries`;
+      next.textContent = `${need} more mark${need === 1 ? '' : 's'} for ${/^[AE]/.test(nextGrade) ? 'an' : 'a'} ${nextGrade}.`;
+    }
+    [...ids.map((i) => document.getElementById(i)), sel, route].filter(Boolean).forEach((el) => el.addEventListener('input', update));
+  </script>
+</Base>

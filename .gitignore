@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.netlify/
+.env
+/past-papers/
+*.zip
+extract-all.bat
+/.build/

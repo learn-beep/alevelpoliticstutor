@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allTopics, groupInfo, GROUPS, FIRST_SERIES, TYPES, board, yearOf } from '../../lib/data';
+const since = yearOf(FIRST_SERIES);
+---
+<Base title={`${board.qual} questions by topic (every paper since ${since})`} description={`Every ${board.qual} past-paper question since ${since} sorted into ${allTopics.length} topics, each with its sources, mark schemes, examiner comments and every essay title set.`} context="questions-index">
+  <h1>Questions by topic</h1>
+  <p>Every {board.boardName} Politics past-paper question since {FIRST_SERIES}, with {board.owner}'s {board.sampleName}, sorted into topics by the specification content each question assesses. Each topic page shows every question with its source or extract, the mark scheme with its levels of response, the examiner's comment, and filters by question type, paper and year.</p>
+  {GROUPS.map(([g, , , , where]) => (
+    <>
+      <h2 class="strand-head">{g}</h2>
+      <p class="muted">{where}</p>
+      <ul class="topic-list">
+        {allTopics.filter((t) => t.group === g).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{t.code}</span> {t.parts} question{t.parts === 1 ? '' : 's'}</span></a></li>)}
+      </ul>
+    </>
+  ))}
+  <h2>By question type</h2>
+  <p>Or work on a kind of question across every topic: {TYPES.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/type/${t.slug}/`}>{t.title.toLowerCase().replace('as,', 'AS,').replace(' as)', ' AS)').replace('paper 3', 'Paper 3')}</a></>)}.</p>
+</Base>

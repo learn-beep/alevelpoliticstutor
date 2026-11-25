@@ -1,0 +1,57 @@
+{
+ "topic": "elections-and-referendums",
+ "name": "Electoral systems and referendums",
+ "checked": false,
+ "terms": [
+  {
+   "term": "First past the post (FPTP)",
+   "definition": "A plurality system in single-member constituencies: the candidate with the most votes wins, with no need for a majority.",
+   "examiner": "Used for UK general elections. In 2024 Labour won about 63% of the seats on about 34% of the vote."
+  },
+  {
+   "term": "Additional Member System (AMS)",
+   "definition": "A hybrid system: voters choose a constituency representative by FPTP and a party from a regional list that tops seats up towards proportionality.",
+   "examiner": "Used for the Scottish Parliament and the London Assembly, and for the Senedd until 2026, when Wales moved to a closed list system."
+  },
+  {
+   "term": "Single Transferable Vote (STV)",
+   "definition": "A proportional system in multi-member constituencies where voters rank candidates and a candidate needs a quota to be elected.",
+   "examiner": "Used for the Northern Ireland Assembly and Scottish local elections."
+  },
+  {
+   "term": "Supplementary Vote (SV)",
+   "definition": "A majoritarian system in which voters give a first and a second preference; if no one has a majority, the top two go to a run-off using second preferences.",
+   "examiner": "Used for mayors and Police and Crime Commissioners until the Elections Act 2022 replaced it with FPTP."
+  },
+  {
+   "term": "Safe seat",
+   "definition": "A constituency one party is almost certain to win.",
+   "examiner": "Leads to wasted votes and unequal vote value; parties focus on marginal seats."
+  },
+  {
+   "term": "Wasted vote",
+   "definition": "A vote that does not help to elect anyone: a vote for a losing candidate, or a surplus vote for the winner.",
+   "examiner": "A central criticism of FPTP; proportional systems reduce it."
+  },
+  {
+   "term": "Proportional representation",
+   "definition": "Any system that gives parties a share of seats close to their share of the vote.",
+   "examiner": "Usually produces multi-party systems and coalition; judge whether that is better or worse representation."
+  },
+  {
+   "term": "Winner's bonus",
+   "definition": "The tendency of FPTP to over-reward the leading party with seats.",
+   "examiner": "It turns a modest lead in votes into a working majority: the 'strong government' argument."
+  },
+  {
+   "term": "Referendum",
+   "definition": "A vote in which the electorate decides a single question.",
+   "examiner": "1975, 2011 (AV), 2014 (Scotland), 2016 (EU). Advisory in law, binding in practice."
+  },
+  {
+   "term": "Mandate",
+   "definition": "The authority to carry out policies, given by winning an election on a manifesto.",
+   "examiner": "Question the mandate when a government wins on a low share of the vote or governs in coalition."
+  }
+ ]
+}

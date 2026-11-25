@@ -1,0 +1,57 @@
+{
+ "topic": "socialism",
+ "name": "Socialism",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Collectivism",
+   "definition": "The belief that people achieve more, morally and practically, by working together than by individual effort.",
+   "examiner": "Shown in common ownership, trade unions and the welfare state. Strongest in Marxism, weaker in the Third Way."
+  },
+  {
+   "term": "Common humanity",
+   "definition": "The view that humans are social creatures who are naturally cooperative and shaped by their society.",
+   "examiner": "Socialists blame selfish behaviour on capitalism, not on human nature. Compare with conservatism's human imperfection."
+  },
+  {
+   "term": "Equality of outcome",
+   "definition": "Rewards distributed more equally, not just equal chances to compete.",
+   "examiner": "Revolutionary socialists want near-absolute equality; social democrats want inequality narrowed; the Third Way stresses equality of opportunity."
+  },
+  {
+   "term": "Social class",
+   "definition": "A group sharing the same economic position; for socialists the main division in society and the driver of change.",
+   "examiner": "Marx and Engels: bourgeoisie and proletariat. Later socialists (Crosland, Giddens) argue class matters less in modern society."
+  },
+  {
+   "term": "Historical materialism",
+   "definition": "Marx's theory that the economic system shapes society, ideas and politics, and that history moves through class conflict.",
+   "examiner": "Marx and Engels. Link it to the dialectic and the prediction that capitalism will be overthrown."
+  },
+  {
+   "term": "Revolutionary socialism",
+   "definition": "Socialism can be reached only by overthrowing capitalism and the existing state.",
+   "examiner": "Marx and Engels; Rosa Luxemburg, who argued for spontaneous mass strike action and against reformism."
+  },
+  {
+   "term": "Evolutionary socialism",
+   "definition": "Socialism achieved gradually and peacefully through elections and parliament.",
+   "examiner": "Beatrice Webb: 'the inevitability of gradualness', with the state run by experts."
+  },
+  {
+   "term": "Social democracy (revisionism)",
+   "definition": "Reforming capitalism instead of abolishing it: a mixed economy, Keynesian management and a welfare state to reduce inequality.",
+   "examiner": "Anthony Crosland, The Future of Socialism (1956): socialism is about equality, not ownership."
+  },
+  {
+   "term": "The Third Way",
+   "definition": "A middle course between social democracy and neo-liberalism: accepting the market while investing in opportunity and community.",
+   "examiner": "Anthony Giddens; New Labour. Critics say it abandons socialism: use it for 'more disagreement than agreement' questions."
+  },
+  {
+   "term": "Common ownership",
+   "definition": "The means of production owned by the community or the state instead of private individuals.",
+   "examiner": "Central for Marxists and for Labour's old Clause IV (rewritten in 1995); revisionists treat it as one means among several."
+  }
+ ]
+}

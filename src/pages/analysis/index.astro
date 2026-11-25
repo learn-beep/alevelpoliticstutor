@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import Heatmap from '../../components/Heatmap.astro';
+import weighting from '../../data/weighting.json';
+import { satPapers, GROUPS, allTopics, board, yearOf } from '../../lib/data';
+const sat = satPapers.filter((p) => p.qual === 'A level');
+const series = [...new Set(sat.map((p) => p.series))].reverse();
+const marks = (s, area) => Math.round(sat.filter((p) => p.series === s).reduce((n, p) => n + (weighting.byPaper[p.id]?.[area] || 0), 0));
+const short = (s) => s.replace('June ', 'Jun ').replace('November ', 'Nov ').replace('October ', 'Oct ').replace(' 20', ' ');
+---
+<Base title={`What comes up in ${board.qual}: marks by topic, ${yearOf(series[0])}–${yearOf(series[series.length - 1])}`} description={`Marks printed on each topic of the ${board.boardName} A-level Politics specification in every series, counted from the content each question assesses, as a heat map.`} context="analysis">
+  <h1>What comes up, topic by topic</h1>
+  <p>Marks printed on each topic across the A-level papers in each series, counted from the main content each question assesses (a question on two topics is split between them). Darker cells carry more marks; the right-hand column is the total. These are the marks printed, not the marks a student answers: every paper offers a choice, so a topic can carry marks in a question you would not choose.</p>
+  {GROUPS.map(([g]) => <>
+    <h2>{g}</h2>
+    <Heatmap areas={allTopics.filter((t) => t.group === g).map((t) => [t.slug, t.name])} series={series} value={marks} title={`Marks by topic by series: ${g}`} short={short} />
+  </>)}
+  <p class="muted">{series[series.length - 1]} is the most recent series {board.owner} has released to the public. {board.nextSeriesNote} Use the pattern to see what has not been asked for a while, not to predict the next paper.</p>
+  <p><a href="/what-came-up/">What came up in the latest papers</a> · <a href="/timeline/">Every paper as a timeline</a></p>
+</Base>

@@ -1,0 +1,57 @@
+{
+ "topic": "conservatism",
+ "name": "Conservatism",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Human imperfection",
+   "definition": "The view that people are flawed morally, intellectually and psychologically, so they need order, authority and tradition.",
+   "examiner": "Hobbes: life without authority is 'solitary, poor, nasty, brutish and short'. Oakeshott: humans are 'fallible but not terrible'."
+  },
+  {
+   "term": "Organic society",
+   "definition": "Society seen as a living whole that has grown naturally over time, with each part depending on the others; it cannot be redesigned from a plan.",
+   "examiner": "Edmund Burke. Contrast with the New Right's atomistic view of society as a collection of individuals."
+  },
+  {
+   "term": "Pragmatism",
+   "definition": "Deciding by what works in practice, in the light of experience, and not by theory or ideology.",
+   "examiner": "Michael Oakeshott: politics as keeping the ship afloat, with no fixed destination. Traditional and one-nation conservatives; the New Right is more ideological."
+  },
+  {
+   "term": "Tradition",
+   "definition": "Institutions and customs that have lasted embody the accumulated wisdom of the past and give stability and belonging.",
+   "examiner": "Burke: society is a partnership between the living, the dead and those yet to be born."
+  },
+  {
+   "term": "Paternalism",
+   "definition": "Those with wealth and authority have a duty to look after those less well off, governing in their interests.",
+   "examiner": "One-nation conservatism: Disraeli, noblesse oblige. The New Right rejects it as creating dependency."
+  },
+  {
+   "term": "Change to conserve",
+   "definition": "Accepting cautious, gradual reform so that what is valuable in society survives and revolution is avoided.",
+   "examiner": "Burke's reaction to the French Revolution. A good link between traditional and one-nation conservatism."
+  },
+  {
+   "term": "Libertarianism (neo-liberalism)",
+   "definition": "The New Right strand that puts individual liberty and the free market first and wants the state rolled back.",
+   "examiner": "Ayn Rand (objectivism, rational self-interest) and Robert Nozick (the minimal state; taxation for redistribution as a form of forced labour)."
+  },
+  {
+   "term": "Neo-conservatism",
+   "definition": "The New Right strand that wants a strong state to uphold law and order, public morality and national security.",
+   "examiner": "It pulls against neo-liberalism: a strong state in social matters, a small state in the economy. That tension is a standard essay line."
+  },
+  {
+   "term": "Atomism",
+   "definition": "The view that society is no more than a collection of self-interested, self-sufficient individuals.",
+   "examiner": "Rand and Nozick. Use it against Burke's organic society when the question is about unity within conservatism."
+  },
+  {
+   "term": "Hierarchy and authority",
+   "definition": "The belief that society is naturally ordered in ranks and that authority from above gives security and direction.",
+   "examiner": "Traditional conservatives see hierarchy as natural; the New Right accepts inequality but bases it on merit in the market."
+  }
+ ]
+}

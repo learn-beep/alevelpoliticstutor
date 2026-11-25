@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+---
+<Base title="About this site" context="about" description="Who runs alevelpoliticstutor.com and where the questions, mark schemes and comments come from.">
+  <h1>About this site</h1>
+  <p>alevelpoliticstutor.com is run by {site.company}, an A-level tutoring business with a small team of specialist tutors. The site exists to give Edexcel and AQA Politics students the past-paper material they actually use, sorted the way they revise, free and without sign-up; and to introduce students who want more help to a Politics tutor.</p>
+  <h2>Where the material comes from</h2>
+  <ul>
+    <li><strong>The Edexcel section</strong> (the pages at the top level of the site) covers Pearson Edexcel A Level Politics (9PL0) and AS Politics (8PL0): every series from June 2018 to June 2025, including the autumn 2020 and 2021 series, with Pearson's sample papers. That is 48 papers and 352 questions, all from Pearson's own published files, with the mark schemes and the principal examiners' reports.</li>
+    <li><strong>The AQA section</strong> (<a href="/aqa/">AQA A-level Politics 7152</a>) covers November 2020 to June 2025 with AQA's specimen papers: 21 papers and 147 questions from AQA's published files. AQA has not published the June 2025 Paper 1 question paper, so those six questions are shown as AQA reprints them in its mark scheme; a few extracts that AQA leaves out of its public papers for copyright reasons are marked.</li>
+    <li><strong>Topic tags</strong> were made by the site, from each question, its mark scheme and the report, against the current specification, and are being checked by our tutor; tell us if one looks wrong. Neither board's Politics reports give marks data for each question, so questions carry no difficulty rating.</li>
+    <li><strong>Key-term cards, question-type notes and level summaries</strong> are original, written for this site, and are flagged until a tutor has checked them. Nothing derived from the boards' material is generated automatically.</li>
+    <li><strong>Grade boundaries and exam dates</strong> are the boards' published figures; the pages say where each was taken from.</li>
+  </ul>
+  <h2>Who writes it</h2>
+  <p>The site is built and maintained by the same small team that runs <a href="https://www.alevelbiologytutor.com" rel="noopener">alevelbiologytutor.com</a>, <a href="https://www.mathsaleveltutor.com" rel="noopener">mathsaleveltutor.com</a>, <a href="https://www.alevelpsychologytutor.com" rel="noopener">alevelpsychologytutor.com</a>, <a href="https://www.alevelsociologytutor.com" rel="noopener">alevelsociologytutor.com</a>, <a href="https://www.economicsaleveltutor.com" rel="noopener">economicsaleveltutor.com</a> and <a href="https://www.lawaleveltutor.com" rel="noopener">lawaleveltutor.com</a>. For the tutoring, see the <a href="/tutors/">tutor page</a>.</p>
+  <h2>Mistakes</h2>
+  <p>If you find one, tell us on the <a href="/report/">report a mistake</a> page; corrections usually go live the same week.</p>
+</Base>

@@ -1,0 +1,56 @@
+{
+ "series": "Summer 2027",
+ "source": "Pearson Edexcel's final GCE timetable for summer 2027",
+ "alevel": [
+  {
+   "code": "9PL0/01",
+   "name": "Paper 1: UK Politics and Core Political Ideas",
+   "date": "2027-05-12",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 84
+  },
+  {
+   "code": "9PL0/02",
+   "name": "Paper 2: UK Government and Non-core Political Ideas",
+   "date": "2027-05-24",
+   "session": "Afternoon",
+   "length": "2 hours",
+   "marks": 84
+  },
+  {
+   "code": "9PL0/3A",
+   "name": "Paper 3A: Comparative Politics, USA",
+   "date": "2027-06-15",
+   "session": "Afternoon",
+   "length": "2 hours",
+   "marks": 84
+  },
+  {
+   "code": "9PL0/3B",
+   "name": "Paper 3B: Comparative Politics, Global Politics",
+   "date": "2027-06-15",
+   "session": "Afternoon",
+   "length": "2 hours",
+   "marks": 84
+  }
+ ],
+ "as": [
+  {
+   "code": "8PL0/01",
+   "name": "Paper 1: UK Politics",
+   "date": "2027-05-12",
+   "session": "Morning",
+   "length": "1 hour 45 minutes",
+   "marks": 60
+  },
+  {
+   "code": "8PL0/02",
+   "name": "Paper 2: UK Government",
+   "date": "2027-05-20",
+   "session": "Morning",
+   "length": "1 hour 45 minutes",
+   "marks": 60
+  }
+ ]
+}

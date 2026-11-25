@@ -1,0 +1,57 @@
+{
+ "topic": "democracy-and-participation",
+ "name": "Democracy and participation",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Direct democracy",
+   "definition": "Citizens make decisions themselves, for example in a referendum, instead of through elected representatives.",
+   "examiner": "Examples: the 2016 EU referendum, the 2014 Scottish independence referendum, recall petitions and e-petitions."
+  },
+  {
+   "term": "Representative democracy",
+   "definition": "Citizens elect representatives who make decisions on their behalf and can be removed at the next election.",
+   "examiner": "Know the Burkean (trustee), delegate and mandate models of representation."
+  },
+  {
+   "term": "Legitimacy",
+   "definition": "The rightful use of power, accepted by those who are governed, usually because it comes from a free and fair election.",
+   "examiner": "Low turnout and a disproportional result are the usual challenges to a government's legitimacy."
+  },
+  {
+   "term": "Participation crisis",
+   "definition": "The claim that falling turnout and party membership show citizens are disengaging from politics.",
+   "examiner": "Balance it: turnout fell to 59% in 2001 and was about 60% in 2024, but pressure group activity, petitions and online campaigning have grown."
+  },
+  {
+   "term": "Democratic deficit",
+   "definition": "A gap between how a democracy should work and how it does, where decisions are made without enough accountability.",
+   "examiner": "Examples: the unelected House of Lords, safe seats under first past the post, low turnout."
+  },
+  {
+   "term": "Franchise (suffrage)",
+   "definition": "The right to vote in elections.",
+   "examiner": "Key Acts: 1832, 1918, 1928 and 1969. Current debates: votes at 16 and prisoners' voting rights."
+  },
+  {
+   "term": "Pluralism",
+   "definition": "Power is spread among many competing groups, so no single group dominates and government listens to a range of interests.",
+   "examiner": "Contrast with elitism: the view that well-funded insider groups and corporations dominate."
+  },
+  {
+   "term": "Insider and outsider groups",
+   "definition": "Insider groups are consulted by government; outsider groups are not and rely on public campaigns or direct action.",
+   "examiner": "Give one of each, with a recent success or failure, and say why its status helped or limited it."
+  },
+  {
+   "term": "Think tank",
+   "definition": "An organisation that researches and promotes policy ideas to influence government and parties.",
+   "examiner": "Examples from left and right; a common criticism is a lack of transparency over funding."
+  },
+  {
+   "term": "Lobbying",
+   "definition": "Trying to influence ministers, MPs or officials directly, often through paid professional lobbyists.",
+   "examiner": "Link to concerns about access and the 'revolving door', and to the statutory register of consultant lobbyists."
+  }
+ ]
+}

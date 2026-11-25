@@ -1,0 +1,3010 @@
+[
+{
+"code": "UKP.1",
+"title": "Democracy and participation",
+"mainCode": "UKP",
+"main": "UK Politics",
+"sectionGuidance": [
+"Key terminology: Legitimacy, Direct democracy, Representative democracy, Pluralist democracy, Democratic deficit, Participation crisis, Franchise/suffrage, Think tanks, Lobbyists, Corporations"
+],
+"aLevelOnly": false,
+"topic": "democracy-and-participation",
+"statements": [
+{
+"id": "UKP.1/1.1a",
+"text": "Current systems of representative democracy and direct democracy: The features of direct democracy and representative democracy.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.1b",
+"text": "Current systems of representative democracy and direct democracy: The similarities and differences between direct democracy and representative democracy.",
+"as": true,
+"asked": false
+},
+{
+"id": "UKP.1/1.1c",
+"text": "Current systems of representative democracy and direct democracy: Advantages and disadvantages of direct democracy and representative democracy and consideration of the case for reform.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.2a",
+"text": "A wider franchise and debates over suffrage: Key milestones in the widening of the franchise in relation to class, gender, ethnicity and age, including the 1832 Great Reform Act and the 1918, 1928 and 1969 Representation of the People Acts.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.2b",
+"text": "A wider franchise and debates over suffrage: The work of the suffragists/suffragettes to extend the franchise.",
+"as": true,
+"asked": false
+},
+{
+"id": "UKP.1/1.2c",
+"text": "A wider franchise and debates over suffrage: The work of a current movement to extend the franchise.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.3a",
+"text": "Pressure groups and other influences: How different pressure groups exert influence and how their methods and influence vary in contemporary politics.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.3b",
+"text": "Pressure groups and other influences: Case studies of two different pressure groups, highlighting examples of how their methods and influence vary.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.3c",
+"text": "Pressure groups and other influences: Other collective organisations and groups including think tanks, lobbyists and corporations, and their influence on government and Parliament.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.4a",
+"text": "Rights in context: Major milestones in their development, including the significance of Magna Carta and more recent developments, including the Human Rights Act 1998 and Equality Act 2010.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.1/1.4b",
+"text": "Rights in context: Debates on the extent, limits and tensions within the UK’s rights-based culture, including consideration of how individual and collective right may conflict, the contributions from civil liberties pressure groups – including the work of two contemporary civil liberties pressure groups.",
+"as": true,
+"asked": true
+}
+]
+},
+{
+"code": "UKP.2",
+"title": "Political parties",
+"mainCode": "UKP",
+"main": "UK Politics",
+"sectionGuidance": [
+"Key terminology: Old Labour, New Labour (Third Way), One nation, New right, Classical liberals, Modern liberals, Party systems, Left-wing, Right-wing"
+],
+"aLevelOnly": false,
+"topic": "political-parties",
+"statements": [
+{
+"id": "UKP.2/2.1a",
+"text": "Political parties: The functions and features of political parties in the UK’s representative democracy.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.2/2.1b",
+"text": "Political parties: How parties are currently funded and debates on the consequences of the current funding system.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.2/2.2a",
+"text": "Established political parties: The origins and historical development of the Conservative Party, the Labour Party and Liberal Democrat Party, and how this has shaped their ideas and current policies on the economy, law and order, welfare and foreign affairs.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.2/2.3a",
+"text": "Emerging and minor UK political parties: The importance of other parties in the UK.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.2/2.3b",
+"text": "Emerging and minor UK political parties: The ideas and policies of two other minor parties.",
+"as": true,
+"asked": false
+},
+{
+"id": "UKP.2/2.4a",
+"text": "UK political parties in context: The development of a multi-party system and its implications for government.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.2/2.4b",
+"text": "UK political parties in context: Various factors that affect party success – explanations of why political parties have succeeded or failed, including debates on the influence of leadership and the media.",
+"as": true,
+"asked": true
+}
+]
+},
+{
+"code": "UKP.3",
+"title": "Electoral systems",
+"mainCode": "UKP",
+"main": "UK Politics",
+"sectionGuidance": [
+"Key terminology: First-past-the-post (FPTP), Additional Member, System (AMS), Single Transferable, Vote (STV), Closed Proportional, List System (CPLS), Safe seat, Marginal seat, Minority government, Coalition government"
+],
+"aLevelOnly": false,
+"topic": "electoral-systems",
+"statements": [
+{
+"id": "UKP.3/3.1a",
+"text": "Different electoral systems: First-past-the-post (FPTP), Additional Member System (AMS), Single Transferable Vote (STV), and Closed Proportional List System (CPLS).",
+"as": true,
+"asked": false
+},
+{
+"id": "UKP.3/3.1b",
+"text": "Different electoral systems: The advantages and disadvantages of these different systems.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.3/3.1c",
+"text": "Different electoral systems: Comparison of first-past-the-post (FPTP) to a different electoral system in a devolved parliament/assembly.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.3/3.2a",
+"text": "Referendums and how they are used: How referendums have been used in the UK and their impact on UK political life since 1997.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.3/3.2b",
+"text": "Referendums and how they are used: The case for and against referendums in a representative democracy.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.3/3.3a",
+"text": "Electoral system analysis: Debates on why different electoral systems are used in the UK.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.3/3.3b",
+"text": "Electoral system analysis: The impact of different electoral systems on voter choice, party representation and the government or type of government appointed.",
+"as": true,
+"asked": true
+}
+]
+},
+{
+"code": "UKP.4",
+"title": "Voting behaviour and the media",
+"mainCode": "UKP",
+"main": "UK Politics",
+"sectionGuidance": [
+"Key terminology: Class dealignment, Partisan dealignment, Governing competency, Disillusion and apathy, Manifesto, Mandate, Definitions of key terminology"
+],
+"aLevelOnly": false,
+"topic": "voting-behaviour-and-the-media",
+"statements": [
+{
+"id": "UKP.4/4.1a",
+"text": "Case studies of three key general elections: Case studies of three elections (one from the period 1945– 92, the 1997 election, and one since 1997), the results and their impact on parties and government.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.4/4.1b",
+"text": "Case studies of three key general elections: The factors that explain the outcomes of these elections, including:; the reasons for and impact of party policies and manifestos, techniques used in their election campaigns, leadership, and the wider political context of the elections; class-based voting and other factors influencing voting patterns, such as partisanship and voting attachment; gender, age, ethnicity and region as factors in influencing voting behaviour, turnout and trends.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.4/4.1c",
+"text": "Case studies of three key general elections: Analysis of the national voting-behaviour patterns for these elections, revealed by national data sources and how and why they vary.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.4/4.2a",
+"text": "The influence of the media: The role and impact of the media on politics during and between general elections, including the importance and relevance of media bias.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKP.4/4.2b",
+"text": "The influence of the media: The importance and relevance of opinion polls.",
+"as": true,
+"asked": true
+}
+]
+},
+{
+"code": "CI.Con1",
+"title": "Conservatism: core ideas and principles",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"Core ideas and principles of conservatism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Hierarchy, Authority, Change to conserve, Atomism"
+],
+"aLevelOnly": true,
+"topic": "conservatism",
+"statements": [
+{
+"id": "CI.Con1/a",
+"text": "pragmatism – flexible approach to society with decisions made on the basis of what works – to cover links between pragmatism and traditional conservative and one-nation philosophy",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con1/b",
+"text": "tradition – accumulated wisdom of past societies and a connection between the generations – to cover how this creates stability, links with organic change, and enhances humans’ security",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con1/c",
+"text": "human imperfection – humans are flawed which makes them incapable of making good decisions for themselves – to cover the three aspects of psychological, moral and intellectual imperfection",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con1/d",
+"text": "organic society/state – society/state is more important than any individual parts – to cover how this links to the underpinning of the beliefs of authority and hierarchy, and a cohesive society",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Con1/e",
+"text": "paternalism – benign power exerted from above by the state, that governs in the interests of the people – to cover the different interpretations by traditional conservatives (an authoritarian approach, the state knows what is best so the people must do what they are told) and one-nation conservatives (there is an obligation on the wealthy to look after those who are unable to look after themselves)and why it is rejected by new right conservatives",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Con1/f",
+"text": "libertarianism (specifically neo-liberalism) – upholds liberty, seeking to maximise autonomy and free choice, mainly in the economy – to cover the moral and economic values associated with this idea.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "CI.Con2",
+"title": "Differing views and tensions within conservatism",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"The differing views and tensions within conservatism",
+"Key terminology: Noblesse oblige, Anti-permissiveness, Radical, Human imperfection"
+],
+"aLevelOnly": true,
+"topic": "conservatism",
+"statements": [
+{
+"id": "CI.Con2/a",
+"text": "traditional conservative − commitment to hierarchical and paternalistic values",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Con2/b",
+"text": "one-nation conservative − updating of traditional conservatism in response to the emergence of capitalism",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Con2/c",
+"text": "new right − the combining of neo-liberal and neo- conservative ideas and include:; neo-liberal: principally concerned with free-market economics and atomistic individualism; neo-conservative: principally concerned with the fear of social fragmentation, tough on law and order and public morality.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "CI.Con3",
+"title": "Conservative thinkers and their ideas",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"The key ideas of the following thinkers to exemplify the content from areas 1 and 2",
+"Key terminology: Laissez-faire, Empiricism"
+],
+"aLevelOnly": true,
+"topic": "conservatism",
+"statements": [
+{
+"id": "CI.Con3/a",
+"text": "Thomas Hobbes (1588–1679): Order – an ordered society should balance the human need to lead a free life.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/b",
+"text": "Thomas Hobbes (1588–1679): Human nature – humans are needy, vulnerable and easily led astray in attempts to understand the world around them.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/c",
+"text": "Edmund Burke (1729–1797): Change – political change should be undertaken with great caution and organically.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/d",
+"text": "Edmund Burke (1729–1797): Tradition and empiricism – practices passed down for generations should be respected.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/e",
+"text": "Michael Oakeshott (1901–1990): Human imperfection – suggestion that society is unpredictable and humans are imperfect.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/f",
+"text": "Michael Oakeshott (1901–1990): Pragmatism – belief that conservatism is about being pragmatic.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/g",
+"text": "Ayn Rand (1905–1982): Objectivism – this advocates the virtues of rational self-interest.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/h",
+"text": "Ayn Rand (1905–1982): Freedom – this supports a pure, laissez-faire capitalist economy.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/i",
+"text": "Robert Nozick (1938–2002): Libertarianism – based on Kant’s idea that individuals in society cannot be treated as a thing, or used against their will as a resource.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Con3/j",
+"text": "Robert Nozick (1938–2002): Self-ownership – individuals own their bodies, talents, skills and labour.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "CI.Lib1",
+"title": "Liberalism: core ideas and principles",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"Core ideas and principles of liberalism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Foundational equality, Formal equality, Equality of opportunity, Social contract, Meritocracy, Mechanistic theory, Tolerance, Limited government"
+],
+"aLevelOnly": true,
+"topic": "liberalism",
+"statements": [
+{
+"id": "CI.Lib1/a",
+"text": "individualism – the primacy of the individual in society over any group – to cover egoistical individualism and developmental individualism",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Lib1/b",
+"text": "freedom/liberty – the ability and right to make decisions in your own interests based on your view of human nature – to cover how liberals guarantee individual freedom, the link between freedom and individualism, that freedom is ‘under the law’",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib1/c",
+"text": "state – it is ‘necessary’ to avoid disorder, but ‘evil’ as it has potential to remove individual liberty, thus should be limited; this is linked to the liberal view of the economy",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Lib1/d",
+"text": "rationalism – the belief that humans are rational creatures, capable of reason and logic – to cover how rationalism underpins an individual’s ability to define their own best interests and make their own moral choices, creating a progressive society",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib1/e",
+"text": "equality/social justice – the belief that individuals are of equal value and that they should be treated impartially and fairly by society – to cover foundational and formal equality, and equality of opportunity",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib1/f",
+"text": "liberal democracy – a democracy that balances the will of the people, as shown through elections, with limited government (state) and a respect for civil liberties in society – to cover why liberals support it as well as why they are concerned about it.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "CI.Lib2",
+"title": "Differing views and tensions within liberalism",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"The differing views and tensions within liberalism",
+"Key terminology: Egoistical individualism, Developmental individualism, Negative freedom, Positive freedom, Laissez-faire capitalism, Keynesianism"
+],
+"aLevelOnly": true,
+"topic": "liberalism",
+"statements": [
+{
+"id": "CI.Lib2/a",
+"text": "classical liberalism − early liberals who believed that individual freedom would best be achieved with the state playing a minimal role",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Lib2/b",
+"text": "modern liberalism − emerged as a reaction against free-market capitalism, believing this had led to many individuals not being free. Freedom could no longer simply be defined as ‘being left alone’.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "CI.Lib3",
+"title": "Liberal thinkers and their ideas",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"The key ideas of the following thinkers to exemplify the content from areas 1 and 2",
+"Key terminology: Harm principle, Minimal state, Enabling state"
+],
+"aLevelOnly": true,
+"topic": "liberalism",
+"statements": [
+{
+"id": "CI.Lib3/a",
+"text": "John Locke (1632-1704): Social contract theory – society, state and government are based on a theoretical voluntary agreement.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/b",
+"text": "John Locke (1632-1704): Limited government – that government should be limited and based on consent from below.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/c",
+"text": "Mary Wollstonecraft (1759–97): Reason – women are rational and independent beings capable of reason.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/d",
+"text": "Mary Wollstonecraft (1759–97): Formal equality – in order to be free, women should enjoy full civil liberties and be allowed to have a career.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/e",
+"text": "John Stuart Mill (1806-73): Harm principle – that individuals should be free to do anything except harm other individuals.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/f",
+"text": "John Stuart Mill (1806-73): Tolerance – belief that the popularity of a view does not necessarily make it correct.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/g",
+"text": "John Rawls (1921-2002): Theory of justice – opinion that society must be just and guarantee each citizen a life worth living.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/h",
+"text": "John Rawls (1921-2002): The veil of ignorance – a hypothetical scenario where individuals agree on the type of society they want from a position where they lack knowledge of their own position in society.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/i",
+"text": "Betty Friedan (1921-2006): Legal equality – women are as capable as men and that oppressive laws and social views must be overturned.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Lib3/j",
+"text": "Betty Friedan (1921-2006): Equal opportunity – women are being held back from their potential because of the limited number of jobs that are considered ‘acceptable’ for women. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "CI.Soc1",
+"title": "Socialism: core ideas and principles",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"Core ideas and principles of socialism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Fraternity, Cooperation, Capitalism, Common ownership, Communism"
+],
+"aLevelOnly": true,
+"topic": "socialism",
+"statements": [
+{
+"id": "CI.Soc1/a",
+"text": "collectivism – to cover how collective human effort is both of greater practical value to the economy and moral value to society than the effort of individuals",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc1/b",
+"text": "common humanity – to cover the nature of humans as social creatures with a tendency to co-operation, sociability and rationality, and how the individual cannot be understood without reference to society, as human behaviour is socially determined",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Soc1/c",
+"text": "equality – is a fundamental value of socialism – to cover the disagreements among socialists about the nature of equality and how it is critical to the state, society, the economy and human nature",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Soc1/d",
+"text": "social class – a group of people in society who have the same socioeconomic status – to cover the extent to which class impacts on socialists’ views of society, the state and the economy",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Soc1/e",
+"text": "workers’ control − to cover the importance and the extent of control over the economy and/or state and how it is to be achieved.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "CI.Soc2",
+"title": "Differing views and tensions within socialism",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"The differing views and tensions within socialism",
+"Key terminology: Evolutionary socialism, Marxism, Revisionism, Social justice"
+],
+"aLevelOnly": true,
+"topic": "socialism",
+"statements": [
+{
+"id": "CI.Soc2/a",
+"text": "revolutionary socialism − socialism can be brought about only by the overthrow of the existing political and societal structures",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Soc2/b",
+"text": "social democracy − an ideological view that wishes to humanise capitalism in the interests of social justice",
+"as": false,
+"asked": true
+},
+{
+"id": "CI.Soc2/c",
+"text": "Third Way − a middle-ground alternative route to socialism and free-market capitalism.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "CI.Soc3",
+"title": "Socialist thinkers and their ideas",
+"mainCode": "CI",
+"main": "Core Political Ideas",
+"sectionGuidance": [
+"The key ideas of the following thinkers to exemplify the content from areas 1 and 2",
+"Key terminology: Class consciousness, Historical materialism, Dialectic, Keynesian economics"
+],
+"aLevelOnly": true,
+"topic": "socialism",
+"statements": [
+{
+"id": "CI.Soc3/a",
+"text": "Karl Marx (1818–83) and Friedrich Engels (1820–95): The centrality of social class – the ideas of historical materialism, dialectic change and revolutionary class consciousness.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/b",
+"text": "Karl Marx (1818–83) and Friedrich Engels (1820–95): Humans as social beings – how nature is socially determined and how true common humanity can be expressed only under communism.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/c",
+"text": "Beatrice Webb (1858–1943): ‘The inevitability of gradualness’ – the gradualist parliamentary strategy for achieving evolutionary socialism.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/d",
+"text": "Beatrice Webb (1858–1943): The expansion of the state – that this, and not the overthrow of the state, is critical in delivering socialism.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/e",
+"text": "Rosa Luxemburg (1871–1919): Evolutionary socialism and revisionism – this is not possible as capitalism is based on an economic relationship of exploitation.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/f",
+"text": "Rosa Luxemburg (1871–1919): Struggle by the proletariat for reform and democracy – this creates the class consciousness necessary for the overthrow of the capitalist society and state.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/g",
+"text": "Anthony Crosland (1918–77): The inherent contradictions in capitalism – does not drive social change and managed capitalism can deliver social justice and equality.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/h",
+"text": "Anthony Crosland (1918–77): State-managed capitalism – includes the mixed economy, full employment and universal social benefits.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/i",
+"text": "Anthony Giddens (1938– ): The rejection of state intervention – acceptance of the free market in the economy, emphasis on equality of opportunity over equality, responsibility and community over class conflict.",
+"as": false,
+"asked": false
+},
+{
+"id": "CI.Soc3/j",
+"text": "Anthony Giddens (1938– ): The role of the state – is social investment in infrastructure and education not economic and social engineering. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "UKG.1",
+"title": "The constitution",
+"mainCode": "UKG",
+"main": "UK Government",
+"sectionGuidance": [
+"Key terminology: Constitution, Unentrenched (entrenched), Uncodified (codified), Unitary (federal), Parliamentary sovereignty, The rule of law, Statute law, Common law, Conventions, Authoritative works, Treaties, Devolution"
+],
+"aLevelOnly": false,
+"topic": "uk-constitution",
+"statements": [
+{
+"id": "UKG.1/1.1a",
+"text": "The nature and sources of the UK Constitution, including: an overview of the development of the Constitution through key historical documents:; Magna Carta (1215); Bill of Rights (1689); Act of Settlement (1701); Acts of Union (1707); Parliament Acts (1911 and 1949)",
+"as": true,
+"asked": false
+},
+{
+"id": "UKG.1/1.1b",
+"text": "The nature and sources of the UK Constitution, including: the nature of the UK Constitution: unentrenched, uncodified and unitary, and the ‘twin pillars’ of parliamentary sovereignty and the rule of law",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.1c",
+"text": "The nature and sources of the UK Constitution, including: the five main sources of the UK Constitution: statute law; common law; conventions; authoritative works, and treaties.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.2a",
+"text": "How the constitution has changed since 1997: Under Labour 1997–2010: House of Lords reforms, electoral reform; devolution; Human Rights Act 1998; and the Supreme Court.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.2b",
+"text": "How the constitution has changed since 1997: Major reforms to the constitution since 2010, to include the House of Lords, devolution, electoral reform and human rights.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.3a",
+"text": "The role and powers of devolved bodies in the UK, and the impact of this devolution on the UK: Devolution in England.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.3b",
+"text": "The role and powers of devolved bodies in the UK, and the impact of this devolution on the UK: Scottish Parliament and Government.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.3c",
+"text": "The role and powers of devolved bodies in the UK, and the impact of this devolution on the UK: Welsh Assembly (Senedd) and Government.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.3d",
+"text": "The role and powers of devolved bodies in the UK, and the impact of this devolution on the UK: Northern Ireland Assembly and Executive.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.4a",
+"text": "Debates on further reform: An overview of the extent to which the individual reforms since 1997 listed in section 1.2 above have been successful or should be taken further.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.4b",
+"text": "Debates on further reform: The extent to which devolution should be extended in England.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.1/1.4c",
+"text": "Debates on further reform: Whether the UK constitution should be changed to be entrenched and codified, including a bill of rights.",
+"as": true,
+"asked": true
+}
+]
+},
+{
+"code": "UKG.2",
+"title": "Parliament",
+"mainCode": "UKG",
+"main": "UK Government",
+"sectionGuidance": [
+"Key terminology: Parliament, House of Commons, House of Lords, Confidence and supply, Salisbury Convention, Parliamentary privilege, Legislative bills, Public bill committees, Backbenchers, Select committees, The Official Opposition"
+],
+"aLevelOnly": false,
+"topic": "parliament",
+"statements": [
+{
+"id": "UKG.2/2.1a",
+"text": "The structure and role of the House of Commons and House of Lords: The selection of members of the House of Commons and House of Lords, including the different types of Peers.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.1b",
+"text": "The structure and role of the House of Commons and House of Lords: The main functions of the House of Commons and House of Lords and the extent to which these functions are fulfilled.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.2a",
+"text": "The comparative powers of the House of Commons and House of Lords: The exclusive powers of the House of Commons.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.2b",
+"text": "The comparative powers of the House of Commons and House of Lords: The main powers of the House of Lords.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.2c",
+"text": "The comparative powers of the House of Commons and House of Lords: Debates about the relative power of the two Houses.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.3a",
+"text": "The legislative process: The different stages a bill must go through to become law.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.3b",
+"text": "The legislative process: The interaction between the Commons and the Lords during the legislative process, including the Salisbury Convention.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.4a",
+"text": "The ways in which Parliament interacts with the Executive: The role and significance of backbenchers in both Houses, including the importance of parliamentary privilege.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.4b",
+"text": "The ways in which Parliament interacts with the Executive: The work of select and public bill committees.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.4c",
+"text": "The ways in which Parliament interacts with the Executive: The role and significance of the Official Opposition.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.2/2.4d",
+"text": "The ways in which Parliament interacts with the Executive: The purpose and nature of ministerial question time, including Prime Minister’s Questions.",
+"as": true,
+"asked": false
+}
+]
+},
+{
+"code": "UKG.3",
+"title": "Prime Minister and Executive",
+"mainCode": "UKG",
+"main": "UK Government",
+"sectionGuidance": [
+"Key terminology: Executive, Cabinet, Minister, Government department, Royal prerogative, Secondary legislation, Individual responsibility, Collective responsibility, Cabinet government, Presidential government"
+],
+"aLevelOnly": false,
+"topic": "prime-minister-and-executive",
+"statements": [
+{
+"id": "UKG.3/3.1a",
+"text": "The structure, role, and powers of the Executive: Its structure, including Prime Minister, the Cabinet, junior ministers and government departments.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.1b",
+"text": "The structure, role, and powers of the Executive: Its main roles, including proposing legislation, proposing a budget, and making policy decisions within laws and budget.",
+"as": true,
+"asked": false
+},
+{
+"id": "UKG.3/3.1c",
+"text": "The structure, role, and powers of the Executive: The main powers of the Executive, including Royal Prerogative powers, initiation of legislation and secondary legislative power.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.2a",
+"text": "The concept of ministerial responsibility: The concept of individual ministerial responsibility.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.2b",
+"text": "The concept of ministerial responsibility: The concept of collective ministerial responsibility.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.3",
+"text": "The Prime Minister and the Cabinet.",
+"as": true,
+"asked": false
+},
+{
+"id": "UKG.3/3.3.1a",
+"text": "The power of the Prime Minister and the Cabinet: The factors governing the Prime Minister’s selection of ministers.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.3.1b",
+"text": "The power of the Prime Minister and the Cabinet: The factors that affect the relationship between the Cabinet and the Prime Minister.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.3.1c",
+"text": "The power of the Prime Minister and the Cabinet: The changing balance of power between the Prime Minister and Cabinet.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.3.2a",
+"text": "The powers of the Prime Minster and the Cabinet to dictate events and determine policy: Students must study the influence of one Prime Minister from 1945 to 1997 and one Prime Minister from 1997 to the present.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.3/3.3.2b",
+"text": "The powers of the Prime Minster and the Cabinet to dictate events and determine policy: Students may choose any pre-1997 and any post-1997 Prime Minister, provided that they study them in an equivalent level of detail, covering both events and policy, with examples that illustrate both control and a lack of control.",
+"as": true,
+"asked": false
+}
+]
+},
+{
+"code": "UKG.4",
+"title": "Relations between the branches",
+"mainCode": "UKG",
+"main": "UK Government",
+"sectionGuidance": [
+"Key terminology: Supreme Court, Judicial neutrality, Judicial independence, Judicial review, Elective dictatorship, European Union (EU), Four freedoms (EU), Legal sovereignty, Political sovereignty, Ultra vires (beyond the powers), Definitions of key terminology"
+],
+"aLevelOnly": false,
+"topic": "relations-between-the-branches",
+"statements": [
+{
+"id": "UKG.4/4.1a",
+"text": "The Supreme Court and its interactions with, and influence over, the legislative and policy-making processes: The role and composition of the Supreme Court.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.1b",
+"text": "The Supreme Court and its interactions with, and influence over, the legislative and policy-making processes: The key operating principles of the Supreme Court, including judicial neutrality and judicial independence and their extent.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.1c",
+"text": "The Supreme Court and its interactions with, and influence over, the legislative and policy-making processes: The degree to which the Supreme Court influences both the Executive and Parliament, including the doctrine of ultra vires and judicial review.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.2a",
+"text": "The relationship between the Executive and Parliament: The influence and effectiveness of Parliament in holding the Executive to account.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.2b",
+"text": "The relationship between the Executive and Parliament: The influence and effectiveness of the Executive in attempting to exercise dominance over Parliament.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.2c",
+"text": "The relationship between the Executive and Parliament: The extent to which the balance of power between Parliament and the Executive has changed.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.3a",
+"text": "The aims, role and impact of the European Union (EU) on the UK government: The aims of the EU, including the ‘four freedoms’ of the single market, political and economic union, and the extent to which these have been achieved.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.3b",
+"text": "The aims, role and impact of the European Union (EU) on the UK government: The impact of leaving the EU on UK Parliamentary sovereignty in relation to policy making.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.4a",
+"text": "The location of sovereignty in the UK political system: The distinction between legal sovereignty and political sovereignty.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.4b",
+"text": "The location of sovereignty in the UK political system: The extent to which sovereignty has moved between different branches of government.",
+"as": true,
+"asked": true
+},
+{
+"id": "UKG.4/4.4c",
+"text": "The location of sovereignty in the UK political system: Where sovereignty can now be said to lie in the UK.",
+"as": true,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Ana1",
+"title": "Anarchism: core ideas and principles",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"Core ideas and principles of anarchism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Power, Authority, Government, State, Altruism, Autonomy, Direct action"
+],
+"aLevelOnly": true,
+"topic": "anarchism",
+"statements": [
+{
+"id": "NCI.Ana1/a",
+"text": "rejection of the state – the state is immoral as it rules by physical coercion and deceit, unjust in its defence of economic inequality and must be rejected due to its impact on human nature − to cover the arguments against the state, power and political participation and how the state can be overthrown",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Ana1/b",
+"text": "liberty − is incompatible with any form of political authority in the state, society or the economy and is critical to human nature – to cover the differing views of liberty and human nature within anarchism",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Ana1/c",
+"text": "anarchy is order – to cover how social order occurs naturally and spontaneously, emerging from human nature, and is the key to the belief in a peaceful, stable, stateless society",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Ana1/d",
+"text": "economic freedom − the economy should be a space where free individuals can manage their own affairs without state ownership or regulation – to cover the different criticisms of existing economic systems and different ways economic freedom can be achieved.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Ana2",
+"title": "Different types of anarchism",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The different types of anarchism",
+"Key terminology: Syndicalism, Direct democracy, Solidarity, Mutualism"
+],
+"aLevelOnly": true,
+"topic": "anarchism",
+"statements": [
+{
+"id": "NCI.Ana2/a",
+"text": "collectivist anarchism – committed to common ownership to nurture rational, altruistic and cooperative human nature:; anarcho-communism mutualism o; anarcho-syndicalism",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Ana2/b",
+"text": "individualist anarchism – committed to freedom where rational, autonomous, competitive and self-interested individuals can make judgements in their own best interests:; anarcho-capitalism; egoism.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Ana3",
+"title": "Anarchist thinkers and their ideas",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The key ideas of the following thinkers, to exemplify the content from areas 1 and 2",
+"Key terminology: Collectivisation, Mutual aid, Insurrection"
+],
+"aLevelOnly": true,
+"topic": "anarchism",
+"statements": [
+{
+"id": "NCI.Ana3/a",
+"text": "Max Stirner (1806-1856): The self-interested and rational individual – is the centre of the moral universe and the state.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/b",
+"text": "Max Stirner (1806-1856): The future society will be the Union of Egoists (anarchy is order); this will be brought about by insurrection, not overthrow of the state.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/c",
+"text": "Pierre-Joseph Proudhon (1809-1865): Opposition to private property and collectivism – private property limits liberty and economic freedom and should be replaced by mutualism.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/d",
+"text": "Pierre-Joseph Proudhon (1809-1865): The rejection and overthrow of the state – via peaceful means.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/e",
+"text": "Mikhail Bakunin (1814-1876): Propaganda by the deed – this would spark revolution and the state must be abolished as power is oppressive.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/f",
+"text": "Mikhail Bakunin (1814-1876): Strong belief in human sociability – the need to abolish private property and replace it with collectivisation.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/g",
+"text": "Peter Kropotkin (1842-1921): The scientific basis for mutual aid – allows human nature to flourish.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/h",
+"text": "Peter Kropotkin (1842-1921): Revolution to abolish the state and private property – a vision of the future society where anarchy is order.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/i",
+"text": "Emma Goldman (1869-1940): The state is a cold monster – it should be rejected as it is immoral.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Ana3/j",
+"text": "Emma Goldman (1869-1940): All forms of political participation in the state and society are corrupting and futile – so revolution, not reform, is the only option to ensure equality and liberty. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "NCI.Eco1",
+"title": "Ecologism: core ideas and principles",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"Core ideas and principles of ecologism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Industrialism, Consumerism, Sustainability, Environmental consciousness, Green capitalism, Mechanistic world view"
+],
+"aLevelOnly": true,
+"topic": "ecologism",
+"statements": [
+{
+"id": "NCI.Eco1/a",
+"text": "ecology – to cover the extent to which the study of the relationship between living beings and the environment has implications for deep- and shallow-green views of the state, society and the economy",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco1/b",
+"text": "holism – to cover the opposition to the mechanistic world view of post-Enlightenment science that dominates the state and society in its view of the natural world and the economy",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco1/c",
+"text": "environmental ethics − to cover the extent to which ethical responsibility extends beyond humans to the natural world, as well as the value and rights of nature, and how a new ethics would change the state, society and economy",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Eco1/d",
+"text": "environmental consciousness – a state of being where one’s sense of self is fully realised by a deep identification with the natural world – to cover the extent to which there needs to be a radical change in human nature and society",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco1/e",
+"text": "post-materialist and anti-consumerism – to cover the criticisms of materialism and consumerism and how to move beyond them",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Eco1/f",
+"text": "sustainability − the capacity of the ecological system to maintain its health over time – to cover the need for, type and way of delivering sustainability, which has implications for the state, society and the economy.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Eco2",
+"title": "Different types of ecologism",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The different types of ecologism",
+"Key terminology: Limits to growth, Decentralisation, Ecocentric, Anthropocentric"
+],
+"aLevelOnly": true,
+"topic": "ecologism",
+"statements": [
+{
+"id": "NCI.Eco2/a",
+"text": "deep green – environmental consciousness, ecocentrism and strong sustainability",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Eco2/b",
+"text": "shallow green – enlightened anthropocentrism and weak sustainability",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Eco2/c",
+"text": "social ecology – environmental degradation can be linked to existing social structures and sustainability is linked to radical social change; eco-socialism; eco-anarchism; eco-feminism.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Eco3",
+"title": "Ecologist thinkers and their ideas",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The key ideas of the following thinkers, to exemplify the content from areas 1 and 2",
+"Key terminology: Biodiversity, Buddhist economics, Biocentric equality"
+],
+"aLevelOnly": true,
+"topic": "ecologism",
+"statements": [
+{
+"id": "NCI.Eco3/a",
+"text": "Aldo Leopold (1887–1948): The land ethic – extends the community to include the natural world and preserving the integrity, stability and beauty of the biotic community.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/b",
+"text": "Aldo Leopold (1887–1948): The failure of traditional conservation efforts as they are based on a narrow economic model rather than moving to a broader, integrated and ecological worldview.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/c",
+"text": "Rachel Carson (1907–1964): The state and society does not have the authority to dominate nature – the long-term effects of chemical pesticide use impact sustainability.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/d",
+"text": "Rachel Carson (1907–1964): Nature should be seen holistically – it does not exist for the convenience of man.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/e",
+"text": "E. F. Schumacher (1911–1977): The need to move to a Buddhist economics, which aims to achieve the maximum of wellbeing with the minimum of consumption, and focuses on local production from local resources for local needs.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/f",
+"text": "E. F. Schumacher (1911–1977): Criticisms of the economics of modern materialism, which considers goods as more important than people and consumption as more important than creative activity.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/g",
+"text": "Murray Bookchin (1921–2006): The environmental crisis emerges from existing social structures of oppression – so social structures and the state must be overthrown.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/h",
+"text": "Murray Bookchin (1921–2006): Lessons should be learned from ecology – the future should be built around decentralised societies, organised as a collection of self-sufficient communes.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/i",
+"text": "Carolyn Merchant (1936– ): The oppression and death of nature are linked to gender oppression – so radical, societal restructuring of gender relations is needed, which will allow us to create a new relationship with the natural world.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Eco3/j",
+"text": "Carolyn Merchant (1936– ): Opposition to the mechanistic, patriarchal view of science and nature, which promotes the idea of dominance and mastery over nature. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "NCI.Fem1",
+"title": "Feminism: ideas and principles",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"Core ideas and principles of feminism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Public sphere, Private sphere, Essentialism, Gender stereotypes"
+],
+"aLevelOnly": true,
+"topic": "feminism",
+"statements": [
+{
+"id": "NCI.Fem1/a",
+"text": "sex and gender – sex refers to biological differences between men and women, whereas gender refers to the different roles that society ascribes to men and women – to cover how feminists believe this distinction between sex and gender to be important in their analysis of society",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem1/b",
+"text": "patriarchy – society, state and the economy are characterised by systematic, institutionalised and pervasive gender oppression – to cover how patriarchy is understood by different types of feminism and how they view its importance",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem1/c",
+"text": "the personal is political – the idea that all relationships, both in society and in private relationships, between men and women are based on power and dominance – to cover why feminists think this goes to the essence of patriarchy, and why some feminists believe this distinction is crucial and others believe it is dangerous",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem1/d",
+"text": "equality feminism and difference feminism – equality feminists seek equality for men and women in society, whereas difference feminists argue that men and women have a fundamentally different nature from one another – to cover the core differences between these two types of feminism and how significant they are",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem1/e",
+"text": "intersectionality – argues that Black and working-class women’s experiences of patriarchy in state, society and the economy are different from white, middle-class women – to cover the impact of this newer strand of feminism to wider feminist thinking.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "NCI.Fem2",
+"title": "Different types of feminism",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The different types of feminism",
+"Key terminology: Discrimination, Equality of opportunity, Political equality, Legal equality, Reserve army of labour, Gender equality, Cultural feminism, Reformist"
+],
+"aLevelOnly": true,
+"topic": "feminism",
+"statements": [
+{
+"id": "NCI.Fem2/a",
+"text": "liberal feminism − sees individualism as the basis of gender equality",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem2/b",
+"text": "socialist feminism − believes that gender inequality stems from economics and that capitalism creates patriarchy",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem2/c",
+"text": "radical feminism − believes that the biggest problem facing society is gender inequality",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Fem2/d",
+"text": "post-modern feminism – argues that patriarchy manifests in different ways depending on a woman’s race, class etc.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Fem3",
+"title": "Feminist thinkers and their ideas",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The key ideas of the following thinkers to exemplify the content from areas 1 and 2",
+"Key terminology: Otherness, Equality and difference feminism, Intersectionality"
+],
+"aLevelOnly": true,
+"topic": "feminism",
+"statements": [
+{
+"id": "NCI.Fem3/a",
+"text": "Charlotte Perkins Gilman (1860–1935): Sex and domestic economics are hand in hand – for women to survive, they have to depend on their sexuality, body and domestic labour in order to please their husbands.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/b",
+"text": "Charlotte Perkins Gilman (1860–1935): Societal pressure – young girls are compelled to conform in society and prepare for motherhood by playing with toys and wearing clothes that are specifically designed for and marketed to them.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/c",
+"text": "Simone de Beauvoir (1908–1986): Sex versus gender – ‘one is not born, but rather becomes, a woman’.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/d",
+"text": "Simone de Beauvoir (1908–1986): ‘Otherness’ – men are perceived as the ‘norm’ and women deviants from this norm.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/e",
+"text": "Kate Millett (1934–2017): Family – patriarchy's chief institution is the family, and undoing the traditional family was the key to true sexual revolution.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/f",
+"text": "Kate Millett (1934–2017): Portrayal of women in art and literature – she showed how patriarchal culture had produced writers and literary works that were degrading to women.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/g",
+"text": "Sheila Rowbotham (1943– ): Capitalism – women are forced to sell their labour to survive and use their labour to support their family under the capitalist system.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/h",
+"text": "Sheila Rowbotham (1943– ): The family – not just an instrument for disciplining and subjecting women to capitalism but a place where men took refuge from alienation under a capitalist economy.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/i",
+"text": "bell hooks (1952–2021): Women of colour – she brought the experiences and perspectives of women of colour into the mainstream feminist movement.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Fem3/j",
+"text": "bell hooks (1952–2021): Intersectionality – the interlocking systems of oppression that mean that Black female workers suffer a triple oppression: racism, capitalism and patriarchy. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "NCI.Mul1",
+"title": "Multiculturalism: ideas and principles",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"Core ideas and principles of multiculturalism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Culture, Formal equality, Diversity, Identity politics, Tolerance"
+],
+"aLevelOnly": true,
+"topic": "multiculturalism",
+"statements": [
+{
+"id": "NCI.Mul1/a",
+"text": "politics of recognition − this is the positive endorsement and celebration of cultural differences – to cover how oppression/cultural marginalisation affects human nature and the importance of recognition for the human sense of self, which underpins integration and social cohesion",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul1/b",
+"text": "culture and identity – to cover how culture is critical to human nature and society as it shapes personal, political and social identity and why minority cultures should be protected, as well as critiques of this approach",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Mul1/c",
+"text": "minority rights – to cover why the state should and how it can address the specific needs of particular groups in society or the economy by granting specific rights to them, based on their cultural needs, as well as criticisms of these rights",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Mul1/d",
+"text": "diversity – including different ethnicities, cultures and religions in the state, society and the economy is possible, is positive and should be celebrated – to cover the different justifications for supporting diversity, the different types of diversity and the criticisms of this idea.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Mul2",
+"title": "Different types of multiculturalism",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The different types of multiculturalism, particularly the features of integration and segregation",
+"Key terminology: Individualist integration, Multicultural integration, Assimilation, Segregation, Cosmopolitan integration"
+],
+"aLevelOnly": true,
+"topic": "multiculturalism",
+"statements": [
+{
+"id": "NCI.Mul2/a",
+"text": "liberal multiculturalism – individuals have legitimate interests in their culture and identity, and public institutions must take that into account in a liberal democratic framework that respects individual autonomy",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Mul2/b",
+"text": "pluralist multiculturalism – a political theory that moves beyond the liberal/non-liberal divide and is based on the cultural embeddedness of human beings, the desirability of diversity and the recognition of the pluralism of each culture",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Mul2/c",
+"text": "cosmopolitan multiculturalism – promotes diversity and identity politics to encourage hybridity and a global, one-world view",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Mul2/d",
+"text": "the conservative criticism – there can be no diversity within unity.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Mul3",
+"title": "Multiculturalist thinkers and their ideas",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The key ideas of the following thinkers to exemplify the content from areas 1 and 2",
+"Key terminology: Positive discrimination, Value pluralism, Group differentiated rights, Universalism, Shallow diversity, Deep diversity"
+],
+"aLevelOnly": true,
+"topic": "multiculturalism",
+"statements": [
+{
+"id": "NCI.Mul3/a",
+"text": "Isaiah Berlin (1909–97): Value pluralism – liberal views in society hold no more moral authority than illiberal beliefs, so the state and society need to move beyond shallow diversity.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/b",
+"text": "Isaiah Berlin (1909–97): Only in a liberal society, which respects liberty, can you value pluralism.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/c",
+"text": "Charles Taylor (1931– ): The politics of recognition – based on the universal right for all to have their identity recognised.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/d",
+"text": "Charles Taylor (1931– ): The politics of recognition is based on the equalisation of all rights and entitlements and the politics of difference.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/e",
+"text": "Bhikhu Parekh (1935– ): The rejection of the universalist liberalism – importance of the individual being culturally embedded.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/f",
+"text": "Bhikhu Parekh (1935– ): The justifications for minority rights and deep diversity – cross- cultural dialogue can be transformative for majority and minority cultures, creating common citizenship.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/g",
+"text": "Tariq Modood (1952– ): Strong cultural identities are a good thing – they need a complement of a vibrant, national narrative that emerges from debate between cultures.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/h",
+"text": "Tariq Modood (1952– ): All four views of integration (assimilation, individualist, multiculturalism and cosmopolitanism) may be valid – provided it is the preferred choice of the individual or group and not imposed by the state or society.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/i",
+"text": "Will Kymlicka (1962– ): Group differentiated rights – provided by the state, including self-government rights, polyethnic rights and representation rights.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Mul3/j",
+"text": "Will Kymlicka (1962– ): The justification for these rights – to be provided by the state and how they ensure full and equal participation for, and integration of, all cultures. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "NCI.Nat1",
+"title": "Nationalism: core ideas and principles",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"Core ideas and principles of nationalism and how they relate to human nature, the state, society and the economy",
+"Key terminology: Civic nationalism, Liberal internationalism, Socialist internationalism, Ethnicity"
+],
+"aLevelOnly": true,
+"topic": "nationalism",
+"statements": [
+{
+"id": "NCI.Nat1/a",
+"text": "nations – people who identify themselves as a cohesive group based on shared values in society – to cover the idea that there are very different ways of defining a nation",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Nat1/b",
+"text": "self-determination – belief that nations should decide how they are governed – to cover the idea of the nation as a genuine political community capable of self-government",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Nat1/c",
+"text": "nation-state – a nation that rules itself in its own state and controls its own economy – to cover the understanding that the nation-state, while supported by most nationalists, is not universally supported",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Nat1/d",
+"text": "culturalism – that nationalism is based on shared cultural societal values – to cover the idea that some forms of nationalism are grounded in more mystical, emotional ties and also to reflect on the negative side of nationalism",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat1/e",
+"text": "racialism – humankind can be divided into separate ‘races’, which each possess different natures – to cover the view held by a very small group of nationalists who believe that nationhood is determined purely by biological factors",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat1/f",
+"text": "internationalism – the world should unite across boundaries to advance their common interests in society – to cover the idea that some forms of nationalism also have an internationalist perspective, whereas other internationalists reject nationalism.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Nat2",
+"title": "Different types of nationalism",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The different types of nationalism and the extent to which they vary",
+"Key terminology: Rational, Progressive, Regressive, Inclusive nationalism, Exclusive nationalism, Chauvinistic nationalism, Imperialism/colonialism"
+],
+"aLevelOnly": true,
+"topic": "nationalism",
+"statements": [
+{
+"id": "NCI.Nat2/a",
+"text": "liberal nationalism – seeks a world of autonomous nation-states",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Nat2/b",
+"text": "conservative nationalism – exists to forge a sense of cohesion and unity within society",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Nat2/c",
+"text": "anti/post-colonialism – rejects colonial rule and seeks to have governance returned to indigenous peoples",
+"as": false,
+"asked": true
+},
+{
+"id": "NCI.Nat2/d",
+"text": "expansionist nationalism – rejects the right of all nations to self-determination, usually linked to chauvinism.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "NCI.Nat3",
+"title": "Nationalist thinkers and their ideas",
+"mainCode": "NCI",
+"main": "Non-core Political Ideas (one option)",
+"sectionGuidance": [
+"The key ideas of the following thinkers to exemplify the content from areas 1 and 2",
+"Key terminology: Volksgeist, Integral nationalism, Black nationalism"
+],
+"aLevelOnly": true,
+"topic": "nationalism",
+"statements": [
+{
+"id": "NCI.Nat3/a",
+"text": "Jean-Jacques Rousseau (1712–1778): General will – that government should be based on the indivisible collective will of the ‘community’ and that nations have the right to govern themselves.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/b",
+"text": "Jean-Jacques Rousseau (1712–1778): Civic nationalism – where the state is legitimate because it is based on the active participation of its citizens.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/c",
+"text": "Johann Gottfried von Herder (1744–1803): Cultural nationalism – suggested that every nation was different, and that every nation had its own unique cultural character.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/d",
+"text": "Johann Gottfried von Herder (1744–1803): Volk – identified the Volk (the people) as the root of national culture and special nature (Volksgeist), which each nation should try to express.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/e",
+"text": "Giuseppe Mazzini (1805–1872): Nationhood – believed that humans could express themselves only via their nation and that human freedom rested on the creation of one’s own nation-state.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/f",
+"text": "Giuseppe Mazzini (1805–1872): ‘Action’ – rejected intellectualism and rationalism, and created an idea known as ‘thought and action’.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/g",
+"text": "Charles Maurras (1868-1952): Integral nationalism – an intensely emotional form of nationalism where individuals were encouraged to submerge themselves into their nation.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/h",
+"text": "Charles Maurras (1868-1952): Militarism – integral nationalism encourages nations to have a strong military ethos.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/i",
+"text": "Marcus Garvey (1887–1940): Black pride – encouraged Black empowerment, pride, unity and self-determination.",
+"as": false,
+"asked": false
+},
+{
+"id": "NCI.Nat3/j",
+"text": "Marcus Garvey (1887–1940): Pan-Africanism – that African people, in every part of the world, were one people and that they would never progress if they did not put aside their cultural and ethnic differences. is not exclusive to the given content area and applies",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "USA.1",
+"title": "US Constitution and federalism",
+"mainCode": "USA",
+"main": "Comparative Politics: Government and Politics of the USA",
+"sectionGuidance": [
+"Key terminology: Bipartisanship, Checks and balances, Codification, Constitution, Entrenchment, Enumerated powers, Federalism, Limited government, Principle, Separation of powers"
+],
+"aLevelOnly": true,
+"topic": "us-constitution-and-federalism",
+"statements": [
+{
+"id": "USA.1/1.1a",
+"text": "The nature of the US Constitution: Vagueness of the document, codification and entrenchment.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.1/1.1b",
+"text": "The nature of the US Constitution: The constitutional framework (powers) of the US branches of government.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.1/1.1c",
+"text": "The nature of the US Constitution: The amendment process, including advantages and disadvantages of the formal process.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.1/1.2a",
+"text": "The key features of the US Constitution (as listed below) and an evaluation of their effectiveness today: Federalism.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.1/1.2b",
+"text": "The key features of the US Constitution (as listed below) and an evaluation of their effectiveness today: Separation of powers and checks and balances.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.1/1.2c",
+"text": "The key features of the US Constitution (as listed below) and an evaluation of their effectiveness today: Bipartisanship.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.1/1.2d",
+"text": "The key features of the US Constitution (as listed below) and an evaluation of their effectiveness today: Limited government.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.1/1.3a",
+"text": "The main characteristics of US federalism: The nature of the federal system of government and its relationship with the states.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.1/1.4a",
+"text": "Interpretations and debates around the US Constitution and federalism: The effectiveness of the US Constitution, its strengths and weaknesses and its impact on the US government today.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.1/1.4b",
+"text": "Interpretations and debates around the US Constitution and federalism: The extent to which the USA remains federal today.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "USA.2",
+"title": "US Congress",
+"mainCode": "USA",
+"main": "Comparative Politics: Government and Politics of the USA",
+"sectionGuidance": [
+"Key terminology: Bicameral, Congressional caucuses, Divided government, Filibuster, Gridlock, Incumbency, Mid-term elections, Oversight, Partisanship, Unanimous consent"
+],
+"aLevelOnly": true,
+"topic": "us-congress",
+"statements": [
+{
+"id": "USA.2/2.1.1a",
+"text": "The distribution of powers within Congress: powers given to Congress in the Constitution, the exclusive powers of each House and the concurrent powers of Congress.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.2/2.1a",
+"text": "The structure of Congress: Bicameral nature, the membership of Congress and the election cycle.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.2/2.2",
+"text": "The functions of Congress.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.2/2.2.1a",
+"text": "Representation: Factors that affect voting behaviour of elected representatives within Congress: parties and caucuses, constituency, interest groups and o lobbyists.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.2/2.2.2a",
+"text": "Legislative: The legislative process, including the strengths and weaknesses of this process.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.2/2.2.2b",
+"text": "Legislative: The differences between the legislative process in each chamber.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.2/2.2.2c",
+"text": "Legislative: The policy significance of Congress – impact and effectiveness of laws passed.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.2/2.2.3a",
+"text": "Oversight: Factors that influence the relationship between Congress and the presidency.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.2/2.2.3b",
+"text": "Oversight: Congress's role as a check on the other branches of government (presidency and Supreme Court) and the extent of its institutional effectiveness.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.2/2.3a",
+"text": "Interpretations and debates around Congress: Changing roles and powers of Congress and their relative importance.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.2/2.3b",
+"text": "Interpretations and debates around Congress: The adequacy of its representative role.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.2/2.3c",
+"text": "Interpretations and debates around Congress: Changing significance of parties in Congress.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.2/2.3d",
+"text": "Interpretations and debates around Congress: Significance and effectiveness of the powers outlined in the Constitution.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "USA.3",
+"title": "US presidency",
+"mainCode": "USA",
+"main": "Comparative Politics: Government and Politics of the USA",
+"sectionGuidance": [
+"Key terminology: Domestic politics, Electoral mandate, Executive branch, Executive orders, Imperial presidency, Imperilled presidency, Informal powers, Powers of persuasion, Unified Government"
+],
+"aLevelOnly": true,
+"topic": "us-presidency",
+"statements": [
+{
+"id": "USA.3/3.1a",
+"text": "Formal sources of presidential power as outlined in the US Constitution and their use: The role as the Head of State and as the Head of Government.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.2a",
+"text": "Informal sources of presidential power and their use: The electoral mandate, executive orders, national events and the cabinet.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.3/3.2b",
+"text": "Informal sources of presidential power and their use: Powers of persuasion.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.3/3.2c",
+"text": "Informal sources of presidential power and their use: Executive Office of the President (EXOP), including the role of the National Security Council (NSC), Office of Management and Budget (OMB) and the White House Office (WHO).",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.3",
+"text": "The presidency.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.3.1a",
+"text": "Relationships between the presidency and the following institutions and why this varies: Congress and the Supreme Court.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.3.2a",
+"text": "Limitations on presidential power and why this varies between presidents: changing nature of power over their term in office",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.3.2b",
+"text": "Limitations on presidential power and why this varies between presidents: Congress, the Supreme Court and the Constitution",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.3.2c",
+"text": "Limitations on presidential power and why this varies between presidents: the election cycle and divided government.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.4a",
+"text": "Interpretations and debates of the US presidency: How effectively they have achieved their aims.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.3/3.4b",
+"text": "Interpretations and debates of the US presidency: Imperial and imperilled presidencies.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.3/3.4c",
+"text": "Interpretations and debates of the US presidency: The extent of presidential accountability to Congress.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.3/3.4d",
+"text": "Interpretations and debates of the US presidency: The role and power of the president in foreign policy.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "USA.4",
+"title": "US Supreme Court and civil rights",
+"mainCode": "USA",
+"main": "Comparative Politics: Government and Politics of the USA",
+"sectionGuidance": [
+"Key terminology: Conservative Justice, Imperial judiciary, Judicial activism, Judicial restraint, Judicial review, Liberal Justice, Living Constitution, Originalism, Public policy, Stare decisis, Strict/loose constructionist, Swing Justice, Constitutional rights, Racial equality, Affirmative action"
+],
+"aLevelOnly": true,
+"topic": "us-supreme-court-and-civil-rights",
+"statements": [
+{
+"id": "USA.4/4.1a",
+"text": "The nature and role of the Supreme Court: The US Constitution.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.1b",
+"text": "The nature and role of the Supreme Court: The independent nature of the Supreme Court.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.1c",
+"text": "The nature and role of the Supreme Court: The judicial review process (Marbury vs Madison 1803 and Fletcher vs Peck 1810).",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.2a",
+"text": "The appointment process for the Supreme Court: Strengths and weaknesses of the process.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.2b",
+"text": "The appointment process for the Supreme Court: Factors influencing the president’s choice of nominee.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.4/4.2c",
+"text": "The appointment process for the Supreme Court: The current composition and ideological balance of the Court.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.3a",
+"text": "The Supreme Court and public policy: The impact of the Supreme Court on public policy in the US, with a range of examples, including examples post-2005.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.3b",
+"text": "The Supreme Court and public policy: Political significance debate: the Living Constitution vs originalism; the role of judicial activism and judicial restraint and criticisms of each.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.4a",
+"text": "The protection of civil liberties and rights in the US today: Rights protected by the Constitution, by the Bill of Rights, by subsequent constitutional amendments and by rulings of the Supreme Court.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.4/4.5a",
+"text": "Race and rights in contemporary US politics: The methods, influence and effectiveness of racial rights campaigns and the impact on current domestic policy:; voting rights, affirmative action and representation.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.4/4.6a",
+"text": "Interpretations and debates of the US Supreme Court and civil rights: The political versus judicial nature of the Supreme Court.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.4/4.6b",
+"text": "Interpretations and debates of the US Supreme Court and civil rights: Living Constitution ideology as against originalism.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.4/4.6c",
+"text": "Interpretations and debates of the US Supreme Court and civil rights: How effectively civil and constitutional rights have been upheld by the Supreme Court and the effectiveness of this protection.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.4/4.6d",
+"text": "Interpretations and debates of the US Supreme Court and civil rights: The extent of their powers and the effectiveness of checks and balances.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.4/4.6e",
+"text": "Interpretations and debates of the US Supreme Court and civil rights: The successes and failures of measures to promote equality, including affirmative action and immigration reform.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "USA.5",
+"title": "US democracy and participation",
+"mainCode": "USA",
+"main": "Comparative Politics: Government and Politics of the USA",
+"sectionGuidance": [
+"Key terminology: Campaign finance, Factions, Invisible primary, Political Action, Committees (PACs), Party system, Policy group, Professional group, Single interest group, Soft/hard money, Super PACs, Religious right"
+],
+"aLevelOnly": true,
+"topic": "us-democracy-and-participation",
+"statements": [
+{
+"id": "USA.5/5.1",
+"text": "Electoral systems in the USA.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.1.1a",
+"text": "Elections and their significance: The main processes to elect a US president, including the constitutional requirements, the invisible primary, primaries and caucuses, the role of National Party Conventions and the electoral college, and the resulting party system.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.1.1b",
+"text": "Elections and their significance: The importance of incumbency on a president seeking a second term.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.1.1c",
+"text": "Elections and their significance: Congressional elections and the significance of incumbency.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.1.2a",
+"text": "Campaign finance: The role of campaign finance, the current legislation on campaign finance and the implications of Supreme Court Rulings.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.2",
+"text": "The key ideas and principles of the Democratic and Republican parties.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.2.1a",
+"text": "The distribution of power and changing significance of the parties: Democrat and Republican attitudes towards: social and moral issues, including crime",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.2.1b",
+"text": "The distribution of power and changing significance of the parties: Democrat and Republican attitudes towards: government intervention in the economy",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.2.1c",
+"text": "The distribution of power and changing significance of the parties: Democrat and Republican attitudes towards: social welfare",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.2.1d",
+"text": "The distribution of power and changing significance of the parties: Democrat and Republican attitudes towards: immigration",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.2.2a",
+"text": "The current conflicts and tendencies and the changing power and influence that exist within the parties: Democrats: liberals, moderates and conservatives.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.2.2b",
+"text": "The current conflicts and tendencies and the changing power and influence that exist within the parties: Republicans: moderates, social conservatives and fiscal conservatives.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.2.3a",
+"text": "Coalition of supporters for each party: Voters: how the following factors are likely to influence voting patterns and why, in relation to one recent presidential election campaign (since 2000) – race, religion, gender and education.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.3a",
+"text": "Interest groups in the USA – their significance, resources, tactics and debates about their impact on democracy: The influence, methods and power of at least one single interest group, professional group or policy group.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.4a",
+"text": "Interpretations and debates of US democracy and participation, including: advantages and disadvantages of the electoral process and the Electoral College and the debate around reform",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.4b",
+"text": "Interpretations and debates of US democracy and participation, including: the role of campaign finance and difficulty in achieving effective reform",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.5/5.4c",
+"text": "Interpretations and debates of US democracy and participation, including: the role of incumbency in elections",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.5/5.4d",
+"text": "Interpretations and debates of US democracy and participation, including: The role and influence of interest groups.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "USA.6",
+"title": "Comparative approaches",
+"mainCode": "USA",
+"main": "Comparative Politics: Government and Politics of the USA",
+"sectionGuidance": [
+"Key terminology: Definitions of key terminology"
+],
+"aLevelOnly": true,
+"topic": "comparing-the-usa-and-uk",
+"statements": [
+{
+"id": "USA.6/6.1a",
+"text": "Theoretical approaches – understanding of these three approaches and the different ways they explain similarities and differences between the government and politics of different countries. Rational: This approach focuses on individuals within a political system.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.1b",
+"text": "Theoretical approaches – understanding of these three approaches and the different ways they explain similarities and differences between the government and politics of different countries. Rational: A rational approach suggests that such individuals will act rationally, choosing to act in a particular way as it will give them a beneficial outcome.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.1c",
+"text": "Theoretical approaches – understanding of these three approaches and the different ways they explain similarities and differences between the government and politics of different countries. Cultural: This approach focuses on groups within a political system – this could be voters, parties, pressure/interest groups and so on.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.1d",
+"text": "Theoretical approaches – understanding of these three approaches and the different ways they explain similarities and differences between the government and politics of different countries. Cultural: A cultural approach suggests that the shared ideas, beliefs and values of these groups often determine the actions of individuals within them.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.1e",
+"text": "Theoretical approaches – understanding of these three approaches and the different ways they explain similarities and differences between the government and politics of different countries. Structural: This approach focuses on the institutions in a political system and the processes within them.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.1f",
+"text": "Theoretical approaches – understanding of these three approaches and the different ways they explain similarities and differences between the government and politics of different countries. Structural: A structural approach suggests that political outcomes are largely determined by the formal processes laid out within a political system.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2",
+"text": "Similarities and differences in the UK and USA.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2.1a",
+"text": "Compare and debate the following aspects of the UK and US Constitutions and the resulting impact on politics and government: their nature (codified/uncodified) and their sources, provisions and principles, including separation of powers, checks and balances",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.1b",
+"text": "Compare and debate the following aspects of the UK and US Constitutions and the resulting impact on politics and government: the similarities and differences between the US federal system and the UK system of devolution.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.2",
+"text": "The extent to which rational, cultural and structural approaches can be used to account for these similarities and differences.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2.3a",
+"text": "Compare and debate the following aspects of the UK and US legislative branches and their resulting impact on politics and government: powers, strengths and weaknesses of each of the Houses",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.3b",
+"text": "Compare and debate the following aspects of the UK and US legislative branches and their resulting impact on politics and government: the extent to which each of the Houses are equal.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.4",
+"text": "The extent to which rational, cultural and structural approaches can be used to account for these similarities and differences.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2.5a",
+"text": "Compare and debate the following aspects of the UK and US executive branches and their resulting impact on politics and government: key similarities and differences between the role and powers of the US President and the UK Prime Minister and their impact on politics and government",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.5b",
+"text": "Compare and debate the following aspects of the UK and US executive branches and their resulting impact on politics and government: extent of accountability to the US and UK legislature.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2.6",
+"text": "The extent to which rational, cultural and structural approaches can be used to account for these similarities and differences.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2.7a",
+"text": "Compare and debate the following aspects of the UK and US Supreme Courts and civil rights and their resulting impact on politics and government: basis for and relative extent of their powers",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.7b",
+"text": "Compare and debate the following aspects of the UK and US Supreme Courts and civil rights and their resulting impact on politics and government: relative independence of the Supreme Court in the US and UK",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.7c",
+"text": "Compare and debate the following aspects of the UK and US Supreme Courts and civil rights and their resulting impact on politics and government: effectiveness of the protection of rights in each country",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.7d",
+"text": "Compare and debate the following aspects of the UK and US Supreme Courts and civil rights and their resulting impact on politics and government: effectiveness of interest groups in the protection of civil rights in the USA and the UK.",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.8",
+"text": "The extent to which rational, cultural and structural approaches can be used to account for these similarities and differences.",
+"as": false,
+"asked": false
+},
+{
+"id": "USA.6/6.2.9a",
+"text": "Compare and debate the following aspects of the UK and US democracy and participation, and their resulting impact on politics and government: the different nature of the party systems (two-party and multi-party)",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.9b",
+"text": "Compare and debate the following aspects of the UK and US democracy and participation, and their resulting impact on politics and government: degree of internal unity within parties",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.9c",
+"text": "Compare and debate the following aspects of the UK and US democracy and participation, and their resulting impact on politics and government: the policy profiles of the two main parties in each country",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.9d",
+"text": "Compare and debate the following aspects of the UK and US democracy and participation, and their resulting impact on politics and government: debates around campaign finance and party funding",
+"as": false,
+"asked": true
+},
+{
+"id": "USA.6/6.2.9e",
+"text": "Compare and debate the following aspects of the UK and US democracy and participation, and their resulting impact on politics and government: the relative power, methods and influence of pressure/interest groups.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "GLO.1",
+"title": "The state and globalisation",
+"mainCode": "GLO",
+"main": "Comparative Politics: Global Politics",
+"sectionGuidance": [
+"Key terminology: Sovereignty, Nation state, Non-state actors, Globalisation, Economic globalisation, Political globalisation, Cultural globalisation, Homogenisation and monoculture, Interconnectedness, World government, Global governance"
+],
+"aLevelOnly": true,
+"topic": "the-state-and-globalisation",
+"statements": [
+{
+"id": "GLO.1/1.1",
+"text": "The state: nation-state and of national sovereignty.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.1.1a",
+"text": "Characteristics of a nation state and of national sovereignty: Nation-state – political community bound together by citizenship and nationality.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.1.1b",
+"text": "Characteristics of a nation state and of national sovereignty: National sovereignty – the state’s absolute power over citizens and subjects.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.1/1.1.1c",
+"text": "Characteristics of a nation state and of national sovereignty: Challenges to state sovereignty, and the advantages and disadvantages of state sovereignty.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.1/1.2",
+"text": "Globalisation.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.2.1a",
+"text": "The process of globalisation: complex web of interconnectedness – the factors driving globalisation are the interlinking of people (social), countries, institutions, culture, economics, technology and politics.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.1/1.2.2a",
+"text": "Its impact on the state system: Widening and deepening interconnectedness and interdependence.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.2.2b",
+"text": "Its impact on the state system: Challenge to state control over citizens in areas such as law.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.2.2c",
+"text": "Its impact on the state system: On the development of international law.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.2.2d",
+"text": "Its impact on the state system: Humanitarian and forcible intervention.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.1/1.2.2e",
+"text": "Its impact on the state system: The debate between hyperglobalisers, globalisation sceptics and transformationalists, including the realist and liberal views.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.1/1.3a",
+"text": "Debates about the impact of globalisation including its advantages and disadvantages: The impact of globalisation, and its implications for the nation state and national sovereignty.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.1/1.4",
+"text": "The ways and extent to which globalisation addresses and resolves contemporary issues, such as poverty, conflict, human rights and the environment.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "GLO.2",
+"title": "Global governance: political and economic",
+"mainCode": "GLO",
+"main": "Comparative Politics: Global Politics",
+"sectionGuidance": [
+"Key terminology: NGOs, Structural, Adjustment, Programme (SAP) political, The United Nations, Security Council, NATO economic, International, Monetary Fund (IMF), World Bank, World Trade, Organisation (WTO), G7(8)/G20, North-South divide, Dependency theory"
+],
+"aLevelOnly": true,
+"topic": "global-governance-political-and-economic",
+"statements": [
+{
+"id": "GLO.2/2.1",
+"text": "Political",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.2/2.1.1a",
+"text": "The United Nations (UN): Origins and development of the UN, including its 1945 charter.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.2/2.1.1b",
+"text": "The United Nations (UN): Role and significance of the UN to include the Security Council, General Assembly, Economic and Social Council, International Court of Justice including their strengths and weaknesses.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.2/2.1.2a",
+"text": "North Atlantic Treaty Organisation (NATO): Role and significance of NATO including its changing role, particularly since the end of the Cold War, and strengths and weaknesses.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.2/2.2",
+"text": "Economic",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.2/2.2.1a",
+"text": "International Monetary Fund (IMF) and the World Bank: Role and significance of these institutions, including their strengths and weaknesses.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.2/2.2.2a",
+"text": "The World Trade Organisation (WTO) and G7/G8 and G20: Role and significance of these institutions, including their strengths and weaknesses.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.2/2.2.3a",
+"text": "Significance of how global economic governance deals with the issue of poverty, including: The North-South divide and other measurements to include world-systems theory, dependency, orthodox and alternative measurements of poverty.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.2/2.2.3b",
+"text": "Significance of how global economic governance deals with the issue of poverty, including: Classical economic development theory, structural theory, neo-classical development theory.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.2/2.3.2",
+"text": "The role and significance of the global civil society and non-state actors, including non-governmental organisations (NGOs) in addressing and resolving the issues above.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.2/2.3a",
+"text": "The ways and extent to which these institutions address and resolve contemporary global issues, such as those involving conflict, poverty, human rights and the environment. In particular to focus on: how the following prevents the UN Security Council from effectively addressing and resolving the issues above:; the membership and structure; the use of veto",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.2/2.3b",
+"text": "The ways and extent to which these institutions address and resolve contemporary global issues, such as those involving conflict, poverty, human rights and the environment. In particular to focus on: presure for reform and criticism, including how the following affect the ability of the IMF and World Bank to effectively address and resolve the issues above:; the legacy and impact of Structural Adjustment Programmes (SAPs); Poverty Reduction Strategy Papers (PRSPs); global economic conditions.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "GLO.3",
+"title": "Global governance: human rights and environmental",
+"mainCode": "GLO",
+"main": "Comparative Politics: Global Politics",
+"sectionGuidance": [
+"Key terminology: human rights, International law, International Court of Justice (ICJ), International, Criminal Court (ICC), International tribunals, Human rights/Universal human rights, Humanitarian intervention, Responsibility to, Protect (R2P) environmental, United Nations, Framework, Convention on, Climate Change (UNFCCC), Intergovernmental, Panel on Climate, Change (IPCC), Global commons, Tragedy of the commons, Sustainability/Sustainable development, Responsibility to, Protect (R2P)"
+],
+"aLevelOnly": true,
+"topic": "global-governance-human-rights-and-environmental",
+"statements": [
+{
+"id": "GLO.3/3.1",
+"text": "Human rights",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.3/3.1.1a",
+"text": "Origins and development of international law and institutions (International Court of Justice, International Criminal Court, special UN tribunals and European Court of Human Rights (ECHR) in creating the concept of global politics: Sources of authority, including the 1948 Universal Declaration of Human Rights.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.1.2a",
+"text": "The key issues these institutions face in dealing with human rights: impact on state sovereignty",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.1.2b",
+"text": "The key issues these institutions face in dealing with human rights: rise of humanitarian interventions and growth in 1990s, with examples of successful and unsuccessful intervention",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.1.2c",
+"text": "The key issues these institutions face in dealing with human rights: reasons for selective interventionism",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.1.2d",
+"text": "The key issues these institutions face in dealing with human rights: development of Responsibility to Protect (R2P) and how this may conflict with state sovereignty",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.3/3.1.2e",
+"text": "The key issues these institutions face in dealing with human rights: examples of alleged Western double standards/hypocrisy.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.2",
+"text": "Environmental",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.3/3.2.1a",
+"text": "The role and significance of the United Nations Framework Convention on Climate Change (UNFCCC): The creation of the Intergovernmental Panel on Climate Change (IPCC) and its role and significance.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.3",
+"text": "The ways and extent to which these institutions address and resolve contemporary global issues, such as those involving conflict, poverty, human rights and the environment.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.3/3.3.1a",
+"text": "How the following issues affect international law from effectively addressing and resolving the issues above: debate about the effectiveness and implications for state sovereignty and the extent to which international law is accepted and enforced",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.3.1b",
+"text": "How the following issues affect international law from effectively addressing and resolving the issues above: performance of the international courts, including controversies.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.3.2a",
+"text": "How the following issues affect global environmental governance from effectively addressing and resolving the issues above: competing views about how to tackle environmental issues to include:; shallow-green ecology versus deep-green ecology; sustainable development and tragedy of the commons.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.3.2b",
+"text": "How the following issues affect global environmental governance from effectively addressing and resolving the issues above: Strengths and weaknesses of international agreements, including key highlights from Rio, Kyoto, Paris.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.3.2c",
+"text": "How the following issues affect global environmental governance from effectively addressing and resolving the issues above: Obstacles to international co-operation and agreement, including sovereignty, developed versus developing world division and disagreement over responsibility and measurement.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.3/3.3.3",
+"text": "The role and significance of the global civil society and non-state actors, including non-governmental organisations (NGOs) in addressing and resolving the issues above.",
+"as": false,
+"asked": false
+}
+]
+},
+{
+"code": "GLO.4",
+"title": "Power and developments",
+"mainCode": "GLO",
+"main": "Comparative Politics: Global Politics",
+"sectionGuidance": [
+"Key terminology: Hard power, Soft power, Great power, Superpower, Emerging power, Polarity/Unipolarity/Bipolarity, Multipolarity, Bilateralism, Democratic state, Semi-democratic state/non-democratic state, Autocratic state, Failed states, Rogue states"
+],
+"aLevelOnly": true,
+"topic": "power-and-developments",
+"statements": [
+{
+"id": "GLO.4/4.1a",
+"text": "Different types of power: The use and effectiveness of the following types of power:; hard: military and economic; soft: diplomatic and cultural.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.4/4.2a",
+"text": "Differing significance of states in global affairs and how and why state power is classified: State power classifications:; great powers; superpowers, including the USA; emerging powers, including BRICS (Brazil, Russia, India, China and South Africa).",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.4/4.3a",
+"text": "Polarity: The implications of the following polar structures:; unipolarity/hegemony; bipolarity; multipolarity",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.4/4.3b",
+"text": "Polarity: Consideration of the changing nature of world order since 2000 to include:; the shift from US unipolarity to multipolarity; return of spheres of influece (e.g. Russia, USA, China); decline of global institutions/rise of bilateralism and nationalism.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.4/4.4a",
+"text": "Different systems of government: The characteristics, examples and consequences for global order of:; democratic, semi-democratic, non-democratic, autocratic states, failed states and rogue states.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.4/4.5a",
+"text": "Development and spread of: liberal economies",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.4/4.5b",
+"text": "Development and spread of: rule of law",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.4/4.5c",
+"text": "Development and spread of: democracy.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.4/4.6",
+"text": "The ways and extent to which the changing relationships and actions of states in relation to power and developments address and resolve contemporary global issues, such as those involving conflict, poverty, human rights and the environment.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "GLO.5",
+"title": "Regionalism and the EU",
+"mainCode": "GLO",
+"main": "Comparative Politics: Global Politics",
+"sectionGuidance": [
+"Key terminology: Regionalism, European Union (EU), European integration, Sovereignty, Supranationalism, Intergovernmentalism, Federalism, Global actor, Widening-deepening"
+],
+"aLevelOnly": true,
+"topic": "regionalism-and-the-eu",
+"statements": [
+{
+"id": "GLO.5/5.1",
+"text": "Regionalism",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.1.1a",
+"text": "The different forms: Growth of regionalism and regionalism in different forms, including economic, security and political.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.5/5.1.2a",
+"text": "Debates about and the reasons for and significance of regionalism: The relationship between regionalism and globalisation.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.5/5.1.2b",
+"text": "Debates about and the reasons for and significance of regionalism: Prospects for political regionalism and regional governance.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.1.2c",
+"text": "Debates about and the reasons for and significance of regionalism: The impact on state sovereignty",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.5/5.2a",
+"text": "Development of regional organisations, excluding the EU: North American Free Trade Association (NAFTA)/United States Mexico Canada Agreement (USMCA)",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.2b",
+"text": "Development of regional organisations, excluding the EU: African Union (AU)",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.2c",
+"text": "Development of regional organisations, excluding the EU: Arab League",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.2d",
+"text": "Development of regional organisations, excluding the EU: Association of South East Asian Nations (ASEAN).",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.3a",
+"text": "Factors that have fostered European integration and the major developments through which this has occurred: Role and objectives of the European Union (EU).",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.3b",
+"text": "Factors that have fostered European integration and the major developments through which this has occurred: Powers of its key institutions and the process of enlargement.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.3c",
+"text": "Factors that have fostered European integration and the major developments through which this has occurred: Key treaties and agreements.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.3d",
+"text": "Factors that have fostered European integration and the major developments through which this has occurred: Economic and monetary union.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.3e",
+"text": "Factors that have fostered European integration and the major developments through which this has occurred: Debates about supranational versus intergovernmental approaches.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.5/5.4a",
+"text": "Significance of the EU as an international body/global actor, including the constraints and obstacles affecting: its political, economic, structural and military influence in global politics.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.5/5.5",
+"text": "The ways and extent to which regionalism addresses and resolves contemporary global issues involving conflict, poverty, human rights and the environment.",
+"as": false,
+"asked": true
+}
+]
+},
+{
+"code": "GLO.6",
+"title": "Comparative theories",
+"mainCode": "GLO",
+"main": "Comparative Politics: Global Politics",
+"sectionGuidance": [
+"Key terminology: Realism, Liberalism, International anarchy, Security dilemma, Complex interdependence, Global governance, Anarchical society and society of states, Definitions of key terminology"
+],
+"aLevelOnly": true,
+"topic": "realism-and-liberalism",
+"statements": [
+{
+"id": "GLO.6/6.1a",
+"text": "Main ideas of realism: States as key actors in global politics and the balance of power (state sovereignty).",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.6/6.1b",
+"text": "Main ideas of realism: International anarchy and its implications.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.6/6.1c",
+"text": "Main ideas of realism: Inevitability of war.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.1d",
+"text": "Main ideas of realism: The security dilemma.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.2a",
+"text": "Main ideas of liberalism: The significance of morality and optimism on human nature.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.6/6.2b",
+"text": "Main ideas of liberalism: Possibility of harmony and balance.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.6/6.2c",
+"text": "Main ideas of liberalism: Complex interdependence.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.2d",
+"text": "Main ideas of liberalism: Likelihood of global governance.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.6/6.2e",
+"text": "Main ideas of liberalism: Impact and growth of international organisations.",
+"as": false,
+"asked": false
+},
+{
+"id": "GLO.6/6.3a",
+"text": "Divisions between realism and liberalism in relation to: human nature and power",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.3b",
+"text": "Divisions between realism and liberalism in relation to: order and security and the likelihood of conflict",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.3c",
+"text": "Divisions between realism and liberalism in relation to: impact of international organisations and the significance of states.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.4a",
+"text": "Main ideas of the anarchical society and society of states theory: Acceptance that there is anarchy in the global system – absence of overarching authority.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.4b",
+"text": "Main ideas of the anarchical society and society of states theory: States have an informal understanding that ensures a degree of co-operation – based on norms and rules that increase levels of trust and reciprocal behaviour.",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.5a",
+"text": "An evaluation of the extent to which realism and liberalism explain recent developments (since 2000) in global politics. This should be done through the study of relevant case studies that cover each of the other content sections: the state and globalisation",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.5b",
+"text": "An evaluation of the extent to which realism and liberalism explain recent developments (since 2000) in global politics. This should be done through the study of relevant case studies that cover each of the other content sections: global governance: political and economic",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.5c",
+"text": "An evaluation of the extent to which realism and liberalism explain recent developments (since 2000) in global politics. This should be done through the study of relevant case studies that cover each of the other content sections: global governance: human rights and environmental",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.5d",
+"text": "An evaluation of the extent to which realism and liberalism explain recent developments (since 2000) in global politics. This should be done through the study of relevant case studies that cover each of the other content sections: power and developments",
+"as": false,
+"asked": true
+},
+{
+"id": "GLO.6/6.5e",
+"text": "An evaluation of the extent to which realism and liberalism explain recent developments (since 2000) in global politics. This should be done through the study of relevant case studies that cover each of the other content sections: regionalism and the EU.",
+"as": false,
+"asked": true
+}
+]
+}
+]

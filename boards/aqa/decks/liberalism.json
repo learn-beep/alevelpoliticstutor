@@ -1,0 +1,57 @@
+{
+ "topic": "liberalism",
+ "name": "Liberalism",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Individualism",
+   "definition": "The belief that the individual, not the group or the state, is the basic unit of society and that each person has equal moral worth.",
+   "examiner": "Classical liberals stress egotistical individualism (self-reliance); modern liberals stress developmental individualism (the chance to flourish). Use the pair to structure agreement and disagreement."
+  },
+  {
+   "term": "Negative freedom",
+   "definition": "Freedom from interference: a person is free when no one, especially the state, stops them acting as they choose.",
+   "examiner": "Tie it to classical liberalism and to Mill's harm principle. Contrast with positive freedom in the same paragraph."
+  },
+  {
+   "term": "Positive freedom",
+   "definition": "Freedom to develop and achieve: a person is free only when they have the capacity (education, health, income) to make real choices.",
+   "examiner": "Modern liberals such as T H Green and Rawls use it to justify an enabling state. It is the main source of tension with classical liberalism."
+  },
+  {
+   "term": "The harm principle",
+   "definition": "Mill's rule that the only justification for restricting a person's liberty is to prevent harm to others.",
+   "examiner": "John Stuart Mill, On Liberty (1859). Distinguish self-regarding from other-regarding actions."
+  },
+  {
+   "term": "Social contract",
+   "definition": "The idea that government is created by, and answerable to, the people, who consent to be governed in return for protection of their natural rights.",
+   "examiner": "John Locke: natural rights to life, liberty and property; a government that breaks the contract can be removed."
+  },
+  {
+   "term": "Limited government",
+   "definition": "Government restricted by a constitution, the separation of powers and the rule of law so that it cannot threaten individual liberty.",
+   "examiner": "Agreed by all liberals; they disagree about how much the state should do, not about whether it should be limited."
+  },
+  {
+   "term": "The enabling state",
+   "definition": "A larger state that provides welfare, education and economic management so that individuals are able to be free.",
+   "examiner": "Modern liberalism: Rawls and Keynesian economics. Classical liberals and neo-liberals see it as a threat to freedom."
+  },
+  {
+   "term": "Justice as fairness",
+   "definition": "Rawls's theory that a just society is the one people would choose behind a 'veil of ignorance', not knowing their own position in it.",
+   "examiner": "John Rawls, A Theory of Justice (1971): equal basic liberties plus the difference principle (inequality only where it benefits the least well off)."
+  },
+  {
+   "term": "Formal equality",
+   "definition": "Equal legal and political rights for every individual, whatever their sex, race or class.",
+   "examiner": "Mary Wollstonecraft applied it to women; Betty Friedan argued that legal equality had not ended the cultural limits on women's lives."
+  },
+  {
+   "term": "Meritocracy",
+   "definition": "A society in which position and reward depend on ability and effort, not birth.",
+   "examiner": "Liberals accept inequality of outcome when there is equality of opportunity; modern liberals say the state must create that opportunity."
+  }
+ ]
+}

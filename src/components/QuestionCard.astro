@@ -1,0 +1,46 @@
+---
+import { cropsOn } from '../lib/site';
+import Icon from './Icon.astro';
+import { MATERIALS, board } from '../lib/data';
+const { q, showTopics = false } = Astro.props;
+const fmt = q.marks >= 24 && q.format === 'Essay' ? `${q.marks}-mark essay` : q.format;
+---
+<article class="qcard" id={q.id} data-level={q.level} data-year={String(q.year)} data-format={q.format || ''} data-paper={q.paper}>
+  <div class="meta">
+    <strong>{q.series} · {q.level === 'AS' ? 'AS ' : ''}{q.paper} · Q{q.question}</strong>
+    <span>{q.marks} marks</span>
+    {q.aoText && <span>{q.aoText.replace(/=/g, ' ').replace(/,/g, ', ')}</span>}
+    {fmt && <span>{fmt}</span>}
+    {q.section && <span>{q.section}</span>}
+    {q.fromMs && <span class="pill pill-medium">From mark scheme</span>}
+    {q.extractRemoved && <span class="pill pill-medium">Extract removed</span>}
+    {showTopics && q.topics.map((t) => <a href={`/questions/${t}/`}>{t.replace(/-/g, ' ')}</a>)}
+  </div>
+  {q.choice && <p class="choice">{q.choice}{q.popular ? ` · ${q.popular.toLowerCase()}, says the ${board.reportName}` : ''}</p>}
+  {cropsOn && q.crop
+    ? <img class="crop" src={q.crop} alt={q.title || q.text.slice(0, 300)} loading="lazy" decoding="async" />
+    : <><p class="qtext">{q.title}</p><a class="crop-link" href={MATERIALS} rel="noopener">Open this paper on {board.owner}'s site</a></>}
+  <div class="actions">
+    {q.msCrop && cropsOn && <button class="btn" type="button" data-reveal="ms" aria-expanded="false"><Icon name="check" />Mark scheme</button>}
+    {(q.erText || (q.erCrop && cropsOn)) && <button class="btn" type="button" data-reveal="er" aria-expanded="false"><Icon name="comment" />Examiner's comment</button>}
+    {q.mistakes?.length > 0 && <button class="btn" type="button" data-reveal="mc" aria-expanded="false"><Icon name="lightbulb" />Focus</button>}
+  </div>
+  {q.msCrop && cropsOn && <div class="reveal" data-panel="ms" hidden><h4>Mark scheme: indicative content and the levels of response</h4><div class="ms-wrap"><img class="crop" data-src={q.msCrop} alt={`Mark scheme for ${q.series} ${q.paper} question ${q.question}`} decoding="async" /></div></div>}
+  {(q.erText || (q.erCrop && cropsOn)) && <div class="reveal" data-panel="er" hidden><h4>Examiner's comment</h4>{q.erText && !(q.erCrop && cropsOn) && <p>{q.erText.slice(0, 600)}</p>}{q.erCrop && cropsOn && <img class="crop" data-src={q.erCrop} alt={`Examiners' report extract for ${q.series} ${q.paper} question ${q.question}`} decoding="async" />}</div>}
+  {q.mistakes?.length > 0 && <div class="reveal" data-panel="mc" hidden><h4>About this question</h4><ul>{q.mistakes.map((m) => <li>{m}</li>)}</ul></div>}
+</article>
+<script>
+  document.querySelectorAll('.qcard').forEach((card) => {
+    card.querySelectorAll('[data-reveal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-reveal');
+        const panel = card.querySelector(`[data-panel="${key}"]`);
+        if (!panel) return;
+        panel.querySelectorAll('img[data-src]').forEach((img) => { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); });
+        const open = panel.hasAttribute('hidden');
+        panel.toggleAttribute('hidden', !open);
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+  });
+</script>

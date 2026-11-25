@@ -1,0 +1,83 @@
+{
+ "source": "AQA's subject grade boundaries for A-level Politics (7152), out of 231: three 77-mark papers added together. June 2026 is read from AQA's grade boundaries document; the earlier years are as compiled by Save My Exams from AQA's documents and have not yet been checked by us against AQA's own PDFs. November 2020 was the autumn series that replaced the cancelled summer exams.",
+ "routes": [
+  {
+   "key": "all",
+   "label": "A-level (7152)",
+   "rows": [
+    {
+     "series": "June 2026",
+     "max": 231,
+     "A*": 178,
+     "A": 152,
+     "B": 125,
+     "C": 98,
+     "D": 72,
+     "E": 46
+    },
+    {
+     "series": "June 2025",
+     "max": 231,
+     "A*": 175,
+     "A": 149,
+     "B": 122,
+     "C": 96,
+     "D": 70,
+     "E": 44
+    },
+    {
+     "series": "June 2024",
+     "max": 231,
+     "A*": 168,
+     "A": 143,
+     "B": 118,
+     "C": 94,
+     "D": 70,
+     "E": 46
+    },
+    {
+     "series": "June 2023",
+     "max": 231,
+     "A*": 176,
+     "A": 150,
+     "B": 123,
+     "C": 96,
+     "D": 69,
+     "E": 42
+    },
+    {
+     "series": "June 2022",
+     "max": 231,
+     "A*": 167,
+     "A": 140,
+     "B": 114,
+     "C": 88,
+     "D": 62,
+     "E": 37
+    },
+    {
+     "series": "November 2020",
+     "max": 231,
+     "A*": 171,
+     "A": 145,
+     "B": 121,
+     "C": 97,
+     "D": 73,
+     "E": 50
+    },
+    {
+     "series": "June 2019",
+     "max": 231,
+     "A*": 183,
+     "A": 158,
+     "B": 132,
+     "C": 106,
+     "D": 81,
+     "E": 56
+    }
+   ]
+  }
+ ],
+ "asSource": "",
+ "as": []
+}

@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allPapers, byId, topicByslug, MATERIALS, board, paperInfo } from '../../lib/data';
+export function getStaticPaths() {
+  return allPapers.map((p) => ({ params: { slug: p.slug }, props: { paper: p } }));
+}
+const { paper } = Astro.props;
+const qs = paper.questions.map((id) => byId.get(id)).filter(Boolean);
+const level = paper.qual === 'AS' ? 'AS' : 'A-level';
+const sam = paper.kind !== 'exam';
+const info = paperInfo(paper.qual, paper.paper);
+const title = `${paper.series} ${level} ${paper.paper} (${paper.code})`;
+const printed = qs.reduce((n, q) => n + q.marks, 0);
+const fromMs = qs.some((q) => q.fromMs);
+---
+<Base title={`${board.short} Politics ${title}: questions, mark scheme and examiner's report by question`} description={`Every question in ${board.short} Politics ${title}, ${paper.name}, with its topic, marks and AO split, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+  <h1>{paper.series}: {level} {paper.paper}</h1>
+  <p class="muted">{paper.name} · {paper.code} · {paper.total} marks to answer ({printed} printed, because of the choices) · {qs.length} questions · <a href={MATERIALS} rel="noopener">Paper, mark scheme and report on {board.owner}'s site</a>{sam ? ` · one of ${board.owner}'s ${board.sampleName}; no examiners' report exists for it` : !paper.hasReport ? ` · ${board.owner} published no examiners' report for this paper` : ''}</p>
+  {info && <p>{info.rubric}</p>}
+  {fromMs && <p class="board-note">{board.owner} has not published this question paper. The questions are shown as {board.owner} reprints them in the mark scheme, so the extracts for the extract question are missing.</p>}
+  <h2>Question by question</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Section</th><th>Topic</th><th>Marks</th><th>AO</th><th>Type</th></tr></thead>
+    <tbody>{qs.map((q) => <tr>
+      <td><a href={`#${q.id}`}>{q.question}</a></td>
+      <td>{q.sectionLetter}</td>
+      <td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name.split(':')[0] ?? t}</a></>)}{q.focus && <><br /><span class="muted small-text">{q.focus}</span></>}</td>
+      <td>{q.marks}</td><td>{(q.aoText || '').replace(/=/g, ' ').replace(/,/g, ', ')}</td><td>{q.format}</td>
+    </tr>)}</tbody>
+  </table></div>
+  <h2>The questions</h2>
+  <div class="jump">{qs.map((q) => <a href={`#${q.id}`}>{q.question}</a>)}</div>
+  {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
+</Base>

@@ -1,0 +1,57 @@
+{
+ "topic": "parliament",
+ "name": "Parliament",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Scrutiny",
+   "definition": "Parliament examining and challenging the work of the government.",
+   "examiner": "Methods: Prime Minister's Questions, select committees, debates, written questions. Say how effective each is."
+  },
+  {
+   "term": "Select committee",
+   "definition": "A cross-party committee of backbench MPs that examines the spending, policy and administration of a department.",
+   "examiner": "Chairs have been elected by the whole House since the 2010 Wright reforms. The Liaison Committee questions the Prime Minister."
+  },
+  {
+   "term": "Public bill committee",
+   "definition": "A committee that examines a bill line by line after second reading.",
+   "examiner": "Membership reflects the party balance, so the government has a majority and whips control it: a weak point of scrutiny."
+  },
+  {
+   "term": "Backbencher",
+   "definition": "An MP or peer who holds no government or shadow front-bench post.",
+   "examiner": "Look at rebellions, the Backbench Business Committee and urgent questions when judging backbench influence."
+  },
+  {
+   "term": "The Opposition",
+   "definition": "The largest party not in government, which scrutinises the government and offers itself as the alternative.",
+   "examiner": "It has Opposition Days and six questions at PMQs, but little power against a large majority."
+  },
+  {
+   "term": "Salisbury convention",
+   "definition": "The House of Lords does not block bills that carry out the governing party's manifesto commitments.",
+   "examiner": "With the Parliament Acts 1911 and 1949 (the Lords can delay most bills for about a year), it shows the Commons' primacy."
+  },
+  {
+   "term": "Confidence and supply",
+   "definition": "An agreement in which a smaller party backs a minority government on votes of confidence and the budget.",
+   "examiner": "Example: the Conservative and DUP agreement of 2017."
+  },
+  {
+   "term": "Parliamentary privilege",
+   "definition": "Legal protection for what is said in Parliament, so members can speak freely.",
+   "examiner": "It is one reason Parliament can hold powerful people to account."
+  },
+  {
+   "term": "Legislative process",
+   "definition": "First reading, second reading, committee stage, report stage, third reading, the other House, then Royal Assent.",
+   "examiner": "Know where most amendment happens (committee and report) and what 'ping-pong' between the Houses is."
+  },
+  {
+   "term": "Elective dictatorship",
+   "definition": "Lord Hailsham's phrase for a government with a Commons majority that can pass almost anything it wants.",
+   "examiner": "Use it for 'Parliament is ineffective' arguments, then balance with minority governments and rebellions, as in 2017 to 2019."
+  }
+ ]
+}

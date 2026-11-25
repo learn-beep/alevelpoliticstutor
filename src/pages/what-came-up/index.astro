@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers, byId, topicByslug, board, LATEST } from '../../lib/data';
+const papers = allPapers.filter((p) => p.series === LATEST);
+---
+<Base title={`What came up in ${board.qual} ${LATEST}: every question by topic and marks`} description={`Question-by-question summary of the ${LATEST} ${board.short} Politics papers: topics, marks, the essay and source topics and what it means for next year.`} context="what-came-up" leadLine="Want next summer's papers gone through topic by topic? Message us.">
+  <h1>What came up: {LATEST}</h1>
+  <p class="muted">{LATEST} is the latest series the board has released publicly. {board.nextSeriesNote}</p>
+  <p>The most recent series, question by question. Use it to see which topics carried the long questions; the <a href="/essays/">essays page</a> shows how far back each title was last set.</p>
+  {papers.map((p) => { const qs = p.questions.map((id) => byId.get(id)).filter(Boolean); return <>
+    <h2><a href={`/past-papers/${p.slug}/`}>{p.qual === 'AS' ? 'AS ' : ''}{p.paper}: {p.name}</a> <span class="muted">({p.total} marks)</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Type</th></tr></thead>
+      <tbody>{qs.map((q) => <tr><td><a href={`/past-papers/${p.slug}/#${q.id}`}>{q.question}</a></td><td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name.split(':')[0] ?? t}</a></>)}{q.focus && <><br /><span class="muted small-text">{q.focus}{q.popular ? ` (${q.popular.toLowerCase()})` : ''}</span></>}</td><td>{q.marks}</td><td>{q.format}</td></tr>)}</tbody></table></div>
+  </>; })}
+  <p class="muted">This page regenerates when the next series is added.</p>
+</Base>

@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { satPapers, byId, allTopics, topicByslug, GROUPS, board, FIRST_SERIES, LATEST, yearOf } from '../../lib/data';
+const palette = ['#6d2c6f', '#1f7a4d', '#2b5fb3', '#a86b00', '#b3261e', '#0e8a8a', '#6b6b6b'];
+const gcol = Object.fromEntries(GROUPS.map((g, i) => [g[0], palette[i]]));
+const colour = Object.fromEntries(allTopics.map((t) => [t.slug, gcol[t.group]]));
+const papers = satPapers;
+const short = (s) => s.replace('June ', 'Jun ').replace('November ', 'Nov ').replace('October ', 'Oct ');
+---
+<Base title={`Every ${board.qual} paper as a timeline, ${yearOf(FIRST_SERIES)}–${yearOf(LATEST)}`} description="Each paper as a strip: every question coloured by topic area and sized by marks, so you can see which topics carry the marks and how often each comes up." context="timeline">
+  <h1>Every paper, question by question</h1>
+  <p>Each strip is one paper; each block is a question, sized by marks and coloured by topic area. Tap a block to open it. Every question printed is shown, though students answer only some of them.</p>
+  <div class="tl-key">{GROUPS.map((g) => <span><i style={`background:${gcol[g[0]]}`}></i>{g[0]}</span>)}</div>
+  <div class="timeline">
+    {papers.map((p) => { const qs = p.questions.map((id) => byId.get(id)).filter(Boolean); const total = qs.reduce((n, q) => n + q.marks, 0) || 1; return <div class="tl-row"><span class="lab"><a href={`/past-papers/${p.slug}/`}>{short(p.series)} {p.qual === 'AS' ? 'AS ' : ''}P{p.paperNo}</a></span><div class="tl-strip">{qs.map((q) => <a href={`/past-papers/${p.slug}/#${q.id}`} style={`width:${(100 * q.marks / total).toFixed(2)}%;background:${colour[q.topics[0]] || '#bbb'}`} title={`Q${q.question}: ${q.topics.map((t) => topicByslug.get(t)?.name).join(', ')}, ${q.marks} marks`}></a>)}</div></div>; })}
+  </div>
+</Base>

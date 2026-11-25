@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers, MATERIALS, FIRST_SERIES, LATEST, board, satPapers, yearOf } from '../../lib/data';
+const seriesOf = (qual) => [...new Set(satPapers.filter((p) => p.qual === qual).map((p) => p.series))];
+const cell = (series, qual, n) => satPapers.find((p) => p.series === series && p.qual === qual && p.paper === n);
+const sam = (qual, n) => allPapers.find((p) => p.kind !== 'exam' && p.qual === qual && p.paper === n);
+const cols = (level) => board.papers.filter((p) => p.level === level);
+const Sample = board.sampleName[0].toUpperCase() + board.sampleName.slice(1);
+---
+<Base title={`${board.qual} past papers (${board.aCode}${board.asCode ? ' and AS ' + board.asCode : ''}) ${yearOf(FIRST_SERIES)}–${yearOf(LATEST)} with question-by-question tables`} description={`Every ${board.boardName} A-level Politics (${board.aCode}) paper${board.asCode ? ` and AS (${board.asCode}) paper` : ''} from ${FIRST_SERIES} to ${LATEST}, plus ${board.owner}'s ${board.sampleName}: each question with its topic, marks, mark scheme and examiner's comment.`} context="past-papers">
+  <h1>{board.short} A-level Politics past papers</h1>
+  <p>Every series from {FIRST_SERIES} to {LATEST}, plus {board.owner}'s {board.sampleName}. Each paper page lists every question with its section, topic, marks, assessment objectives and type, and shows the questions with their mark schemes and examiner's comments. {board.gapNote}</p>
+  <p><a class="btn" href={MATERIALS} rel="noopener">{board.owner}'s own papers, mark schemes and reports</a></p>
+  <h2>A level ({board.aCode})</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th>{cols('A level').map((c) => <th>{c.paper}</th>)}</tr></thead>
+    <tbody>{seriesOf('A level').map((s) => <tr><td>{s}</td>{cols('A level').map((c) => { const p = cell(s, 'A level', c.paper); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c.paper}</a> : '—'}</td>; })}</tr>)}
+      <tr><td>{Sample}</td>{cols('A level').map((c) => { const p = sam('A level', c.paper); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c.paper}</a> : '—'}</td>; })}</tr></tbody>
+  </table></div>
+  <ul>{cols('A level').map((c) => <li><strong>{c.paper}</strong> ({c.code}): {c.name}</li>)}</ul>
+  <p class="muted">{board.paperNote}</p>
+  {board.hasAS && <>
+  <h2 id="as">AS ({board.asCode})</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th>{cols('AS').map((c) => <th>{c.paper}</th>)}</tr></thead>
+    <tbody>{seriesOf('AS').map((s) => <tr><td>{s}</td>{cols('AS').map((c) => { const p = cell(s, 'AS', c.paper); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c.paper}</a> : '—'}</td>; })}</tr>)}
+      <tr><td>{Sample}</td>{cols('AS').map((c) => { const p = sam('AS', c.paper); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c.paper}</a> : '—'}</td>; })}</tr></tbody>
+  </table></div>
+  <ul>{cols('AS').map((c) => <li><strong>AS {c.paper}</strong> ({c.code}): {c.name}</li>)}</ul>
+  </>}
+  <p class="muted">{board.nextSeriesNote}</p>
+</Base>

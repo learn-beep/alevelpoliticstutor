@@ -1,0 +1,294 @@
+{
+ "key": "aqa",
+ "home": "/aqa/",
+ "short": "AQA",
+ "boardName": "AQA",
+ "owner": "AQA",
+ "a": "an",
+ "qual": "AQA A-level Politics",
+ "codes": "A-level 7152",
+ "aCode": "7152",
+ "asCode": null,
+ "hasAS": false,
+ "copyright": "© AQA",
+ "materialsUrl": "https://www.aqa.org.uk/subjects/politics/a-level/politics-7152/assessment-resources",
+ "firstSeries": "November 2020",
+ "sampleName": "specimen papers",
+ "reportName": "examiners' report",
+ "specName": "specification",
+ "specVersion": "Version 1.3 (August 2026)",
+ "specNote": "",
+ "whatsapp": "Hi, I'm looking for an AQA Politics Tutor. The student is in Year ..... Their name is ..................... we would like ........ lessons per week, the best two times for tutoring are ................. and ......................",
+ "other": {
+  "label": "Edexcel",
+  "href": "/",
+  "line": "Studying Edexcel Politics (9PL0)? Its papers, mark schemes and tools are in the"
+ },
+ "intro": "the government and politics of the UK, the USA and comparative politics, and political ideas",
+ "searchHint": "e.g. Parliament, liberalism, Congress",
+ "leadDefault": "25-markers stuck in Level 3, or losing the AO2 marks on the 9-markers? Book a trial lesson with an A-level Politics tutor.",
+ "groups": [
+  [
+   "UK government",
+   "UK government",
+   3,
+   "scales",
+   "Paper 1: three 9-mark questions, a 25-mark extract question and one 25-mark essay from two, across UK government and UK politics"
+  ],
+  [
+   "UK politics",
+   "UK politics",
+   1,
+   "people",
+   "Paper 1: three 9-mark questions, a 25-mark extract question and one 25-mark essay from two, across UK government and UK politics"
+  ],
+  [
+   "US government and politics",
+   "USA",
+   1,
+   "globe",
+   "Paper 2 Section A (two of the three 9-mark questions) and Section B (the 25-mark extract question)"
+  ],
+  [
+   "Comparative politics",
+   "Comparative",
+   2,
+   "globe",
+   "Paper 2 Section A (the 9-mark comparative theory question) and Section C (one 25-mark comparative essay from two)"
+  ],
+  [
+   "Core ideologies",
+   "Core ideologies",
+   4,
+   "book",
+   "Paper 3 Section A (three 9-mark questions) and Section B (the 25-mark extract question)"
+  ],
+  [
+   "Other ideologies",
+   "Other ideologies",
+   2,
+   "book",
+   "Paper 3 Section C (one 25-mark essay on the ideology you studied)"
+  ]
+ ],
+ "types": [
+  {
+   "slug": "nine-mark-questions",
+   "format": "Short question",
+   "chip": "9-mark questions",
+   "title": "9-mark questions",
+   "intro": "Section A of every paper: three \"Explain and analyse three…\" questions, 9 marks each (AO1 6, AO2 3), all compulsory. Give three clearly separate points, each one explained with an example and then analysed: what it shows, why it matters. No evaluation or conclusion is needed. On Paper 2 the third question asks you to apply a comparative theory (structural, rational or cultural); on Paper 3 all three are on the core ideologies."
+  },
+  {
+   "slug": "extract-questions",
+   "format": "Extract question",
+   "chip": "Extract questions",
+   "title": "Extract questions (25 marks)",
+   "intro": "Section B of every paper: \"Analyse, evaluate and compare the arguments in the above extracts…\" for 25 marks (AO1 5, AO2 10, AO3 10). The marks are for working with the arguments the extracts make: identify them, compare them, weigh them using your own knowledge and reach a judgement. Comment on where each extract comes from only when it helps you judge the argument. Some extracts are missing from AQA's public papers for copyright reasons; those questions are marked."
+  },
+  {
+   "slug": "essays",
+   "format": "Essay",
+   "chip": "25-mark essays",
+   "title": "Essays (25 marks)",
+   "intro": "Section C: \"Analyse and evaluate this statement\" for 25 marks (AO1 5, AO2 10, AO3 10). Papers 1 and 2 offer two essays and you answer one; Paper 3 prints one on each of the five other ideologies and you answer yours, with reference to its thinkers. Paper 2's essays compare the UK and the USA and must cover both. Twenty of the 25 marks are for analysis and evaluation, so argue a line from the first paragraph and reach a substantiated conclusion."
+  }
+ ],
+ "levels": {
+  "A level|25": [
+   3,
+   8,
+   13,
+   18,
+   23
+  ],
+  "A level|9": [
+   2,
+   5,
+   8
+  ]
+ },
+ "levelBands": {
+  "25": "Level 1 is 1–5, Level 2 6–10, Level 3 11–15, Level 4 16–20 and Level 5 21–25",
+  "9": "Level 1 is 1–3, Level 2 4–6 and Level 3 7–9"
+ },
+ "essayMin": 25,
+ "essayPace": "about 40 minutes for a 25-marker",
+ "essayLevelNote": "AQA marks 25-mark answers in five levels (21–25 at the top). Level 5 needs detailed, accurate knowledge used to support the argument (AO1), analysis that is balanced and developed with strong comparisons or chains of reasoning (AO2) and evaluation that leads to a well-substantiated conclusion (AO3). <em>Levels summarised by the site, to be checked by our tutor.</em>",
+ "papers": [
+  {
+   "level": "A level",
+   "paper": "Paper 1",
+   "code": "7152/1",
+   "name": "Government and politics of the UK",
+   "marks": 77,
+   "minutes": 120,
+   "rubric": "Section A: answer all three 9-mark questions. Section B: answer the 25-mark extract question. Section C: answer one of the two 25-mark essays. 77 marks, 2 hours."
+  },
+  {
+   "level": "A level",
+   "paper": "Paper 2",
+   "code": "7152/2",
+   "name": "Government and politics of the USA and comparative politics",
+   "marks": 77,
+   "minutes": 120,
+   "rubric": "Section A: answer all three 9-mark questions (the third applies a comparative theory). Section B: answer the 25-mark extract question. Section C: answer one of the two 25-mark comparative essays. 77 marks, 2 hours."
+  },
+  {
+   "level": "A level",
+   "paper": "Paper 3",
+   "code": "7152/3",
+   "name": "Political ideas",
+   "marks": 77,
+   "minutes": 120,
+   "rubric": "Section A: answer all three 9-mark questions on the core ideologies. Section B: answer the 25-mark extract question on a core ideology. Section C: answer the 25-mark essay on the other ideology you studied (nationalism, feminism, multiculturalism, anarchism or ecologism). 77 marks, 2 hours."
+  }
+ ],
+ "paperNote": "All three papers are compulsory. Section C is a choice, so each paper prints more marks than the 77 you answer.",
+ "mock": [
+  {
+   "id": "p1",
+   "level": "A level",
+   "paper": "Paper 1",
+   "label": "Paper 1: UK government and politics",
+   "option": null,
+   "sections": [
+    {
+     "key": "A",
+     "text": "Section A: three 9-mark questions (27 marks, about 40 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      },
+      {
+       "num": 3
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "text": "Section B: the 25-mark extract question (about 40 minutes).",
+     "slots": [
+      {
+       "num": 4
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: one 25-mark essay (about 40 minutes).",
+     "slots": [
+      {
+       "sec": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "level": "A level",
+   "paper": "Paper 2",
+   "label": "Paper 2: USA and comparative politics",
+   "option": null,
+   "sections": [
+    {
+     "key": "A",
+     "text": "Section A: three 9-mark questions, the third on a comparative theory (27 marks, about 40 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      },
+      {
+       "num": 3
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "text": "Section B: the 25-mark extract question (about 40 minutes).",
+     "slots": [
+      {
+       "num": 4
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: one 25-mark comparative essay (about 40 minutes).",
+     "slots": [
+      {
+       "sec": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "level": "A level",
+   "paper": "Paper 3",
+   "label": "Paper 3: political ideas",
+   "option": {
+    "label": "Your other ideology in Section C",
+    "group": "Other ideologies"
+   },
+   "sections": [
+    {
+     "key": "A",
+     "text": "Section A: three 9-mark questions on the core ideologies (27 marks, about 40 minutes).",
+     "slots": [
+      {
+       "num": 1
+      },
+      {
+       "num": 2
+      },
+      {
+       "num": 3
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "text": "Section B: the 25-mark extract question (about 40 minutes).",
+     "slots": [
+      {
+       "num": 4
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "text": "Section C: one 25-mark essay on your other ideology (about 40 minutes).",
+     "slots": [
+      {
+       "sec": "C",
+       "opt": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mockIntro": "Builds a paper in the shape of the AQA exam from real questions: three 9-mark questions, an extract question with its extracts, and one essay, with your ideology on Paper 3. Each question comes from a different year where possible.",
+ "boundaryIntro": "You sit three papers, each marked out of 77, and they count equally, so the overall boundaries are out of 231.",
+ "calc": {
+  "papers": [
+   "Paper 1",
+   "Paper 2",
+   "Paper 3"
+  ],
+  "max": 77,
+  "total": 231
+ },
+ "datesNote": "All three papers are compulsory. AQA no longer offers AS Politics.",
+ "nextSeriesNote": "The June 2026 papers will be added when AQA publishes them.",
+ "gapNote": "There were no summer exams in 2020 or 2021: the November 2020 and November 2021 series (sat on the papers printed for those summers) are here instead. AQA published no examiners' report for those two series or for its specimen papers. AQA no longer lists June 2019 or earlier papers for this specification."
+}
