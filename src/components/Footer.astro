@@ -1,5 +1,7 @@
 ---
 import site from '../data/site.json';
+import family from '../data/family.json';
+const sisters = family.filter((f) => !f.url.includes('alevelpoliticstutor.com'));
 import board from '../data/board.json';
 const year = new Date().getFullYear();
 ---
@@ -7,6 +9,7 @@ const year = new Date().getFullYear();
   <div class="wrap">
     <div>{site.spec}</div>
     <div>Past-paper questions, mark schemes and examiners' reports are {board.copyright} and are shown free for study. <a href="/about/">About this site</a></div>
+    <div>Free revision sites for other subjects: {sisters.map((f, i) => <>{i > 0 && ' · '}<a href={f.url}>{f.gcse ? f.name : `A-level ${f.name}`}</a></>)}</div>
     <div><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a mistake</a></div>
     <div>© {year} {site.company} · Company no. {site.companyNumber}, registered in England and Wales · <a href={`mailto:${site.email}`}>{site.email}</a></div>
   </div>
