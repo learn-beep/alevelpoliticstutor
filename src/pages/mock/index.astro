@@ -10,10 +10,10 @@ const names = [...new Set(board.papers.map((p) => p.paper))];
   <h1>Mini-mock builder</h1>
   <p>{board.mockIntro}</p>
   <div class="panel" id="setup">
-    <h3>Paper</h3>
+    <h3 class="h-ico"><Icon name="file" />Paper</h3>
     <div class="chips" data-group="paper">{mocks.map((m, i) => <button class="chip" type="button" data-v={m.id} aria-pressed={i === 0 ? 'true' : 'false'}>{m.label}</button>)}</div>
     <div id="optwrap" hidden><h3 id="optlabel"></h3><div class="chips" id="optchips"></div></div>
-    <h3>Length</h3>
+    <h3 class="h-ico"><Icon name="timer" />Length</h3>
     <div class="chips" id="partchips"></div>
     <p class="muted" id="shape"></p>
     <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>

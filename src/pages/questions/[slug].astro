@@ -1,4 +1,5 @@
 ---
+import { groupIcon } from '../../lib/icons.js';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import Motif from '../../components/Motif.astro';
@@ -20,7 +21,7 @@ const since = yearOf(FIRST_SERIES);
 const multi = topic.sections.length > 1;
 ---
 <Base title={`${topic.name.split(':')[0]}: ${board.qual} past-paper questions`} description={`Every ${board.qual} past-paper question on ${topic.name.toLowerCase().replace(/\bus\b/g, 'US').replace(/\buk\b/g, 'UK').replace(/\busa\b/g, 'USA')} since ${since} (${qs.length} question${qs.length === 1 ? '' : 's'}), with the sources, mark schemes and examiner comments.`} context={`topic:${topic.slug}`}>
-  <div class="topic-head"><h1>{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
+  <div class="topic-head"><h1><Icon name={groupIcon(topic.group)} class="ico h1-ico" />{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
   <div class="where">
     <dl>
       <dt>Where it is examined</dt><dd>{gi.where}</dd>
@@ -33,18 +34,18 @@ const multi = topic.sections.length > 1;
 
   {deck && <div class="btn-row"><a class="btn btn-accent" href={`/questions/${topic.slug}/terms/`}><Icon name="layers" />Key terms cards ({deck.terms.length})</a></div>}
 
-  <h2>Specification content</h2>
+  <h2 class="h-ico"><Icon name="checklist" />Specification content</h2>
   {topic.sections.map((s) => <>
     {multi && <h3>{s.title}</h3>}
     <ul class="spec-list">{s.statements.map((id) => <li><strong>{id.split('/').pop()}</strong> {topic.statementText[id]}{!topic.assessed.includes(id) && <span class="pill pill-medium" style="margin-left:.4rem">not yet the focus of a question</span>}</li>)}</ul>
   </>)}
   {topic.keyTerms.length > 0 && <><h3>Key terminology in the specification</h3><ul class="keyterms">{topic.keyTerms.map((k) => <li>{k}</li>)}</ul></>}
 
-  {long.length > 0 && <><h2>Every long-answer question on this topic</h2>
+  {long.length > 0 && <><h2 class="h-ico"><Icon name="pen" />Every long-answer question on this topic</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Q</th><th>Marks</th><th>Question</th></tr></thead>
   <tbody>{long.map((q) => <tr><td>{q.series}</td><td>{paperLabel(q)}</td><td><a href={`#${q.id}`}>{q.question}</a></td><td>{q.marks}</td><td>{essayTitle(q)}</td></tr>)}</tbody></table></div></>}
 
-  <h2>Past-paper questions</h2>
+  <h2 class="h-ico"><Icon name="file" />Past-paper questions</h2>
   {qs.length === 0 ? <p>{board.owner} has not yet set a question that is mainly on this section in the papers published since {since}. It is still on the specification, and its content is drawn on in other questions: see the other <a href="/questions/">{gi.area} topics</a>.</p> : <>
   <p><a class="btn" href={`/questions/${topic.slug}/print/`}><Icon name="printer" />Print this topic as a pack</a></p>
   <div class="filterbar"><div class="chips" role="group" aria-label="Filter">

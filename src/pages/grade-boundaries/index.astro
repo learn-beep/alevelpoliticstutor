@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import b from '../../data/boundaries.json';
 import { board } from '../../lib/data';
@@ -10,7 +11,7 @@ const calc = board.calc;
 <Base title={`${board.qual} grade boundaries ${years} and grade calculator`} description={`${board.boardName} A-level Politics (${board.aCode}) overall grade boundaries, ${years}, with a calculator that turns your three paper marks into a total, a grade and the marks you need for the next one.`} context="grade-boundaries" leadLine="Short of the grade you need? A tutor can work out exactly where the marks are.">
   <h1>Grade boundaries and grade calculator</h1>
   <p>{board.boundaryIntro} Boundaries move every year with the difficulty of the papers, so use the last few series as a range, not a target.</p>
-  <h2>Grade calculator</h2>
+  <h2 class="h-ico"><Icon name="calculator" />Grade calculator</h2>
   <div class="calc" id="calc">
     {calc.papers.map((p, i) => <label>{p} mark <input type="number" min="0" max={calc.max} id={`p${i + 1}`} inputmode="numeric" /></label>)}
     {b.routes.length > 1 && <label>Route <select id="route">{b.routes.map((r) => <option value={r.key}>{r.label}</option>)}</select></label>}
@@ -19,13 +20,13 @@ const calc = board.calc;
     <div class="muted" id="next"></div>
   </div>
   {b.routes.map((r) => <>
-    <h2>{r.label}, out of {calc.total}</h2>
+    <h2 class="h-ico"><Icon name="chart" />{r.label}, out of {calc.total}</h2>
     <div class="table-wrap"><table><thead><tr><th>Series</th>{grades.map((g) => <th>{g}</th>)}</tr></thead>
       <tbody>{r.rows.map((x) => <tr><td>{x.series}</td>{grades.map((g) => <td>{x[g]}</td>)}</tr>)}</tbody></table></div>
   </>)}
   <p class="muted">{b.source}</p>
   {b.as.length > 0 && <>
-    <h2>AS ({board.asCode}), out of {b.as[0].max}</h2>
+    <h2 class="h-ico"><Icon name="chart" />AS ({board.asCode}), out of {b.as[0].max}</h2>
     <div class="table-wrap"><table><thead><tr><th>Series</th>{grades.slice(1).map((g) => <th>{g}</th>)}</tr></thead>
       <tbody>{b.as.map((x) => <tr><td>{x.series}</td>{grades.slice(1).map((g) => <td>{x[g]}</td>)}</tr>)}</tbody></table></div>
     <p class="muted">{b.asSource}</p>

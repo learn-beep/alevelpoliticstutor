@@ -11,7 +11,7 @@ const since = yearOf(FIRST_SERIES);
 <Base title={`Every ${board.qual} essay question since ${since}, by topic, with a timed essay tool`} description={`All the ${tariffs.join('- and ')}-mark questions set on ${board.qual} since ${since}, grouped by topic, with the series each was set and a timed-essay tool that reveals the mark scheme and levels of response.`} context="essays" leadLine={`Want your essays marked against the ${board.short} levels? Message us.`}>
   <h1>Every essay title, and a timed practice tool</h1>
   <p>{essays.length} long-answer questions ({kinds.map((k, i) => <>{`${i ? ', ' : ''}${essays.filter((q) => q.format === k.format).length} ${k.chip.toLowerCase()}`}</>)}), grouped by topic with the series each appeared in. Pick one to write under timed conditions ({board.essayPace}), then open the mark scheme with its indicative content and levels of response and award yourself a level.</p>
-  <h2>Timed essay</h2>
+  <h2 class="h-ico"><Icon name="timer" />Timed essay</h2>
   <div class="panel">
     <div class="chips" id="topic-chips">{byTopic.map(([t]) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0]}</button>)}</div>
     <div class="chips" data-group="fmt"><button class="chip" type="button" data-v="" aria-pressed="true">Any</button>{kinds.map((k) => <button class="chip" type="button" data-v={k.format}>{k.chip}</button>)}</div>
@@ -20,9 +20,9 @@ const since = yearOf(FIRST_SERIES);
   <div id="play" hidden>
     <div class="playbar"><span id="which"></span><span class="timer" id="timer">45:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
     <div id="card"></div>
-    <div class="panel"><h3>Award yourself a level</h3><div class="markrow" id="levels"><span>Level:</span>{[1, 2, 3, 4, 5].map((l) => <button class="chip" type="button" data-level={l}>{l}</button>)}</div><p class="muted" id="levelnote" set:html={board.essayLevelNote}></p></div>
+    <div class="panel"><h3 class="h-ico"><Icon name="check" />Award yourself a level</h3><div class="markrow" id="levels"><span>Level:</span>{[1, 2, 3, 4, 5].map((l) => <button class="chip" type="button" data-level={l}>{l}</button>)}</div><p class="muted" id="levelnote" set:html={board.essayLevelNote}></p></div>
   </div>
-  <h2>All titles by topic</h2>
+  <h2 class="h-ico"><Icon name="book" />All titles by topic</h2>
   {byTopic.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Marks</th><th>Title</th></tr></thead>
     <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{paperLabel(q)} Q{q.question}</td><td>{q.marks}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{essayTitle(q).slice(0, 320)}</a></td></tr>)}</tbody></table></div></>)}

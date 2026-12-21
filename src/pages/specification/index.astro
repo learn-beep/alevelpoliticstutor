@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import Hint from '../../components/Hint.astro';
 import spec from '../../data/spec.json';
@@ -16,7 +17,7 @@ const where = (code) => { const s = sections.find((x) => x.mainCode === code); c
   <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
   {mains.map(([code, h]) => (
     <>
-      <h2 class="strand-head">{h}</h2>
+      <h2 class="strand-head h-ico"><Icon name="checklist" />{h}</h2>
       <p class="muted">{where(code)}</p>
       {sections.filter((s) => s.mainCode === code).map((s) => (
         <section>
