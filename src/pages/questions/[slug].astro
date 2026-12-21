@@ -34,12 +34,12 @@ const multi = topic.sections.length > 1;
 
   {deck && <div class="btn-row"><a class="btn btn-accent" href={`/questions/${topic.slug}/terms/`}><Icon name="layers" />Key terms cards ({deck.terms.length})</a></div>}
 
-  <h2 class="h-ico"><Icon name="checklist" />Specification content</h2>
+  <details class="spec-fold"><summary><h2 class="h-ico"><Icon name="checklist" />Specification content <span class="muted">({topic.statements.length})</span></h2></summary>
   {topic.sections.map((s) => <>
     {multi && <h3>{s.title}</h3>}
     <ul class="spec-list">{s.statements.map((id) => <li><strong>{id.split('/').pop()}</strong> {topic.statementText[id]}{!topic.assessed.includes(id) && <span class="pill pill-medium" style="margin-left:.4rem">not yet the focus of a question</span>}</li>)}</ul>
   </>)}
-  {topic.keyTerms.length > 0 && <><h3>Key terminology in the specification</h3><ul class="keyterms">{topic.keyTerms.map((k) => <li>{k}</li>)}</ul></>}
+  {topic.keyTerms.length > 0 && <><h3>Key terminology in the specification</h3><ul class="keyterms">{topic.keyTerms.map((k) => <li>{k}</li>)}</ul></>}</details>
 
   {long.length > 0 && <><h2 class="h-ico"><Icon name="pen" />Every long-answer question on this topic</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Q</th><th>Marks</th><th>Question</th></tr></thead>

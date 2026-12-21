@@ -16,6 +16,13 @@ const n0 = allQuestions.filter((q) => q.format === t0.format).length;
 <Base title={`${board.qual}: past-paper questions by topic, mark schemes and a tutor`} context="home" leadLine="Not sure where to start? Tell us the year group and target grade and we will arrange a trial lesson.">
   <h1>{board.qual}, one topic at a time</h1>
   <p>{allQuestions.length} questions from {allPapers.length} {board.short} Politics papers, {FIRST_SERIES} to {LATEST} plus {board.owner}'s {board.sampleName}, sorted by topic, with the source or extract, the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href={`/questions/type/${t0.slug}/`}><Icon name="lightbulb" />{t0.chip}</a>
+    <a href="/essays/"><Icon name="pen" />Essays</a>
+    <a href="/mock/"><Icon name="timer" />Mock</a>
+  </nav>
   <p class="board-note">{board.other.line} <a href={board.other.href}>{board.other.label} section</a>.</p>
   <p class="muted">{board.boardName} {board.codes}: {board.intro}. {board.nextSeriesNote}</p>
 
@@ -24,14 +31,6 @@ const n0 = allQuestions.filter((q) => q.format === t0.format).length;
     <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
     <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
   </div>
-
-  <nav class="tool-strip" aria-label="Key tools">
-    <a href="/practice/"><Icon name="target" />Practice</a>
-    <a href="/past-papers/"><Icon name="file" />Past papers</a>
-    <a href={`/questions/type/${t0.slug}/`}><Icon name="lightbulb" />{t0.chip}</a>
-    <a href="/essays/"><Icon name="pen" />Essays</a>
-    <a href="/mock/"><Icon name="timer" />Mock</a>
-  </nav>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder={board.searchHint} autocomplete="off" />
