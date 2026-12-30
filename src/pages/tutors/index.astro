@@ -1,12 +1,14 @@
 ---
 import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
+import TutorLd from '../../components/TutorLd.astro';
 import tutors from '../../data/tutors.json';
 const tutor: any = tutors[0];
 const title = tutor ? `A-level Politics tutor: ${tutor.name}, online one-to-one` : 'A-level Politics tutor: online one-to-one lessons, Edexcel and AQA';
 const desc = tutor ? tutor.bio[0] : 'Online one-to-one A-level Politics tutoring for the Edexcel and AQA specifications. Paid trial lesson, no packages, lesson by lesson.';
 ---
 <Base title={title} description={desc} context="tutors" leadLine={`Tell us the exam board, year group, target grade and availability, and ${tutor ? tutor.name : 'we'} will arrange a trial lesson.`}>
+  <TutorLd />
   {tutor ? <>
     <div class="tutor-head">
       {tutor.photo && <img class="tutor-photo" src={tutor.photo} alt={tutor.name} width="160" height="160" />}
